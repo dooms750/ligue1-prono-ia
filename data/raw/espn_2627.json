@@ -36,8 +36,8 @@
   "20261120": "2026-11-21T22:13+00:00",
   "20261121": "2026-11-22T23:40+00:00",
   "20261122": "2026-11-23T18:15+00:00",
-  "20261127": "2026-11-28T20:51+00:00",
-  "20261128": "2026-11-28T20:51+00:00"
+  "20261127": "2026-11-28T22:50+00:00",
+  "20261128": "2026-11-28T22:50+00:00"
  },
  "matches": {
   "OM-STR": {
@@ -2640,6 +2640,120 @@
     {
      "side": "away",
      "clock": "81'",
+     "ownGoal": false
+    }
+   ],
+   "date": "20261128"
+  },
+  "HAV-STR": {
+   "hg": 1,
+   "ag": 3,
+   "ht": [
+    0,
+    1
+   ],
+   "goals": [
+    {
+     "side": "away",
+     "clock": "7'",
+     "ownGoal": false
+    },
+    {
+     "side": "away",
+     "clock": "58'",
+     "ownGoal": false
+    },
+    {
+     "side": "away",
+     "clock": "88'",
+     "ownGoal": false
+    },
+    {
+     "side": "home",
+     "clock": "90'",
+     "ownGoal": false
+    }
+   ],
+   "date": "20261128"
+  },
+  "LMA-LIL": {
+   "hg": 2,
+   "ag": 1,
+   "ht": [
+    1,
+    0
+   ],
+   "goals": [
+    {
+     "side": "home",
+     "clock": "45'+2'",
+     "ownGoal": false
+    },
+    {
+     "side": "away",
+     "clock": "61'",
+     "ownGoal": false
+    },
+    {
+     "side": "home",
+     "clock": "88'",
+     "ownGoal": false
+    }
+   ],
+   "date": "20261128"
+  },
+  "NIC-TRO": {
+   "hg": 4,
+   "ag": 1,
+   "ht": [
+    2,
+    1
+   ],
+   "goals": [
+    {
+     "side": "home",
+     "clock": "8'",
+     "ownGoal": false
+    },
+    {
+     "side": "away",
+     "clock": "24'",
+     "ownGoal": false
+    },
+    {
+     "side": "home",
+     "clock": "36'",
+     "ownGoal": false
+    },
+    {
+     "side": "home",
+     "clock": "65'",
+     "ownGoal": false
+    },
+    {
+     "side": "home",
+     "clock": "69'",
+     "ownGoal": false
+    }
+   ],
+   "date": "20261128"
+  },
+  "PSG-LOR": {
+   "hg": 2,
+   "ag": 0,
+   "ht": [
+    1,
+    0
+   ],
+   "goals": [
+    {
+     "side": "home",
+     "clock": "32'",
+     "ownGoal": false
+    },
+    {
+     "side": "home",
+     "clock": "67'",
      "ownGoal": false
     }
    ],
