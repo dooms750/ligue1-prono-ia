@@ -3,14 +3,14 @@
   "mode": "onefootball",
   "season": "2026-27",
   "source": "OneFootball et la presse spécialisée",
-  "lastResult": "2026-11-27",
+  "lastResult": "2026-11-28",
   "lastMatchday": 12,
   "nextMatchday": 13,
-  "fetchedAt": "2026-11-28T15:34+00:00",
-  "generatedAt": "2026-11-28T15:38+00:00",
+  "fetchedAt": "2026-11-28T20:50+00:00",
+  "generatedAt": "2026-11-28T20:52+00:00",
   "checks": {
-   "compared": 100,
-   "agree": 100,
+   "compared": 101,
+   "agree": 101,
    "issues": [],
    "fixed": []
   },
@@ -29,8 +29,8 @@
     "id": "onefootball_quick",
     "label": "OneFootball, collecte rapide en match",
     "status": "ok",
-    "lastOk": "2026-11-28T01:22+00:00",
-    "lastAttempt": "2026-11-28T01:22+00:00",
+    "lastOk": "2026-11-28T20:50+00:00",
+    "lastAttempt": "2026-11-28T20:50+00:00",
     "error": null,
     "failures": 0,
     "count": null
@@ -39,11 +39,11 @@
     "id": "espn",
     "label": "ESPN (scores à la pause)",
     "status": "ok",
-    "lastOk": "2026-11-28T15:36+00:00",
-    "lastAttempt": "2026-11-28T15:36+00:00",
+    "lastOk": "2026-11-28T20:51+00:00",
+    "lastAttempt": "2026-11-28T20:51+00:00",
     "error": null,
     "failures": 0,
-    "count": 100
+    "count": 101
    },
    {
     "id": "weather",
@@ -78,8 +78,8 @@
   ]
  },
  "model": {
-  "mu": 0.219,
-  "home": 0.226,
+  "mu": 0.23,
+  "home": 0.216,
   "levers": {
    "buteur": {
     "kept": false,
@@ -520,39 +520,39 @@
      }
     },
     "2627": {
-     "n": 100,
+     "n": 101,
      "models": {
       "ia": {
-       "brier": 0.6052,
-       "logloss": 1.0123,
-       "acc": 0.53
+       "brier": 0.6022,
+       "logloss": 1.0081,
+       "acc": 0.535
       },
       "mk": {
-       "brier": 0.5812,
-       "logloss": 0.9763,
-       "acc": 0.53
+       "brier": 0.5783,
+       "logloss": 0.9724,
+       "acc": 0.535
       },
       "ref": {
-       "brier": 0.6434,
-       "logloss": 1.0638,
-       "acc": 0.45
+       "brier": 0.6441,
+       "logloss": 1.0645,
+       "acc": 0.446
       }
      },
      "diffMk_brier": [
-      0.0032,
-      0.0434
+      0.0034,
+      0.0431
      ],
      "diffRef_brier": [
-      -0.0646,
-      -0.0103
+      -0.0702,
+      -0.0129
      ],
      "diffMk_logloss": [
       0.006,
-      0.0636
+      0.0624
      ],
      "diffRef_logloss": [
-      -0.0878,
-      -0.014
+      -0.095,
+      -0.0175
      ],
      "calib": {
       "ia": [
@@ -566,9 +566,9 @@
        {
         "lo": 0.2,
         "hi": 0.3,
-        "n": 138,
+        "n": 140,
         "pred": 0.248,
-        "obs": 0.246
+        "obs": 0.243
        },
        {
         "lo": 0.3,
@@ -587,9 +587,9 @@
        {
         "lo": 0.5,
         "hi": 0.6,
-        "n": 23,
-        "pred": 0.535,
-        "obs": 0.565
+        "n": 24,
+        "pred": 0.536,
+        "obs": 0.583
        }
       ],
       "mk": [
@@ -603,9 +603,9 @@
        {
         "lo": 0.2,
         "hi": 0.3,
-        "n": 122,
-        "pred": 0.257,
-        "obs": 0.254
+        "n": 124,
+        "pred": 0.256,
+        "obs": 0.25
        },
        {
         "lo": 0.3,
@@ -624,9 +624,9 @@
        {
         "lo": 0.5,
         "hi": 0.6,
-        "n": 19,
-        "pred": 0.539,
-        "obs": 0.474
+        "n": 20,
+        "pred": 0.54,
+        "obs": 0.5
        },
        {
         "lo": 0.6,
@@ -640,39 +640,39 @@
     }
    },
    "all": {
-    "n": 712,
+    "n": 713,
     "models": {
      "ia": {
-      "brier": 0.5914,
-      "logloss": 0.9917,
-      "acc": 0.525
+      "brier": 0.591,
+      "logloss": 0.9911,
+      "acc": 0.526
      },
      "mk": {
-      "brier": 0.5746,
-      "logloss": 0.9673,
-      "acc": 0.539
+      "brier": 0.5742,
+      "logloss": 0.9668,
+      "acc": 0.54
      },
      "ref": {
-      "brier": 0.6412,
-      "logloss": 1.0606,
-      "acc": 0.462
+      "brier": 0.6413,
+      "logloss": 1.0607,
+      "acc": 0.461
      }
     },
     "diffMk_brier": [
-     0.0093,
-     0.0238
+     0.0092,
+     0.0237
     ],
     "diffRef_brier": [
-     -0.0627,
-     -0.0378
+     -0.0629,
+     -0.0385
     ],
     "diffMk_logloss": [
-     0.0136,
-     0.0349
+     0.0134,
+     0.0347
     ],
     "diffRef_logloss": [
-     -0.0864,
-     -0.0525
+     -0.0866,
+     -0.0533
     ],
     "calib": {
      "ia": [
@@ -693,9 +693,9 @@
       {
        "lo": 0.2,
        "hi": 0.3,
-       "n": 932,
+       "n": 934,
        "pred": 0.246,
-       "obs": 0.232
+       "obs": 0.231
       },
       {
        "lo": 0.3,
@@ -714,9 +714,9 @@
       {
        "lo": 0.5,
        "hi": 0.6,
-       "n": 199,
+       "n": 200,
        "pred": 0.542,
-       "obs": 0.558
+       "obs": 0.56
       },
       {
        "lo": 0.6,
@@ -751,8 +751,8 @@
       {
        "lo": 0.2,
        "hi": 0.3,
-       "n": 871,
-       "pred": 0.256,
+       "n": 873,
+       "pred": 0.255,
        "obs": 0.25
       },
       {
@@ -772,9 +772,9 @@
       {
        "lo": 0.5,
        "hi": 0.6,
-       "n": 177,
+       "n": 178,
        "pred": 0.546,
-       "obs": 0.576
+       "obs": 0.579
       },
       {
        "lo": 0.6,
@@ -797,7 +797,7 @@
    "notInCommon": 0
   },
   "linked": 1018,
-  "generatedAt": "2026-11-28T15:37+00:00",
+  "generatedAt": "2026-11-28T20:51+00:00",
   "levers": {
    "buteur": {
     "n": 337,
@@ -808,7 +808,7 @@
     "sd": 0.041,
     "ci": [
      0.94,
-     1.076
+     1.075
     ],
     "hypothesis": {
      "own": 0.86,
@@ -830,10 +830,10 @@
     "nTest": 212,
     "own": 1.057,
     "other": 0.947,
-    "sd": 0.0,
+    "sd": 0.045,
     "ci": [
-     1.057,
-     1.057
+     0.982,
+     1.138
     ],
     "hypothesis": {
      "own": 0.95,
@@ -973,7 +973,7 @@
      "n": 712,
      "old": {
       "logloss": 0.9488,
-      "brier": 0.5617
+      "brier": 0.5618
      },
      "new": {
       "logloss": 0.9483,
@@ -1165,8 +1165,8 @@
    "name": "Paris Saint-Germain",
    "short": "PSG",
    "color": "#1B3A8C",
-   "att": 0.39,
-   "def": -0.204,
+   "att": 0.387,
+   "def": -0.205,
    "played": 11,
    "w": 8,
    "d": 2,
@@ -1257,7 +1257,7 @@
     },
     {
      "md": 12,
-     "index": 181.1,
+     "index": 180.7,
      "pts": 26,
      "rank": 1
     }
@@ -1267,8 +1267,8 @@
    "name": "Monaco",
    "short": "MON",
    "color": "#D62828",
-   "att": 0.011,
-   "def": -0.061,
+   "att": 0.007,
+   "def": -0.066,
    "played": 11,
    "w": 4,
    "d": 5,
@@ -1283,7 +1283,7 @@
     "N",
     "N"
    ],
-   "rank": 8,
+   "rank": 9,
    "history": [
     {
      "md": 0,
@@ -1359,9 +1359,9 @@
     },
     {
      "md": 12,
-     "index": 107.5,
+     "index": 107.6,
      "pts": 17,
-     "rank": 8
+     "rank": 9
     }
    ]
   },
@@ -1369,8 +1369,8 @@
    "name": "Marseille",
    "short": "OM",
    "color": "#2A9FD6",
-   "att": 0.172,
-   "def": 0.094,
+   "att": 0.164,
+   "def": 0.084,
    "played": 11,
    "w": 6,
    "d": 0,
@@ -1461,7 +1461,7 @@
     },
     {
      "md": 12,
-     "index": 108.2,
+     "index": 108.4,
      "pts": 18,
      "rank": 6
     }
@@ -1471,8 +1471,8 @@
    "name": "Lyon",
    "short": "OL",
    "color": "#C8102E",
-   "att": 0.024,
-   "def": -0.159,
+   "att": 0.014,
+   "def": -0.166,
    "played": 11,
    "w": 6,
    "d": 2,
@@ -1563,7 +1563,7 @@
     },
     {
      "md": 12,
-     "index": 120.1,
+     "index": 119.7,
      "pts": 20,
      "rank": 5
     }
@@ -1573,8 +1573,8 @@
    "name": "Lille",
    "short": "LIL",
    "color": "#B5121B",
-   "att": -0.051,
-   "def": -0.287,
+   "att": -0.058,
+   "def": -0.294,
    "played": 11,
    "w": 6,
    "d": 3,
@@ -1675,23 +1675,23 @@
    "name": "Lens",
    "short": "LEN",
    "color": "#E8A317",
-   "att": 0.17,
-   "def": -0.017,
-   "played": 11,
-   "w": 4,
+   "att": 0.243,
+   "def": 0.007,
+   "played": 12,
+   "w": 5,
    "d": 2,
    "l": 5,
-   "gf": 18,
-   "ga": 16,
-   "pts": 14,
+   "gf": 23,
+   "ga": 18,
+   "pts": 17,
    "form": [
     "V",
-    "V",
     "D",
     "D",
-    "N"
+    "N",
+    "V"
    ],
-   "rank": 11,
+   "rank": 7,
    "history": [
     {
      "md": 0,
@@ -1767,9 +1767,9 @@
     },
     {
      "md": 12,
-     "index": 120.5,
-     "pts": 14,
-     "rank": 11
+     "index": 126.6,
+     "pts": 17,
+     "rank": 7
     }
    ]
   },
@@ -1777,8 +1777,8 @@
    "name": "Rennes",
    "short": "REN",
    "color": "#A3161B",
-   "att": 0.23,
-   "def": 0.172,
+   "att": 0.224,
+   "def": 0.17,
    "played": 11,
    "w": 5,
    "d": 2,
@@ -1793,7 +1793,7 @@
     "D",
     "N"
    ],
-   "rank": 9,
+   "rank": 10,
    "history": [
     {
      "md": 0,
@@ -1869,9 +1869,9 @@
     },
     {
      "md": 12,
-     "index": 105.9,
+     "index": 105.6,
      "pts": 17,
-     "rank": 9
+     "rank": 10
     }
    ]
   },
@@ -1879,8 +1879,8 @@
    "name": "Nice",
    "short": "NIC",
    "color": "#B01E23",
-   "att": 0.004,
-   "def": 0.041,
+   "att": -0.004,
+   "def": 0.037,
    "played": 11,
    "w": 5,
    "d": 2,
@@ -1895,7 +1895,7 @@
     "V",
     "D"
    ],
-   "rank": 7,
+   "rank": 8,
    "history": [
     {
      "md": 0,
@@ -1971,9 +1971,9 @@
     },
     {
      "md": 12,
-     "index": 96.3,
+     "index": 96.0,
      "pts": 17,
-     "rank": 7
+     "rank": 8
     }
    ]
   },
@@ -1981,8 +1981,8 @@
    "name": "Strasbourg",
    "short": "STR",
    "color": "#1C5DA8",
-   "att": 0.12,
-   "def": 0.12,
+   "att": 0.116,
+   "def": 0.116,
    "played": 11,
    "w": 3,
    "d": 1,
@@ -2083,8 +2083,8 @@
    "name": "Brest",
    "short": "BRE",
    "color": "#D7263D",
-   "att": 0.051,
-   "def": -0.125,
+   "att": 0.044,
+   "def": -0.128,
    "played": 12,
    "w": 6,
    "d": 3,
@@ -2175,7 +2175,7 @@
     },
     {
      "md": 12,
-     "index": 119.3,
+     "index": 118.7,
      "pts": 21,
      "rank": 3
     }
@@ -2185,8 +2185,8 @@
    "name": "Toulouse",
    "short": "TOU",
    "color": "#5B2C83",
-   "att": 0.026,
-   "def": -0.061,
+   "att": 0.022,
+   "def": -0.069,
    "played": 11,
    "w": 3,
    "d": 5,
@@ -2277,7 +2277,7 @@
     },
     {
      "md": 12,
-     "index": 109.0,
+     "index": 109.5,
      "pts": 14,
      "rank": 12
     }
@@ -2287,8 +2287,8 @@
    "name": "Paris FC",
    "short": "PFC",
    "color": "#1D2A4D",
-   "att": 0.127,
-   "def": -0.227,
+   "att": 0.118,
+   "def": -0.234,
    "played": 12,
    "w": 7,
    "d": 2,
@@ -2379,7 +2379,7 @@
     },
     {
      "md": 12,
-     "index": 142.6,
+     "index": 142.3,
      "pts": 23,
      "rank": 2
     }
@@ -2389,8 +2389,8 @@
    "name": "Lorient",
    "short": "LOR",
    "color": "#F07F1A",
-   "att": -0.218,
-   "def": -0.168,
+   "att": -0.225,
+   "def": -0.175,
    "played": 11,
    "w": 4,
    "d": 4,
@@ -2405,7 +2405,7 @@
     "V",
     "N"
    ],
-   "rank": 10,
+   "rank": 11,
    "history": [
     {
      "md": 0,
@@ -2481,9 +2481,9 @@
     },
     {
      "md": 12,
-     "index": 95.0,
+     "index": 95.1,
      "pts": 16,
-     "rank": 10
+     "rank": 11
     }
    ]
   },
@@ -2491,18 +2491,18 @@
    "name": "Angers",
    "short": "ANG",
    "color": "#2B2B2B",
-   "att": -0.327,
-   "def": 0.241,
-   "played": 11,
+   "att": -0.297,
+   "def": 0.308,
+   "played": 12,
    "w": 2,
    "d": 2,
-   "l": 7,
-   "gf": 9,
-   "ga": 23,
+   "l": 8,
+   "gf": 11,
+   "ga": 28,
    "pts": 8,
    "form": [
-    "D",
     "N",
+    "D",
     "D",
     "D",
     "D"
@@ -2583,7 +2583,7 @@
     },
     {
      "md": 12,
-     "index": 56.7,
+     "index": 54.6,
      "pts": 8,
      "rank": 17
     }
@@ -2593,8 +2593,8 @@
    "name": "Auxerre",
    "short": "AUX",
    "color": "#2563A6",
-   "att": -0.094,
-   "def": 0.13,
+   "att": -0.101,
+   "def": 0.125,
    "played": 11,
    "w": 3,
    "d": 2,
@@ -2685,7 +2685,7 @@
     },
     {
      "md": 12,
-     "index": 80.0,
+     "index": 79.8,
      "pts": 11,
      "rank": 15
     }
@@ -2695,8 +2695,8 @@
    "name": "Le Havre",
    "short": "HAV",
    "color": "#3F7CC0",
-   "att": -0.128,
-   "def": 0.229,
+   "att": -0.133,
+   "def": 0.227,
    "played": 11,
    "w": 0,
    "d": 2,
@@ -2787,7 +2787,7 @@
     },
     {
      "md": 12,
-     "index": 70.0,
+     "index": 69.7,
      "pts": 2,
      "rank": 18
     }
@@ -2797,8 +2797,8 @@
    "name": "Le Mans",
    "short": "LMA",
    "color": "#C8102E",
-   "att": -0.016,
-   "def": 0.112,
+   "att": -0.018,
+   "def": 0.108,
    "played": 11,
    "w": 2,
    "d": 5,
@@ -2889,7 +2889,7 @@
     },
     {
      "md": 12,
-     "index": 88.0,
+     "index": 88.2,
      "pts": 11,
      "rank": 13
     }
@@ -2899,8 +2899,8 @@
    "name": "Troyes",
    "short": "TRO",
    "color": "#1F5FA8",
-   "att": -0.186,
-   "def": -0.008,
+   "att": -0.192,
+   "def": -0.015,
    "played": 11,
    "w": 3,
    "d": 2,
@@ -2991,7 +2991,7 @@
     },
     {
      "md": 12,
-     "index": 83.7,
+     "index": 83.8,
      "pts": 11,
      "rank": 14
     }
@@ -9146,7 +9146,7 @@
    ],
    "pred": {
     "lh": 1.443,
-    "la": 1.269,
+    "la": 1.27,
     "p": [
      0.412,
      0.256,
@@ -10414,6 +10414,135 @@
   },
   {
    "md": 12,
+   "date": "2026-11-28",
+   "time": "17:15",
+   "home": "ANG",
+   "away": "LEN",
+   "odds": [
+    4.57,
+    3.97,
+    1.68
+   ],
+   "src": "https://onefootball.com/fr/match/2688743",
+   "hg": 2,
+   "ag": 5,
+   "htH": 1,
+   "htA": 1,
+   "sotH": 4,
+   "sotA": 8,
+   "xgH": 1.24,
+   "xgA": 2.48,
+   "redH": null,
+   "redA": null,
+   "goals": [
+    [
+     "H",
+     20
+    ],
+    [
+     "A",
+     43
+    ],
+    [
+     "H",
+     48
+    ],
+    [
+     "A",
+     64
+    ],
+    [
+     "A",
+     70
+    ],
+    [
+     "A",
+     76
+    ],
+    [
+     "A",
+     81
+    ]
+   ],
+   "htSource": "espn",
+   "scorers": [
+    {
+     "side": "home",
+     "player": "Amine El Ouazzani",
+     "kind": "but",
+     "min": 20,
+     "half": 1
+    },
+    {
+     "side": "away",
+     "player": "Abdallah Sima",
+     "kind": "but",
+     "min": 43,
+     "half": 1
+    },
+    {
+     "side": "home",
+     "player": "Amine El Ouazzani",
+     "kind": "but",
+     "min": 48,
+     "half": 2
+    },
+    {
+     "side": "away",
+     "player": "Abdallah Sima",
+     "kind": "but",
+     "min": 64,
+     "half": 2
+    },
+    {
+     "side": "away",
+     "player": "Abdallah Sima",
+     "kind": "but",
+     "min": 70,
+     "half": 2
+    },
+    {
+     "side": "away",
+     "player": "Abdallah Sima",
+     "kind": "but",
+     "min": 76,
+     "half": 2
+    },
+    {
+     "side": "away",
+     "player": "Abdallah Sima",
+     "kind": "but",
+     "min": 81,
+     "half": 2
+    }
+   ],
+   "pred": {
+    "lh": 1.097,
+    "la": 1.884,
+    "p": [
+     0.219,
+     0.224,
+     0.557
+    ],
+    "over25": 0.573,
+    "btts": 0.565
+   },
+   "published": {
+    "p": [
+     0.195,
+     0.214,
+     0.591
+    ],
+    "at": "2026-11-28T15:38+00:00",
+    "levers": [
+     "eurA"
+    ],
+    "lh": 1.048,
+    "la": 1.983
+   }
+  },
+  {
+   "md": 12,
    "date": "2026-11-27",
    "time": "20:45",
    "home": "BRE",
@@ -10475,317 +10604,6 @@
   }
  ],
  "upcoming": [
-  {
-   "md": 12,
-   "date": "2026-11-28",
-   "time": "17:15",
-   "home": "ANG",
-   "away": "LEN",
-   "odds": [
-    4.57,
-    3.97,
-    1.68
-   ],
-   "src": "https://onefootball.com/fr/match/2688743",
-   "ctx": {
-    "known": true,
-    "absH": [],
-    "absA": [],
-    "europeH": false,
-    "europeA": true,
-    "weather": "beau",
-    "press": {
-     "H": {
-      "absences": [
-       {
-        "title": "Angers SCO - Deux retours et une absence dans le groupe angevin pour affronter le RC Lens",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/angers-sco-deux-retours-et-une-absence-dans-le-groupe-angevin-pour-affronter-le-rc-lens-43856439",
-        "time": "2026-11-28T10:15:00Z"
-       }
-      ],
-      "other": [
-       {
-        "title": "Ligue 1 - Angers SCO - RC Lens : les compos probables",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ligue-1-angers-sco-rc-lens-les-compos-probables-43855674",
-        "time": "2026-11-28T07:40:00Z"
-       },
-       {
-        "title": "Angers – Lens : Digard cherche sa première victoire face à un SCO en panne offensive, compositions probables, chaîne TV et heure",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/angers-lens-digard-cherche-sa-premiere-victoire-face-a-un-sco-en-panne-offensive-compositions-probables-chaine-tv-et-heure-43855555",
-        "time": "2026-11-28T07:05:00Z"
-       },
-       {
-        "title": "Angers-Lens : où voir le match, à quelle heure ?",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/angers-lens-ou-voir-le-match-a-quelle-heure-43855266",
-        "time": "2026-11-28T05:20:00Z"
-       }
-      ],
-      "scorer": {
-       "name": "Amine El Ouazzani",
-       "goals": 2
-      },
-      "scorerOut": null
-     },
-     "A": {
-      "absences": [],
-      "other": [
-       {
-        "title": "RC Lens : Gradit sacrifié, Todibo propulsé… le gros coup de poker de Didier Digard",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/rc-lens-gradit-sacrifie-todibo-propulse-le-gros-coup-de-poker-de-didier-digard-43857398",
-        "time": "2026-11-28T13:27:00Z"
-       },
-       {
-        "title": "RC Lens : Didier Digard tente un pari risqué, on sait pourquoi",
-        "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/rc-lens-didier-digard-tente-un-pari-risque-on-sait-pourquoi-43857024",
-        "time": "2026-11-28T12:00:17Z"
-       },
-       {
-        "title": "Une superbe série à prolonger pour le RC Lens sur la pelouse d’Angers",
-        "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/une-superbe-serie-a-prolonger-pour-le-rc-lens-sur-la-pelouse-dangers-43856592",
-        "time": "2026-11-28T10:45:57Z"
-       }
-      ],
-      "scorer": {
-       "name": "Florian Thauvin",
-       "goals": 5
-      },
-      "scorerOut": null
-     }
-    },
-    "cupA": {
-     "competition": "Ligue des champions",
-     "opponent": "RB Leipzig",
-     "day": "mardi",
-     "home": false,
-     "hoursBefore": 92
-    },
-    "meteo": {
-     "kind": "beau",
-     "stadium": "Stade Raymond-Kopa",
-     "roof": false,
-     "daysBefore": 0,
-     "temp": 11,
-     "desc": "couvert",
-     "code": 3,
-     "rain": 0,
-     "rainMax": 0.6,
-     "gust": 23,
-     "pRain": 0.0,
-     "pWind": 0.0,
-     "members": 51,
-     "confidence": 99,
-     "confidenceLabel": "forte",
-     "sources": [
-      "ECMWF (51 scénarios)",
-      "Météo-France"
-     ],
-     "updated": "2026-11-28T15:36+00:00",
-     "history": [
-      {
-       "day": "2026-11-21",
-       "daysBefore": 7,
-       "pRain": 0.2,
-       "pWind": 0.04,
-       "temp": 8,
-       "conf": 46
-      },
-      {
-       "day": "2026-11-22",
-       "daysBefore": 6,
-       "pRain": 0.04,
-       "pWind": 0.0,
-       "temp": 7,
-       "conf": 57
-      },
-      {
-       "day": "2026-11-23",
-       "daysBefore": 5,
-       "pRain": 0.02,
-       "pWind": 0.0,
-       "temp": 10,
-       "conf": 64
-      },
-      {
-       "day": "2026-11-24",
-       "daysBefore": 4,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 5,
-       "conf": 72
-      },
-      {
-       "day": "2026-11-25",
-       "daysBefore": 3,
-       "pRain": 0.02,
-       "pWind": 0.0,
-       "temp": 7,
-       "conf": 80
-      },
-      {
-       "day": "2026-11-26",
-       "daysBefore": 2,
-       "pRain": 0.02,
-       "pWind": 0.0,
-       "temp": 11,
-       "conf": 88
-      },
-      {
-       "day": "2026-11-27",
-       "daysBefore": 1,
-       "pRain": 0.04,
-       "pWind": 0.0,
-       "temp": 11,
-       "conf": 95
-      },
-      {
-       "day": "2026-11-28",
-       "daysBefore": 0,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 10,
-       "conf": 99
-      }
-     ]
-    }
-   },
-   "lh": 1.107,
-   "la": 1.876,
-   "trend": [
-    {
-     "md": 0,
-     "p": [
-      0.241,
-      0.243,
-      0.517
-     ]
-    },
-    {
-     "md": 1,
-     "p": [
-      0.2,
-      0.217,
-      0.583
-     ]
-    },
-    {
-     "md": 2,
-     "p": [
-      0.254,
-      0.228,
-      0.518
-     ]
-    },
-    {
-     "md": 3,
-     "p": [
-      0.243,
-      0.232,
-      0.526
-     ]
-    },
-    {
-     "md": 4,
-     "p": [
-      0.249,
-      0.237,
-      0.514
-     ]
-    },
-    {
-     "md": 5,
-     "p": [
-      0.281,
-      0.248,
-      0.47
-     ]
-    },
-    {
-     "md": 6,
-     "p": [
-      0.257,
-      0.234,
-      0.509
-     ]
-    },
-    {
-     "md": 7,
-     "p": [
-      0.227,
-      0.215,
-      0.558
-     ]
-    },
-    {
-     "md": 8,
-     "p": [
-      0.237,
-      0.225,
-      0.538
-     ]
-    },
-    {
-     "md": 9,
-     "p": [
-      0.248,
-      0.234,
-      0.518
-     ]
-    },
-    {
-     "md": 10,
-     "p": [
-      0.24,
-      0.232,
-      0.528
-     ]
-    },
-    {
-     "md": 11,
-     "p": [
-      0.219,
-      0.224,
-      0.557
-     ]
-    },
-    {
-     "md": 12,
-     "p": [
-      0.222,
-      0.225,
-      0.553
-     ]
-    }
-   ],
-   "published": {
-    "lh": 1.048,
-    "la": 1.983,
-    "p": [
-     0.195,
-     0.214,
-     0.591
-    ],
-    "over25": 0.584,
-    "levers": [
-     "eurA"
-    ],
-    "at": "2026-11-28T15:38+00:00",
-    "firstAt": "2026-11-19T00:14+00:00",
-    "dataAt": "2026-11-28T15:34+00:00",
-    "changes": 2,
-    "model": {
-     "version": "522bf3e",
-     "mu": 0.219,
-     "home": 0.226
-    }
-   }
-  },
   {
    "md": 12,
    "date": "2026-11-28",
@@ -10947,8 +10765,8 @@
      ]
     }
    },
-   "lh": 1.549,
-   "la": 1.765,
+   "lh": 1.536,
+   "la": 1.774,
    "trend": [
     {
      "md": 0,
@@ -11049,9 +10867,9 @@
     {
      "md": 12,
      "p": [
-      0.34,
+      0.336,
       0.228,
-      0.431
+      0.436
      ]
     }
    ],
@@ -11063,7 +10881,6 @@
      0.228,
      0.431
     ],
-    "over25": 0.643,
     "levers": [],
     "at": "2026-11-28T15:38+00:00",
     "firstAt": "2026-11-19T00:14+00:00",
@@ -11073,7 +10890,8 @@
      "version": "522bf3e",
      "mu": 0.219,
      "home": 0.226
-    }
+    },
+    "frozen": true
    }
   },
   {
@@ -11263,8 +11081,8 @@
      ]
     }
    },
-   "lh": 1.152,
-   "la": 1.322,
+   "lh": 1.144,
+   "la": 1.323,
    "trend": [
     {
      "md": 0,
@@ -11365,9 +11183,9 @@
     {
      "md": 12,
      "p": [
-      0.324,
-      0.27,
-      0.405
+      0.322,
+      0.271,
+      0.408
      ]
     }
    ],
@@ -11379,7 +11197,6 @@
      0.267,
      0.439
     ],
-    "over25": 0.453,
     "levers": [
      "eurA"
     ],
@@ -11391,7 +11208,8 @@
      "version": "522bf3e",
      "mu": 0.219,
      "home": 0.226
-    }
+    },
+    "frozen": true
    }
   },
   {
@@ -11552,8 +11370,8 @@
      ]
     }
    },
-   "lh": 1.554,
-   "la": 1.077,
+   "lh": 1.533,
+   "la": 1.079,
    "trend": [
     {
      "md": 0,
@@ -11654,9 +11472,9 @@
     {
      "md": 12,
      "p": [
-      0.483,
-      0.253,
-      0.263
+      0.478,
+      0.255,
+      0.267
      ]
     }
    ],
@@ -11668,7 +11486,6 @@
      0.253,
      0.263
     ],
-    "over25": 0.489,
     "levers": [],
     "at": "2026-11-28T15:38+00:00",
     "firstAt": "2026-11-19T00:14+00:00",
@@ -11678,7 +11495,8 @@
      "version": "522bf3e",
      "mu": 0.219,
      "home": 0.226
-    }
+    },
+    "frozen": true
    }
   },
   {
@@ -11845,8 +11663,8 @@
      ]
     }
    },
-   "lh": 1.948,
-   "la": 0.816,
+   "lh": 1.932,
+   "la": 0.819,
    "trend": [
     {
      "md": 0,
@@ -11947,9 +11765,9 @@
     {
      "md": 12,
      "p": [
-      0.64,
-      0.211,
-      0.15
+      0.635,
+      0.213,
+      0.152
      ]
     }
    ],
@@ -11961,7 +11779,6 @@
      0.197,
      0.13
     ],
-    "over25": 0.538,
     "levers": [
      "eurH"
     ],
@@ -11973,7 +11790,8 @@
      "version": "522bf3e",
      "mu": 0.219,
      "home": 0.226
-    }
+    },
+    "frozen": true
    }
   },
   {
@@ -12148,8 +11966,8 @@
      ]
     }
    },
-   "lh": 1.56,
-   "la": 1.683,
+   "lh": 1.535,
+   "la": 1.68,
    "trend": [
     {
      "md": 0,
@@ -12250,32 +12068,32 @@
     {
      "md": 12,
      "p": [
-      0.358,
-      0.232,
-      0.41
+      0.353,
+      0.233,
+      0.414
      ]
     }
    ],
    "published": {
-    "lh": 1.477,
-    "la": 1.779,
+    "lh": 1.454,
+    "la": 1.776,
     "p": [
-     0.322,
-     0.229,
-     0.449
+     0.317,
+     0.23,
+     0.453
     ],
-    "over25": 0.632,
+    "over25": 0.626,
     "levers": [
      "eurA"
     ],
-    "at": "2026-11-28T15:38+00:00",
+    "at": "2026-11-28T20:52+00:00",
     "firstAt": "2026-11-20T00:33+00:00",
-    "dataAt": "2026-11-28T15:34+00:00",
+    "dataAt": "2026-11-28T20:50+00:00",
     "changes": 2,
     "model": {
-     "version": "522bf3e",
-     "mu": 0.219,
-     "home": 0.226
+     "version": "80cd0e9",
+     "mu": 0.23,
+     "home": 0.216
     }
    }
   },
@@ -12424,8 +12242,8 @@
      ]
     }
    },
-   "lh": 1.9,
-   "la": 1.473,
+   "lh": 1.892,
+   "la": 1.47,
    "trend": [
     {
      "md": 0,
@@ -12526,32 +12344,32 @@
     {
      "md": 12,
      "p": [
-      0.477,
-      0.222,
-      0.3
+      0.476,
+      0.223,
+      0.301
      ]
     }
    ],
    "published": {
-    "lh": 1.799,
-    "la": 1.557,
+    "lh": 1.792,
+    "la": 1.554,
     "p": [
-     0.437,
-     0.226,
-     0.336
+     0.436,
+     0.227,
+     0.337
     ],
-    "over25": 0.652,
+    "over25": 0.65,
     "levers": [
      "eurA"
     ],
-    "at": "2026-11-28T15:38+00:00",
+    "at": "2026-11-28T20:52+00:00",
     "firstAt": "2026-11-20T00:33+00:00",
-    "dataAt": "2026-11-28T15:34+00:00",
+    "dataAt": "2026-11-28T20:50+00:00",
     "changes": 1,
     "model": {
-     "version": "522bf3e",
-     "mu": 0.219,
-     "home": 0.226
+     "version": "80cd0e9",
+     "mu": 0.23,
+     "home": 0.216
     }
    }
   },
@@ -12740,8 +12558,8 @@
      ]
     }
    },
-   "lh": 1.502,
-   "la": 1.073,
+   "lh": 1.484,
+   "la": 1.074,
    "trend": [
     {
      "md": 0,
@@ -12754,7 +12572,7 @@
     {
      "md": 1,
      "p": [
-      0.455,
+      0.456,
       0.237,
       0.308
      ]
@@ -12842,33 +12660,33 @@
     {
      "md": 12,
      "p": [
-      0.471,
-      0.258,
-      0.271
+      0.466,
+      0.26,
+      0.274
      ]
     }
    ],
    "published": {
-    "lh": 1.503,
-    "la": 1.074,
+    "lh": 1.485,
+    "la": 1.075,
     "p": [
-     0.471,
-     0.258,
-     0.271
+     0.466,
+     0.26,
+     0.274
     ],
-    "over25": 0.476,
+    "over25": 0.472,
     "levers": [
      "eurH",
      "eurA"
     ],
-    "at": "2026-11-28T15:38+00:00",
+    "at": "2026-11-28T20:52+00:00",
     "firstAt": "2026-11-20T00:33+00:00",
-    "dataAt": "2026-11-28T15:34+00:00",
+    "dataAt": "2026-11-28T20:50+00:00",
     "changes": 2,
     "model": {
-     "version": "522bf3e",
-     "mu": 0.219,
-     "home": 0.226
+     "version": "80cd0e9",
+     "mu": 0.23,
+     "home": 0.216
     }
    }
   },
@@ -12987,8 +12805,8 @@
      ]
     }
    },
-   "lh": 1.305,
-   "la": 1.729,
+   "lh": 1.301,
+   "la": 1.73,
    "trend": [
     {
      "md": 0,
@@ -13089,30 +12907,30 @@
     {
      "md": 12,
      "p": [
-      0.29,
+      0.289,
       0.236,
-      0.474
+      0.475
      ]
     }
    ],
    "published": {
-    "lh": 1.305,
-    "la": 1.729,
+    "lh": 1.301,
+    "la": 1.73,
     "p": [
-     0.29,
+     0.289,
      0.236,
-     0.474
+     0.475
     ],
     "over25": 0.584,
     "levers": [],
-    "at": "2026-11-28T15:38+00:00",
+    "at": "2026-11-28T20:52+00:00",
     "firstAt": "2026-11-25T02:16+00:00",
-    "dataAt": "2026-11-28T15:34+00:00",
+    "dataAt": "2026-11-28T20:50+00:00",
     "changes": 1,
     "model": {
-     "version": "522bf3e",
-     "mu": 0.219,
-     "home": 0.226
+     "version": "80cd0e9",
+     "mu": 0.23,
+     "home": 0.216
     }
    }
   },
@@ -13229,8 +13047,8 @@
      ]
     }
    },
-   "lh": 1.688,
-   "la": 0.85,
+   "lh": 1.671,
+   "la": 0.848,
    "trend": [
     {
      "md": 0,
@@ -13331,30 +13149,30 @@
     {
      "md": 12,
      "p": [
-      0.572,
-      0.24,
-      0.188
+      0.569,
+      0.242,
+      0.189
      ]
     }
    ],
    "published": {
-    "lh": 1.688,
-    "la": 0.85,
+    "lh": 1.671,
+    "la": 0.848,
     "p": [
-     0.572,
-     0.24,
-     0.187
+     0.569,
+     0.242,
+     0.189
     ],
-    "over25": 0.466,
+    "over25": 0.461,
     "levers": [],
-    "at": "2026-11-28T15:38+00:00",
+    "at": "2026-11-28T20:52+00:00",
     "firstAt": "2026-11-26T01:05+00:00",
-    "dataAt": "2026-11-28T15:34+00:00",
+    "dataAt": "2026-11-28T20:50+00:00",
     "changes": 1,
     "model": {
-     "version": "522bf3e",
-     "mu": 0.219,
-     "home": 0.226
+     "version": "80cd0e9",
+     "mu": 0.23,
+     "home": 0.216
     }
    }
   },
@@ -13376,29 +13194,10 @@
     "press": {
      "H": {
       "absences": [],
-      "other": [
-       {
-        "title": "RC Lens : Gradit sacrifié, Todibo propulsé… le gros coup de poker de Didier Digard",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/rc-lens-gradit-sacrifie-todibo-propulse-le-gros-coup-de-poker-de-didier-digard-43857398",
-        "time": "2026-11-28T13:27:00Z"
-       },
-       {
-        "title": "RC Lens : Didier Digard tente un pari risqué, on sait pourquoi",
-        "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/rc-lens-didier-digard-tente-un-pari-risque-on-sait-pourquoi-43857024",
-        "time": "2026-11-28T12:00:17Z"
-       },
-       {
-        "title": "Une superbe série à prolonger pour le RC Lens sur la pelouse d’Angers",
-        "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/une-superbe-serie-a-prolonger-pour-le-rc-lens-sur-la-pelouse-dangers-43856592",
-        "time": "2026-11-28T10:45:57Z"
-       }
-      ],
+      "other": [],
       "scorer": {
-       "name": "Florian Thauvin",
-       "goals": 5
+       "name": "Abdallah Sima",
+       "goals": 6
       },
       "scorerOut": null
      },
@@ -13471,8 +13270,8 @@
      ]
     }
    },
-   "lh": 2.326,
-   "la": 1.077,
+   "lh": 2.501,
+   "la": 1.11,
    "trend": [
     {
      "md": 0,
@@ -13573,30 +13372,30 @@
     {
      "md": 12,
      "p": [
-      0.652,
-      0.186,
-      0.162
+      0.676,
+      0.174,
+      0.15
      ]
     }
    ],
    "published": {
-    "lh": 2.326,
-    "la": 1.077,
+    "lh": 2.501,
+    "la": 1.11,
     "p": [
-     0.652,
-     0.186,
-     0.162
+     0.676,
+     0.173,
+     0.15
     ],
-    "over25": 0.661,
+    "over25": 0.699,
     "levers": [],
-    "at": "2026-11-28T15:38+00:00",
+    "at": "2026-11-28T20:52+00:00",
     "firstAt": "2026-11-26T01:05+00:00",
-    "dataAt": "2026-11-28T15:34+00:00",
-    "changes": 1,
+    "dataAt": "2026-11-28T20:50+00:00",
+    "changes": 2,
     "model": {
-     "version": "522bf3e",
-     "mu": 0.219,
-     "home": 0.226
+     "version": "80cd0e9",
+     "mu": 0.23,
+     "home": 0.216
     }
    }
   },
@@ -13645,37 +13444,11 @@
       "scorerOut": null
      },
      "A": {
-      "absences": [
-       {
-        "title": "Angers SCO - Deux retours et une absence dans le groupe angevin pour affronter le RC Lens",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/angers-sco-deux-retours-et-une-absence-dans-le-groupe-angevin-pour-affronter-le-rc-lens-43856439",
-        "time": "2026-11-28T10:15:00Z"
-       }
-      ],
-      "other": [
-       {
-        "title": "Ligue 1 - Angers SCO - RC Lens : les compos probables",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ligue-1-angers-sco-rc-lens-les-compos-probables-43855674",
-        "time": "2026-11-28T07:40:00Z"
-       },
-       {
-        "title": "Angers – Lens : Digard cherche sa première victoire face à un SCO en panne offensive, compositions probables, chaîne TV et heure",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/angers-lens-digard-cherche-sa-premiere-victoire-face-a-un-sco-en-panne-offensive-compositions-probables-chaine-tv-et-heure-43855555",
-        "time": "2026-11-28T07:05:00Z"
-       },
-       {
-        "title": "Angers-Lens : où voir le match, à quelle heure ?",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/angers-lens-ou-voir-le-match-a-quelle-heure-43855266",
-        "time": "2026-11-28T05:20:00Z"
-       }
-      ],
+      "absences": [],
+      "other": [],
       "scorer": {
        "name": "Amine El Ouazzani",
-       "goals": 2
+       "goals": 4
       },
       "scorerOut": null
      }
@@ -13713,8 +13486,8 @@
      ]
     }
    },
-   "lh": 2.005,
-   "la": 0.844,
+   "lh": 2.143,
+   "la": 0.876,
    "trend": [
     {
      "md": 0,
@@ -13815,30 +13588,30 @@
     {
      "md": 12,
      "p": [
-      0.645,
-      0.206,
-      0.149
+      0.664,
+      0.194,
+      0.142
      ]
     }
    ],
    "published": {
-    "lh": 2.005,
-    "la": 0.844,
+    "lh": 2.143,
+    "la": 0.876,
     "p": [
-     0.644,
-     0.206,
-     0.149
+     0.664,
+     0.194,
+     0.142
     ],
-    "over25": 0.542,
+    "over25": 0.581,
     "levers": [],
-    "at": "2026-11-28T15:38+00:00",
+    "at": "2026-11-28T20:52+00:00",
     "firstAt": "2026-11-26T01:05+00:00",
-    "dataAt": "2026-11-28T15:34+00:00",
-    "changes": 1,
+    "dataAt": "2026-11-28T20:50+00:00",
+    "changes": 2,
     "model": {
-     "version": "522bf3e",
-     "mu": 0.219,
-     "home": 0.226
+     "version": "80cd0e9",
+     "mu": 0.23,
+     "home": 0.216
     }
    }
   },
@@ -13943,8 +13716,8 @@
      ]
     }
    },
-   "lh": 1.981,
-   "la": 0.976,
+   "lh": 1.959,
+   "la": 0.978,
    "trend": [
     {
      "md": 0,
@@ -14045,30 +13818,30 @@
     {
      "md": 12,
      "p": [
-      0.607,
-      0.213,
-      0.18
+      0.602,
+      0.215,
+      0.183
      ]
     }
    ],
    "published": {
-    "lh": 1.981,
-    "la": 0.976,
+    "lh": 1.959,
+    "la": 0.978,
     "p": [
-     0.607,
-     0.213,
-     0.18
+     0.602,
+     0.215,
+     0.183
     ],
-    "over25": 0.567,
+    "over25": 0.562,
     "levers": [],
-    "at": "2026-11-28T15:38+00:00",
+    "at": "2026-11-28T20:52+00:00",
     "firstAt": "2026-11-26T01:05+00:00",
-    "dataAt": "2026-11-28T15:34+00:00",
+    "dataAt": "2026-11-28T20:50+00:00",
     "changes": 1,
     "model": {
-     "version": "522bf3e",
-     "mu": 0.219,
-     "home": 0.226
+     "version": "80cd0e9",
+     "mu": 0.23,
+     "home": 0.216
     }
    }
   },
@@ -14160,7 +13933,7 @@
      ]
     }
    },
-   "lh": 1.488,
+   "lh": 1.474,
    "la": 1.128,
    "trend": [
     {
@@ -14262,30 +14035,30 @@
     {
      "md": 12,
      "p": [
-      0.454,
-      0.258,
-      0.288
+      0.451,
+      0.259,
+      0.29
      ]
     }
    ],
    "published": {
-    "lh": 1.488,
+    "lh": 1.474,
     "la": 1.128,
     "p": [
-     0.455,
-     0.258,
-     0.287
+     0.451,
+     0.259,
+     0.29
     ],
-    "over25": 0.486,
+    "over25": 0.482,
     "levers": [],
-    "at": "2026-11-28T15:38+00:00",
+    "at": "2026-11-28T20:52+00:00",
     "firstAt": "2026-11-26T01:05+00:00",
-    "dataAt": "2026-11-28T15:34+00:00",
+    "dataAt": "2026-11-28T20:50+00:00",
     "changes": 1,
     "model": {
-     "version": "522bf3e",
-     "mu": 0.219,
-     "home": 0.226
+     "version": "80cd0e9",
+     "mu": 0.23,
+     "home": 0.216
     }
    }
   },
@@ -14376,8 +14149,8 @@
      }
     }
    },
-   "lh": 1.105,
-   "la": 1.265,
+   "lh": 1.093,
+   "la": 1.258,
    "trend": [
     {
      "md": 0,
@@ -14456,7 +14229,7 @@
      "p": [
       0.284,
       0.271,
-      0.445
+      0.446
      ]
     },
     {
@@ -14478,30 +14251,30 @@
     {
      "md": 12,
      "p": [
-      0.322,
-      0.278,
-      0.4
+      0.32,
+      0.279,
+      0.401
      ]
     }
    ],
    "published": {
-    "lh": 1.105,
-    "la": 1.265,
+    "lh": 1.093,
+    "la": 1.258,
     "p": [
-     0.322,
-     0.278,
-     0.4
+     0.32,
+     0.279,
+     0.401
     ],
-    "over25": 0.422,
+    "over25": 0.417,
     "levers": [],
-    "at": "2026-11-28T15:38+00:00",
+    "at": "2026-11-28T20:52+00:00",
     "firstAt": "2026-11-27T01:05+00:00",
-    "dataAt": "2026-11-28T15:34+00:00",
+    "dataAt": "2026-11-28T20:50+00:00",
     "changes": 1,
     "model": {
-     "version": "522bf3e",
-     "mu": 0.219,
-     "home": 0.226
+     "version": "80cd0e9",
+     "mu": 0.23,
+     "home": 0.216
     }
    }
   },
@@ -14567,8 +14340,8 @@
      }
     }
    },
-   "lh": 1.731,
-   "la": 1.555,
+   "lh": 1.72,
+   "la": 1.558,
    "trend": [
     {
      "md": 0,
@@ -14669,30 +14442,30 @@
     {
      "md": 12,
      "p": [
-      0.422,
+      0.419,
       0.23,
-      0.348
+      0.351
      ]
     }
    ],
    "published": {
-    "lh": 1.731,
-    "la": 1.555,
+    "lh": 1.72,
+    "la": 1.558,
     "p": [
-     0.422,
+     0.419,
      0.23,
-     0.348
+     0.351
     ],
-    "over25": 0.638,
+    "over25": 0.636,
     "levers": [],
-    "at": "2026-11-28T15:38+00:00",
+    "at": "2026-11-28T20:52+00:00",
     "firstAt": "2026-11-27T01:05+00:00",
-    "dataAt": "2026-11-28T15:34+00:00",
+    "dataAt": "2026-11-28T20:50+00:00",
     "changes": 1,
     "model": {
-     "version": "522bf3e",
-     "mu": 0.219,
-     "home": 0.226
+     "version": "80cd0e9",
+     "mu": 0.23,
+     "home": 0.216
     }
    }
   },
@@ -14777,8 +14550,8 @@
      }
     }
    },
-   "lh": 1.93,
-   "la": 1.372,
+   "lh": 1.911,
+   "la": 1.364,
    "trend": [
     {
      "md": 0,
@@ -14879,30 +14652,30 @@
     {
      "md": 12,
      "p": [
-      0.506,
-      0.221,
-      0.273
+      0.503,
+      0.223,
+      0.274
      ]
     }
    ],
    "published": {
-    "lh": 1.93,
-    "la": 1.372,
+    "lh": 1.911,
+    "la": 1.364,
     "p": [
-     0.505,
-     0.221,
-     0.273
+     0.503,
+     0.223,
+     0.274
     ],
-    "over25": 0.641,
+    "over25": 0.635,
     "levers": [],
-    "at": "2026-11-28T15:38+00:00",
+    "at": "2026-11-28T20:52+00:00",
     "firstAt": "2026-11-27T01:05+00:00",
-    "dataAt": "2026-11-28T15:34+00:00",
+    "dataAt": "2026-11-28T20:50+00:00",
     "changes": 1,
     "model": {
-     "version": "522bf3e",
-     "mu": 0.219,
-     "home": 0.226
+     "version": "80cd0e9",
+     "mu": 0.23,
+     "home": 0.216
     }
    }
   }

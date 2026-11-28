@@ -8411,24 +8411,91 @@
    "id": 2688743,
    "competition": "Ligue 1",
    "kickoff": "2026-11-28T16:15:00Z",
-   "status": "",
-   "period": 1,
+   "status": "Fin du match",
+   "period": 11,
    "home": "Angers SCO",
    "away": "RC Lens",
    "homeLink": "/fr/equipe/angers-sco-696",
    "awayLink": "/fr/equipe/rc-lens-256",
-   "hg": null,
-   "ag": null,
-   "goals": [],
+   "hg": 2,
+   "ag": 5,
+   "goals": [
+    {
+     "side": "home",
+     "min": 20,
+     "half": 1,
+     "kind": "but",
+     "player": "Amine El Ouazzani"
+    },
+    {
+     "side": "away",
+     "min": 43,
+     "half": 1,
+     "kind": "but",
+     "player": "Abdallah Sima"
+    },
+    {
+     "side": "home",
+     "min": 48,
+     "half": 2,
+     "kind": "but",
+     "player": "Amine El Ouazzani"
+    },
+    {
+     "side": "away",
+     "min": 64,
+     "half": 2,
+     "kind": "but",
+     "player": "Abdallah Sima"
+    },
+    {
+     "side": "away",
+     "min": 70,
+     "half": 2,
+     "kind": "but",
+     "player": "Abdallah Sima"
+    },
+    {
+     "side": "away",
+     "min": 76,
+     "half": 2,
+     "kind": "but",
+     "player": "Abdallah Sima"
+    },
+    {
+     "side": "away",
+     "min": 81,
+     "half": 2,
+     "kind": "but",
+     "player": "Abdallah Sima"
+    }
+   ],
    "reds": [],
-   "stats": {},
+   "stats": {
+    "Possession": [
+     40,
+     60
+    ],
+    "Tirs": [
+     11,
+     22
+    ],
+    "Tirs cadrés": [
+     4,
+     8
+    ],
+    "Duels gagnés": [
+     50,
+     50
+    ]
+   },
    "starters": {
     "home": [
      "Prosper Peter",
      "Amine El Ouazzani",
-     "Branco Van den Boomen",
-     "Haris Belkebla",
      "Yassin Belkhdim",
+     "Haris Belkebla",
+     "Branco Van den Boomen",
      "Joseph Kalulu",
      "Jordan Lefort",
      "Ousmane Camara",
@@ -8437,16 +8504,16 @@
      "Anthony Lopes"
     ],
     "away": [
-     "Florian Thauvin",
      "Abdallah Sima",
      "Mezian Mesloub",
+     "Florian Thauvin",
      "Matthieu Udol",
      "Amadou Haidara",
      "Mickael Cuisance",
      "Saud Abdulhamid",
-     "Jean-Clair Todibo",
-     "Samson Baidoo",
      "Jhoanner Chavez",
+     "Samson Baidoo",
+     "Jean-Clair Todibo",
      "Robin Risser"
     ]
    }
@@ -8568,42 +8635,67 @@
    "id": 2688746,
    "competition": "Ligue 1",
    "kickoff": "2026-11-28T19:45:00Z",
-   "status": "",
-   "period": 1,
+   "status": "Mi-temps",
+   "period": 5,
    "home": "Le Havre AC",
    "away": "RC Strasbourg",
    "homeLink": "/fr/equipe/le-havre-ac-701",
    "awayLink": "/fr/equipe/rc-strasbourg-756",
-   "hg": null,
-   "ag": null,
-   "goals": [],
+   "hg": 0,
+   "ag": 1,
+   "goals": [
+    {
+     "side": "away",
+     "min": 7,
+     "half": 1,
+     "kind": "but",
+     "player": "Conrad Harder"
+    }
+   ],
    "reds": [],
-   "stats": {},
+   "stats": {
+    "Possession": [
+     40,
+     60
+    ],
+    "Tirs": [
+     4,
+     12
+    ],
+    "Tirs cadrés": [
+     1,
+     6
+    ],
+    "Duels gagnés": [
+     56,
+     44
+    ]
+   },
    "starters": {
     "home": [
+     "Kaito Mizuta",
      "Josh Maja",
-     "Rayan Fofana",
-     "Elias Jelert Kristensen",
+     "Mbwana Samatta",
      "Junior Mwanga",
      "Amir Richardson",
-     "Simon Ebonog",
-     "Kaito Mizuta",
+     "Hakim Dongopandji",
+     "Djibril Ouziad",
      "Ahmed Touba",
      "Ayumu Seko",
-     "Vincent Sasso",
+     "Elias Jelert Kristensen",
      "Arnaud Bodart"
     ],
     "away": [
-     "Jacobo Ortega",
+     "Conrad Harder",
      "Martial Godo",
      "Sebastian Nanasi",
      "Gessime Yassine",
      "Pape Diop",
      "Samir El Mourabet",
-     "Lucas Høgsberg",
+     "Mateo del Blanco",
      "Karim Coulibaly",
      "Ismaël Doukouré",
-     "Genesis Antwi",
+     "Lucas Høgsberg",
      "Filip Jorgensen"
     ]
    }
@@ -8612,24 +8704,49 @@
    "id": 2688747,
    "competition": "Ligue 1",
    "kickoff": "2026-11-28T19:45:00Z",
-   "status": "",
-   "period": 1,
+   "status": "47'",
+   "period": 8,
    "home": "Le Mans FC",
    "away": "LOSC",
    "homeLink": "/fr/equipe/le-mans-fc-269",
    "awayLink": "/fr/equipe/losc-257",
-   "hg": null,
-   "ag": null,
-   "goals": [],
+   "hg": 1,
+   "ag": 0,
+   "goals": [
+    {
+     "side": "home",
+     "min": 47,
+     "half": 1,
+     "kind": "but",
+     "player": "Louis Mafouta"
+    }
+   ],
    "reds": [],
-   "stats": {},
+   "stats": {
+    "Possession": [
+     44,
+     56
+    ],
+    "Tirs": [
+     7,
+     1
+    ],
+    "Tirs cadrés": [
+     2,
+     0
+    ],
+    "Duels gagnés": [
+     49,
+     51
+    ]
+   },
    "starters": {
     "home": [
-     "Dame Gueye",
      "Louis Mafouta",
+     "Dame Gueye",
      "Lucas Calodat",
      "Daouda Traoré",
-     "Antoine Rabillard",
+     "Jean Vercruysse",
      "Lucas Buades",
      "Lucas Bretelle",
      "Harold Voyer",
@@ -8638,14 +8755,14 @@
      "Nicolas Kocik"
     ],
     "away": [
-     "Hakon Arnar Haraldsson",
+     "Soriba Diaoune",
      "Ayase Ueda",
      "Ethan Mbappé",
      "Benjamin André",
      "Nabil Bentaleb",
-     "Ngal Mukau",
+     "Hakon Arnar Haraldsson",
      "Romain Perraud",
-     "Alexsandro",
+     "Isaac Cossier",
      "Nathan Ngoy",
      "Maxima Goffi",
      "Berke Ozer"
@@ -8700,40 +8817,79 @@
    "id": 2688749,
    "competition": "Ligue 1",
    "kickoff": "2026-11-28T19:45:00Z",
-   "status": "",
-   "period": 1,
+   "status": "48'",
+   "period": 8,
    "home": "OGC Nice",
    "away": "ESTAC Troyes",
    "homeLink": "/fr/equipe/ogc-nice-262",
    "awayLink": "/fr/equipe/estac-troyes-700",
-   "hg": null,
-   "ag": null,
-   "goals": [],
+   "hg": 2,
+   "ag": 1,
+   "goals": [
+    {
+     "side": "home",
+     "min": 36,
+     "half": 1,
+     "kind": "but",
+     "player": "Elye Wahi"
+    },
+    {
+     "side": "away",
+     "min": 24,
+     "half": 1,
+     "kind": "but",
+     "player": "Mouhamed Diop"
+    },
+    {
+     "side": "home",
+     "min": 8,
+     "half": 1,
+     "kind": "but",
+     "player": "Youssouf Ndayishimiye"
+    }
+   ],
    "reds": [],
-   "stats": {},
+   "stats": {
+    "Possession": [
+     57,
+     43
+    ],
+    "Tirs": [
+     11,
+     7
+    ],
+    "Tirs cadrés": [
+     4,
+     2
+    ],
+    "Duels gagnés": [
+     47,
+     53
+    ]
+   },
    "starters": {
     "home": [
-     "Nathan N`Goumou Minpole",
+     "Elye Wahi",
      "Mohamed Amoura",
      "Sofiane Diop",
      "Niels Nkounkou",
-     "Hicham Boudaoui",
      "Axel Witsel",
+     "Hicham Boudaoui",
      "Jonathan Clauss",
-     "Xavier Mandza",
+     "Mohamed Abdelmonem",
      "Youssouf Ndayishimiye",
      "Alidu Seidu",
      "Yehvann Diouf"
     ],
     "away": [
-     "Renaud Ripart",
+     "Jeremy Le Douaron",
      "Kandet Diawara",
      "Mouhamed Diop",
      "Antoine Mille",
      "Merwan Ifnaoui",
      "Dermane Karim",
+     "Anis Ouzenadji",
      "Ismaël Boura",
-     "Junior Diaz",
      "Adrien Monfray",
      "Lucas Maronnier",
      "Hillel Konaté"
@@ -8744,34 +8900,59 @@
    "id": 2688750,
    "competition": "Ligue 1",
    "kickoff": "2026-11-28T19:45:00Z",
-   "status": "",
-   "period": 1,
+   "status": "47'",
+   "period": 8,
    "home": "PSG",
    "away": "FC Lorient",
    "homeLink": "/fr/equipe/psg-263",
    "awayLink": "/fr/equipe/fc-lorient-258",
-   "hg": null,
-   "ag": null,
-   "goals": [],
+   "hg": 1,
+   "ag": 0,
+   "goals": [
+    {
+     "side": "home",
+     "min": 32,
+     "half": 1,
+     "kind": "but",
+     "player": "Senny Mayulu"
+    }
+   ],
    "reds": [],
-   "stats": {},
+   "stats": {
+    "Possession": [
+     64,
+     36
+    ],
+    "Tirs": [
+     13,
+     1
+    ],
+    "Tirs cadrés": [
+     5,
+     0
+    ],
+    "Duels gagnés": [
+     32,
+     70
+    ]
+   },
    "starters": {
     "home": [
      "Mika Godts",
-     "Ferran Torres",
-     "Maghnes Akliouche",
-     "Fabián Ruiz",
-     "Vitinha",
      "Senny Mayulu",
+     "Ousmane Dembélé",
+     "Dro Fernández",
+     "Vitinha",
+     "Warren Zaïre-Emery",
      "Lucas Hernandez",
      "Willian Pacho",
-     "Illia Zabarnyi",
-     "Warren Zaïre-Emery",
+     "Marquinhos",
+     "Achraf Hakimi",
      "Matvey Safonov"
     ],
     "away": [
-     "Oluwatosin Aiyegun",
-     "Gabin Bernardeau",
+     "Mamadou Koné",
+     "Souleymane Faye",
      "Jean-Victor Makengo",
      "Arsène Kouassi",
      "Arthur Avom",
@@ -11228,7 +11409,7 @@
   ]
  },
  "backfilled": true,
- "fetchedAt": "2026-11-28T15:34+00:00",
+ "fetchedAt": "2026-11-28T20:50+00:00",
  "schedule": {
   "AJ Auxerre": [
    {
