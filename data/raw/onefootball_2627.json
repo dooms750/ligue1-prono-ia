@@ -9078,24 +9078,77 @@
    "id": 2688751,
    "competition": "Ligue 1",
    "kickoff": "2026-11-29T16:15:00Z",
-   "status": "",
-   "period": 1,
+   "status": "Fin du match",
+   "period": 11,
    "home": "Toulouse FC",
    "away": "Stade Rennais",
    "homeLink": "/fr/equipe/toulouse-fc-267",
    "awayLink": "/fr/equipe/stade-rennais-264",
-   "hg": null,
-   "ag": null,
-   "goals": [],
+   "hg": 3,
+   "ag": 2,
+   "goals": [
+    {
+     "side": "home",
+     "min": 2,
+     "half": 1,
+     "kind": "but",
+     "player": "Sion Oppong"
+    },
+    {
+     "side": "home",
+     "min": 21,
+     "half": 1,
+     "kind": "penalty",
+     "player": "Casper Tengstedt"
+    },
+    {
+     "side": "home",
+     "min": 63,
+     "half": 2,
+     "kind": "but",
+     "player": "Thomas Jørgensen"
+    },
+    {
+     "side": "away",
+     "min": 95,
+     "half": 2,
+     "kind": "but",
+     "player": "Estéban Lepaul"
+    },
+    {
+     "side": "away",
+     "min": 102,
+     "half": 2,
+     "kind": "penalty",
+     "player": "Estéban Lepaul"
+    }
+   ],
    "reds": [],
-   "stats": {},
+   "stats": {
+    "Possession": [
+     38,
+     62
+    ],
+    "Tirs": [
+     9,
+     22
+    ],
+    "Tirs cadrés": [
+     4,
+     7
+    ],
+    "Duels gagnés": [
+     53,
+     47
+    ]
+   },
    "starters": {
     "home": [
      "Casper Tengstedt",
      "Jacen Russell-Rowe",
      "Sion Oppong",
-     "Niko Sigur",
      "Cristian Casseres",
+     "Niko Sigur",
      "Thomas Jørgensen",
      "Christ Tapé",
      "Rasmus Nicolaisen",
@@ -9105,15 +9158,15 @@
     ],
     "away": [
      "Estéban Lepaul",
-     "Boulaye Dia",
      "Mousa Al-Taamari",
-     "Valentin Rongier",
      "Sebastian Szymański",
-     "Aboubakar Nagida",
-     "Anthony Rouault",
+     "Boulaye Dia",
      "Henrick Do Marcolino",
-     "Abdelhamid Aït Boudlal",
+     "Valentin Rongier",
      "Quentin Merlin",
+     "Anthony Rouault",
+     "Abdelhamid Aït Boudlal",
+     "Aboubakar Nagida",
      "Kilian Belazzoug"
     ]
    }
@@ -11558,7 +11611,7 @@
   ]
  },
  "backfilled": true,
- "fetchedAt": "2026-11-29T15:36+00:00",
+ "fetchedAt": "2026-11-29T19:05+00:00",
  "schedule": {
   "AJ Auxerre": [
    {
