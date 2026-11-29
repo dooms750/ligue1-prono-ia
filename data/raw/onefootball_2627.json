@@ -8522,8 +8522,8 @@
    "id": 2688744,
    "competition": "Ligue 1",
    "kickoff": "2026-11-29T14:00:00Z",
-   "status": "73'",
-   "period": 8,
+   "status": "Fin du match",
+   "period": 11,
    "home": "AJ Auxerre",
    "away": "Olympique de Marseille",
    "homeLink": "/fr/equipe/aj-auxerre-253",
@@ -8533,17 +8533,17 @@
    "goals": [
     {
      "side": "away",
-     "min": 49,
-     "half": 1,
-     "kind": "penalty",
-     "player": "Igor Paixao"
-    },
-    {
-     "side": "away",
      "min": 5,
      "half": 1,
      "kind": "but",
      "player": "Amine Gouiri"
+    },
+    {
+     "side": "away",
+     "min": 49,
+     "half": 1,
+     "kind": "penalty",
+     "player": "Igor Paixao"
     }
    ],
    "reds": [
@@ -8560,16 +8560,16 @@
      70
     ],
     "Tirs": [
-     16,
-     11
+     17,
+     13
     ],
     "Tirs cadrés": [
-     3,
+     4,
      5
     ],
     "Duels gagnés": [
-     51,
-     49
+     53,
+     47
     ]
    },
    "starters": {
@@ -8854,42 +8854,95 @@
    "id": 2688748,
    "competition": "Ligue 1",
    "kickoff": "2026-11-29T19:45:00Z",
-   "status": "",
-   "period": 1,
+   "status": "Fin du match",
+   "period": 11,
    "home": "Olympique Lyonnais",
    "away": "AS Monaco",
    "homeLink": "/fr/equipe/olympique-lyonnais-19",
    "awayLink": "/fr/equipe/as-monaco-259",
-   "hg": null,
-   "ag": null,
-   "goals": [],
+   "hg": 1,
+   "ag": 3,
+   "goals": [
+    {
+     "side": "home",
+     "min": 15,
+     "half": 1,
+     "kind": "but",
+     "player": "Keito Nakamura"
+    },
+    {
+     "side": "away",
+     "min": 23,
+     "half": 1,
+     "kind": "but",
+     "player": "Matthis Abline"
+    },
+    {
+     "side": "away",
+     "min": 71,
+     "half": 2,
+     "kind": "but",
+     "player": "Vanderson"
+    },
+    {
+     "side": "home",
+     "min": 91,
+     "half": 2,
+     "kind": "refuse",
+     "player": "Nicolás Tagliafico"
+    },
+    {
+     "side": "away",
+     "min": 100,
+     "half": 2,
+     "kind": "but",
+     "player": "Folarin Balogun"
+    }
+   ],
    "reds": [],
-   "stats": {},
+   "stats": {
+    "Possession": [
+     61,
+     39
+    ],
+    "Tirs": [
+     13,
+     16
+    ],
+    "Tirs cadrés": [
+     2,
+     6
+    ],
+    "Duels gagnés": [
+     52,
+     48
+    ]
+   },
    "starters": {
     "home": [
      "Keito Nakamura",
-     "Loïs Openda",
      "Khalis Merah",
-     "Corentin Tolisso",
-     "Tanner Tessmann",
      "Ernest Nuamah",
      "Abner Vinicius Da Silva Santos",
+     "Corentin Tolisso",
+     "Tanner Tessmann",
+     "Ruben Kluivert",
      "Moussa Niakhaté",
      "Felix Bacher",
      "Zachary Athekame",
      "Dominik Greif"
     ],
     "away": [
+     "Folarin Balogun",
      "Matthis Abline",
-     "Mathys Detourbet",
      "Takumi Minamino",
-     "Flávio Nazinho",
-     "Denis Zakaria",
+     "Christian Mawissa",
      "Lamine Camara",
+     "Denis Zakaria",
      "Vanderson",
-     "Jordan Teze",
      "Eric Dier",
      "Sadibou Sané",
+     "Jordan Teze",
      "Lukas Hradecky"
     ]
    }
@@ -10490,134 +10543,166 @@
     "home": [],
     "away": []
    }
+  },
+  "2688818": {
+   "id": 2688818,
+   "competition": "Ligue 1",
+   "kickoff": "2027-02-13T12:00:00Z",
+   "status": "",
+   "period": 1,
+   "home": "LOSC",
+   "away": "OGC Nice",
+   "homeLink": "/fr/equipe/losc-257",
+   "awayLink": "/fr/equipe/ogc-nice-262",
+   "hg": null,
+   "ag": null,
+   "goals": [],
+   "reds": [],
+   "stats": {},
+   "starters": {
+    "home": [],
+    "away": []
+   }
   }
  },
  "news": {
   "AJ Auxerre": [
    {
+    "title": "AJ Auxerre - Will Still accuse le coup après la défaite face à l'OM et fait une sortie lunaire",
+    "publisher": "MadeInFOOT",
+    "time": "2026-11-29T21:23:00Z",
+    "url": "https://onefootball.com/fr/news/aj-auxerre-will-still-accuse-le-coup-apres-la-defaite-face-a-lom-et-fait-une-sortie-lunaire-43866894"
+   },
+   {
+    "title": "OM : le message fort d’Himad Abdelli après la victoire à Auxerre",
+    "publisher": "BeFootball",
+    "time": "2026-11-29T20:14:00Z",
+    "url": "https://onefootball.com/fr/news/om-le-message-fort-dhimad-abdelli-apres-la-victoire-a-auxerre-43866547"
+   },
+   {
+    "title": "OM - La réaction forte de Bruno Genesio après le retour provisoire de l'OM sur le podium",
+    "publisher": "MadeInFOOT",
+    "time": "2026-11-29T16:53:00Z",
+    "url": "https://onefootball.com/fr/news/om-la-reaction-forte-de-bruno-genesio-apres-le-retour-provisoire-de-lom-sur-le-podium-43865273"
+   },
+   {
+    "title": "OM - La joie de Pierre-Emile Højbjerg après le retour provisoire des Marseillais sur le podium",
+    "publisher": "MadeInFOOT",
+    "time": "2026-11-29T16:40:00Z",
+    "url": "https://onefootball.com/fr/news/om-la-joie-de-pierre-emile-hojbjerg-apres-le-retour-provisoire-des-marseillais-sur-le-podium-43865201"
+   },
+   {
+    "title": "OM : buteur face à Auxerre, Gouiri dépasse Thomasson et s'offre une nouvelle distinction en Ligue 1",
+    "publisher": "OnzeMondial",
+    "time": "2026-11-29T16:25:00Z",
+    "url": "https://onefootball.com/fr/news/om-buteur-face-a-auxerre-gouiri-depasse-thomasson-et-soffre-une-nouvelle-distinction-en-ligue-1-43865095"
+   },
+   {
+    "title": "OM - L'immense compliment de Djibril Cissé à Amine Gouiri !",
+    "publisher": "MadeInFOOT",
+    "time": "2026-11-29T16:15:00Z",
+    "url": "https://onefootball.com/fr/news/om-limmense-compliment-de-djibril-cisse-a-amine-gouiri-43865064"
+   },
+   {
+    "title": "AJ Auxerre : les chiffres alarmants d’une équipe en difficulté",
+    "publisher": "Morning Foot",
+    "time": "2026-11-29T16:07:35Z",
+    "url": "https://onefootball.com/fr/news/aj-auxerre-les-chiffres-alarmants-dune-equipe-en-difficulte-43865030"
+   },
+   {
+    "title": "L'OM fait le boulot à Auxerre et s'installe sur le podium en attendant l'OL !",
+    "publisher": "OnzeMondial",
+    "time": "2026-11-29T15:58:00Z",
+    "url": "https://onefootball.com/fr/news/lom-fait-le-boulot-a-auxerre-et-sinstalle-sur-le-podium-en-attendant-lol-43864909"
+   },
+   {
+    "title": "L’OM se relève à Auxerre et grimpe provisoirement sur le podium",
+    "publisher": "Foot National",
+    "time": "2026-11-29T15:58:00Z",
+    "url": "https://onefootball.com/fr/news/lom-se-releve-a-auxerre-et-grimpe-provisoirement-sur-le-podium-43864934"
+   },
+   {
     "title": "OM - Amine Gouiri affole les compteurs et égale une performance d'André-Pierre Gignac vieille de près de 13 ans",
     "publisher": "MadeInFOOT",
     "time": "2026-11-29T14:53:00Z",
     "url": "https://onefootball.com/fr/news/om-amine-gouiri-affole-les-compteurs-et-egale-une-performance-dandre-pierre-gignac-vieille-de-pres-de-13-ans-43864508"
-   },
-   {
-    "title": "OM : encore buteur face à Auxerre, la folle série de Gouiri sous Genesio",
-    "publisher": "OnzeMondial",
-    "time": "2026-11-29T14:40:00Z",
-    "url": "https://onefootball.com/fr/news/om-encore-buteur-face-a-auxerre-la-folle-serie-de-gouiri-sous-genesio-43864442"
-   },
-   {
-    "title": "Auxerre – OM : les choix forts de Bruno Genesio pour le onze de départ",
-    "publisher": "BeFootball",
-    "time": "2026-11-29T13:39:06Z",
-    "url": "https://onefootball.com/fr/news/auxerre-om-les-choix-forts-de-bruno-genesio-pour-le-onze-de-depart-43864101"
-   },
-   {
-    "title": "Auxerre - OM : Weah et Harit de retour dans le onze olympien, les compositions officielles",
-    "publisher": "OnzeMondial",
-    "time": "2026-11-29T13:09:00Z",
-    "url": "https://onefootball.com/fr/news/auxerre-om-weah-et-harit-de-retour-dans-le-onze-olympien-les-compositions-officielles-43863895"
-   },
-   {
-    "title": "AJ Auxerre - Cinq absents et un retour dans le groupe de l'AJA pour la réception de l'OM",
-    "publisher": "MadeInFOOT",
-    "time": "2026-11-29T12:10:00Z",
-    "url": "https://onefootball.com/fr/news/aj-auxerre-cinq-absents-et-un-retour-dans-le-groupe-de-laja-pour-la-reception-de-lom-43863623"
-   },
-   {
-    "title": "La Totale : l'OM fait le break à Auxerre, Gouiri encore buteur",
-    "publisher": "OneFootball",
-    "time": "2026-11-29T11:46:02Z",
-    "url": "https://onefootball.com/fr/news/la-totale-lom-fait-le-break-a-auxerre-gouiri-encore-buteur-43863512"
-   },
-   {
-    "title": "AJ Auxerre : un gros pari de David Wantier tourne mal",
-    "publisher": "Morning Foot",
-    "time": "2026-11-29T09:30:59Z",
-    "url": "https://onefootball.com/fr/news/aj-auxerre-un-gros-pari-de-david-wantier-tourne-mal-43862843"
-   },
-   {
-    "title": "OM : Weah de retour dans le groupe contre Auxerre mais pas Kondogbia",
-    "publisher": "OnzeMondial",
-    "time": "2026-11-29T09:15:00Z",
-    "url": "https://onefootball.com/fr/news/om-weah-de-retour-dans-le-groupe-contre-auxerre-mais-pas-kondogbia-43862731"
-   },
-   {
-    "title": "Ligue 1 - AJ Auxerre - OM : les compos probables",
-    "publisher": "MadeInFOOT",
-    "time": "2026-11-29T07:40:00Z",
-    "url": "https://onefootball.com/fr/news/ligue-1-aj-auxerre-om-les-compos-probables-43862227"
-   },
-   {
-    "title": "AJ Auxerre – OM : l’OM de Genesio veut confirmer sous haute sécurité, compositions probables, chaîne TV et heure",
-    "publisher": "BeFootball",
-    "time": "2026-11-29T07:28:00Z",
-    "url": "https://onefootball.com/fr/news/aj-auxerre-om-lom-de-genesio-veut-confirmer-sous-haute-securite-compositions-probables-chaine-tv-et-heure-43862189"
    }
   ],
   "AS Monaco": [
    {
-    "title": "Lyon – Monaco : l’OL de Carlos Vicens, invaincu à domicile, face à une ASM en quête de rachat, compositions probables, chaîne TV et heure",
-    "publisher": "BeFootball",
-    "time": "2026-11-29T10:31:00Z",
-    "url": "https://onefootball.com/fr/news/lyon-monaco-lol-de-carlos-vicens-invaincu-a-domicile-face-a-une-asm-en-quete-de-rachat-compositions-probables-chaine-tv-et-heure-43863156"
+    "title": "AS Monaco - Filipe Luis explique comment il a agi pour renverser le match face à l'OL",
+    "publisher": "MadeInFOOT",
+    "time": "2026-11-29T22:36:00Z",
+    "url": "https://onefootball.com/fr/news/as-monaco-filipe-luis-explique-comment-il-a-agi-pour-renverser-le-match-face-a-lol-43867263"
    },
    {
-    "title": "OL-Monaco : les compositions probables de cette affiche de la 12ème journée de Ligue 1",
+    "title": "OL - Carlos Vicens débriefe le revers frustrant des Lyonnais face à l'AS Monaco",
+    "publisher": "MadeInFOOT",
+    "time": "2026-11-29T22:23:00Z",
+    "url": "https://onefootball.com/fr/news/ol-carlos-vicens-debriefe-le-revers-frustrant-des-lyonnais-face-a-las-monaco-43867171"
+   },
+   {
+    "title": "AS Monaco - La satisfaction du buteur Matthis Abline après le joli coup des Monégasques face à l'OL",
+    "publisher": "MadeInFOOT",
+    "time": "2026-11-29T22:13:00Z",
+    "url": "https://onefootball.com/fr/news/as-monaco-la-satisfaction-du-buteur-matthis-abline-apres-le-joli-coup-des-monegasques-face-a-lol-43867141"
+   },
+   {
+    "title": "OL-Monaco : Abline met le feu aux Gones, les Tops-Flops !",
     "publisher": "OnzeMondial",
-    "time": "2026-11-29T10:15:00Z",
-    "url": "https://onefootball.com/fr/news/ol-monaco-les-compositions-probables-de-cette-affiche-de-la-12eme-journee-de-ligue-1-43863049"
+    "time": "2026-11-29T21:50:00Z",
+    "url": "https://onefootball.com/fr/news/ol-monaco-abline-met-le-feu-aux-gones-les-tops-flops-43866994"
    },
    {
-    "title": "AS Monaco - Les nouvelles ne sont pas bonnes pour Paris Brunner, une longue indisponibilité se dessine",
+    "title": "OL - Keito Nakamura explique comment Lyon a craqué face à l'AS Monaco",
     "publisher": "MadeInFOOT",
-    "time": "2026-11-29T07:48:00Z",
-    "url": "https://onefootball.com/fr/news/as-monaco-les-nouvelles-ne-sont-pas-bonnes-pour-paris-brunner-une-longue-indisponibilite-se-dessine-43862283"
+    "time": "2026-11-29T21:50:00Z",
+    "url": "https://onefootball.com/fr/news/ol-keito-nakamura-explique-comment-lyon-a-craque-face-a-las-monaco-43867005"
    },
    {
-    "title": "Ligue 1 - OL - AS Monaco : les compos probables",
+    "title": "Ligue 1 - Les notes de OL - AS Monaco : les Monégasques profitent des cadeaux lyonnais et se relancent en championnat !",
     "publisher": "MadeInFOOT",
-    "time": "2026-11-29T07:20:00Z",
-    "url": "https://onefootball.com/fr/news/ligue-1-ol-as-monaco-les-compos-probables-43862132"
+    "time": "2026-11-29T21:47:00Z",
+    "url": "https://onefootball.com/fr/news/ligue-1-les-notes-de-ol-as-monaco-les-monegasques-profitent-des-cadeaux-lyonnais-et-se-relancent-en-championnat-43866990"
    },
    {
-    "title": "OL-Monaco : chaîne TV, streaming… À quelle heure et où suivre le choc de clôture de la 12ème journée de Ligue 1 ?",
+    "title": "Monaco s'impose sur la pelouse de l'OL et se relance pour l'Europe !",
     "publisher": "OnzeMondial",
-    "time": "2026-11-29T05:40:00Z",
-    "url": "https://onefootball.com/fr/news/ol-monaco-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-choc-de-cloture-de-la-12eme-journee-de-ligue-1-43861828"
+    "time": "2026-11-29T21:46:00Z",
+    "url": "https://onefootball.com/fr/news/monaco-simpose-sur-la-pelouse-de-lol-et-se-relance-pour-leurope-43866983"
    },
    {
-    "title": "OL - Six absents dans le groupe lyonnais pour la réception de l'AS Monaco",
+    "title": "Dans un choc somnolent, Monaco renverse Lyon et retrouve la victoire deux mois plus tard",
+    "publisher": "Foot National",
+    "time": "2026-11-29T21:42:00Z",
+    "url": "https://onefootball.com/fr/news/dans-un-choc-somnolent-monaco-renverse-lyon-et-retrouve-la-victoire-deux-mois-plus-tard-43866968"
+   },
+   {
+    "title": "OL - Loïs Openda forfait pour le choc face à l'AS Monaco",
     "publisher": "MadeInFOOT",
-    "time": "2026-11-28T19:20:00Z",
-    "url": "https://onefootball.com/fr/news/ol-six-absents-dans-le-groupe-lyonnais-pour-la-reception-de-las-monaco-43859638"
+    "time": "2026-11-29T19:40:00Z",
+    "url": "https://onefootball.com/fr/news/ol-lois-openda-forfait-pour-le-choc-face-a-las-monaco-43866320"
    },
    {
-    "title": "OL – ASM : le groupe monégasque",
+    "title": "OL-ASM : les compositions officielles",
     "publisher": "ASM-SUPPORTERS.FR",
-    "time": "2026-11-28T18:32:17Z",
-    "url": "https://onefootball.com/fr/news/ol-asm-le-groupe-monegasque-43859354"
-   },
-   {
-    "title": "OL-Monaco : Vicens devra faire sans deux joueurs majeurs",
-    "publisher": "OnzeMondial",
-    "time": "2026-11-28T15:31:00Z",
-    "url": "https://onefootball.com/fr/news/ol-monaco-vicens-devra-faire-sans-deux-joueurs-majeurs-43858128"
-   },
-   {
-    "title": "AS Monaco - Filipe Luis livre son analyse détaillée de l'OL version Carlos Vicens et annonce la couleur",
-    "publisher": "MadeInFOOT",
-    "time": "2026-11-28T14:27:00Z",
-    "url": "https://onefootball.com/fr/news/as-monaco-filipe-luis-livre-son-analyse-detaillee-de-lol-version-carlos-vicens-et-annonce-la-couleur-43857803"
-   },
-   {
-    "title": "OL - Les éloges de Carlos Vicens envers Loïs Openda !",
-    "publisher": "MadeInFOOT",
-    "time": "2026-11-28T12:22:00Z",
-    "url": "https://onefootball.com/fr/news/ol-les-eloges-de-carlos-vicens-envers-lois-openda-43857108"
+    "time": "2026-11-29T19:14:38Z",
+    "url": "https://onefootball.com/fr/news/ol-asm-les-compositions-officielles-43866149"
    }
   ],
   "Angers SCO": [
+   {
+    "title": "\"Beaucoup de choses s'entremêlent\" : les mots touchants de Didier Digard envers Bryan Bergougnoux",
+    "publisher": "Foot National",
+    "time": "2026-11-29T18:02:00Z",
+    "url": "https://onefootball.com/fr/news/beaucoup-de-choses-sentremelent-les-mots-touchants-de-didier-digard-envers-bryan-bergougnoux-43865677"
+   },
+   {
+    "title": "Pierre Ménès : « Angers sera en Ligue 2 l’année prochaine, avec Le Havre »",
+    "publisher": "ConsultantsFoot",
+    "time": "2026-11-29T16:30:21Z",
+    "url": "https://onefootball.com/fr/news/pierre-menes-angers-sera-en-ligue-2-lannee-prochaine-avec-le-havre-43865179"
+   },
    {
     "title": "Lens : Neymar, João Neves ... Abdallah Sima rejoint un cercle très fermé après son quintuplé contre Angers",
     "publisher": "OnzeMondial",
@@ -10665,18 +10750,6 @@
     "publisher": "MadeInFOOT",
     "time": "2026-11-28T15:21:00Z",
     "url": "https://onefootball.com/fr/news/ligue-1-angers-sco-rc-lens-les-compos-officielles-43858089"
-   },
-   {
-    "title": "Angers-Lens : les compos officielles !",
-    "publisher": "OnzeMondial",
-    "time": "2026-11-28T15:15:00Z",
-    "url": "https://onefootball.com/fr/news/angers-lens-les-compos-officielles-43858147"
-   },
-   {
-    "title": "Angers SCO - Deux retours et une absence dans le groupe angevin pour affronter le RC Lens",
-    "publisher": "MadeInFOOT",
-    "time": "2026-11-28T10:15:00Z",
-    "url": "https://onefootball.com/fr/news/angers-sco-deux-retours-et-une-absence-dans-le-groupe-angevin-pour-affronter-le-rc-lens-43856439"
    }
   ],
   "ESTAC Troyes": [
@@ -10743,6 +10816,12 @@
   ],
   "FC Lorient": [
    {
+    "title": "Pierre Ménès : « Il n’y déjà plus de suspense pour l’équipe qui va être championne »",
+    "publisher": "ConsultantsFoot",
+    "time": "2026-11-29T21:00:01Z",
+    "url": "https://onefootball.com/fr/news/pierre-menes-il-ny-deja-plus-de-suspense-pour-lequipe-qui-va-etre-championne-43866783"
+   },
+   {
     "title": "Maxime Chanot : « Cela peut être une solution »",
     "publisher": "ConsultantsFoot",
     "time": "2026-11-29T14:30:18Z",
@@ -10795,15 +10874,15 @@
     "publisher": "MadeInFOOT",
     "time": "2026-11-28T19:39:00Z",
     "url": "https://onefootball.com/fr/news/ligue-1-les-notes-de-psg-fc-lorient-paris-enchaine-un-nouveau-succes-en-l1-et-conforte-sa-premiere-place-43860426"
-   },
-   {
-    "title": "PSG-Lorient : Dembélé titulaire, Godts, Marquinhos de retour... les compos officielles !",
-    "publisher": "OnzeMondial",
-    "time": "2026-11-28T18:53:00Z",
-    "url": "https://onefootball.com/fr/news/psg-lorient-dembele-titulaire-godts-marquinhos-de-retour-les-compos-officielles-43859455"
    }
   ],
   "LOSC": [
+   {
+    "title": "Luiz Araujo remporte (encore) le championnat au Brésil",
+    "publisher": "Le Petit Lillois",
+    "time": "2026-11-29T19:32:00Z",
+    "url": "https://onefootball.com/fr/news/luiz-araujo-remporte-encore-le-championnat-au-bresil-43867018"
+   },
    {
     "title": "« GTA, GTA »... La réaction géniale des joueurs du Mans après le cadeau de Videira",
     "publisher": "OnzeMondial",
@@ -10857,15 +10936,21 @@
     "publisher": "fussball-news.de",
     "time": "2026-11-28T08:01:58Z",
     "url": "https://onefootball.com/fr/news/retour-trop-tot-lutilisation-de-musiala-interroge-au-bayern-43855766"
-   },
-   {
-    "title": "Ligue 1 - Le Mans FC - LOSC : les compos probables",
-    "publisher": "MadeInFOOT",
-    "time": "2026-11-28T07:30:00Z",
-    "url": "https://onefootball.com/fr/news/ligue-1-le-mans-fc-losc-les-compos-probables-43855607"
    }
   ],
   "Le Havre AC": [
+   {
+    "title": "Pierre Ménès : « Angers sera en Ligue 2 l’année prochaine, avec Le Havre »",
+    "publisher": "ConsultantsFoot",
+    "time": "2026-11-29T16:30:21Z",
+    "url": "https://onefootball.com/fr/news/pierre-menes-angers-sera-en-ligue-2-lannee-prochaine-avec-le-havre-43865179"
+   },
+   {
+    "title": "Ligue 1 : Le Havre fonce vers un triste record historique",
+    "publisher": "Morning Foot",
+    "time": "2026-11-29T15:30:56Z",
+    "url": "https://onefootball.com/fr/news/ligue-1-le-havre-fonce-vers-un-triste-record-historique-43864760"
+   },
    {
     "title": "Blue Crow sous le feu des critiques !",
     "publisher": "Doyens",
@@ -10913,18 +10998,6 @@
     "publisher": "BeFootball",
     "time": "2026-11-28T08:51:00Z",
     "url": "https://onefootball.com/fr/news/le-havre-strasbourg-deux-nouveaux-entraineurs-deja-dos-au-mur-compositions-probables-chaine-tv-et-heure-43856002"
-   },
-   {
-    "title": "Ligue 1 - Le Havre AC - RC Strasbourg : les compos probables",
-    "publisher": "MadeInFOOT",
-    "time": "2026-11-28T07:55:00Z",
-    "url": "https://onefootball.com/fr/news/ligue-1-le-havre-ac-rc-strasbourg-les-compos-probables-43855731"
-   },
-   {
-    "title": "Une belle initiative solidaire avant le match de demain !",
-    "publisher": "Doyens",
-    "time": "2026-11-27T16:29:54Z",
-    "url": "https://onefootball.com/fr/news/une-belle-initiative-solidaire-avant-le-match-de-demain-43852548"
    }
   ],
   "Le Mans FC": [
@@ -11053,129 +11126,177 @@
   ],
   "Olympique Lyonnais": [
    {
-    "title": "L'OL peut appuyer sur la perméabilité de Monaco en Ligue 1",
-    "publisher": "Olympique-et-Lyonnais",
-    "time": "2026-11-29T14:10:00Z",
-    "url": "https://onefootball.com/fr/news/lol-peut-appuyer-sur-la-permeabilite-de-monaco-en-ligue-1-43864271"
-   },
-   {
-    "title": "OL - Karl Toko Ekambi ne garde aucune rancoeur envers l'OL malgré une fin d'aventure conflictuelle avec les supporters",
+    "title": "OL - Carlos Vicens débriefe le revers frustrant des Lyonnais face à l'AS Monaco",
     "publisher": "MadeInFOOT",
-    "time": "2026-11-29T13:50:00Z",
-    "url": "https://onefootball.com/fr/news/ol-karl-toko-ekambi-ne-garde-aucune-rancoeur-envers-lol-malgre-une-fin-daventure-conflictuelle-avec-les-supporters-43864131"
+    "time": "2026-11-29T22:23:00Z",
+    "url": "https://onefootball.com/fr/news/ol-carlos-vicens-debriefe-le-revers-frustrant-des-lyonnais-face-a-las-monaco-43867171"
    },
    {
-    "title": "Ligue 1 : l'OL peut faire une belle opération comptable contre Monaco",
+    "title": "OL - Monaco (1-3) : le baromètre du match, ce qu’il faut retenir",
     "publisher": "Olympique-et-Lyonnais",
-    "time": "2026-11-29T13:20:00Z",
-    "url": "https://onefootball.com/fr/news/ligue-1-lol-peut-faire-une-belle-operation-comptable-contre-monaco-43863950"
+    "time": "2026-11-29T22:00:00Z",
+    "url": "https://onefootball.com/fr/news/ol-monaco-1-3-le-barometre-du-match-ce-quil-faut-retenir-43867053"
    },
    {
-    "title": "Filipe Luis (Monaco) juge l’OL version Vicens",
-    "publisher": "Olympique-et-Lyonnais",
-    "time": "2026-11-29T11:40:00Z",
-    "url": "https://onefootball.com/fr/news/filipe-luis-monaco-juge-lol-version-vicens-43863481"
-   },
-   {
-    "title": "Conscient de la fragilité de son poste, Vicens se voit \"sur la durée\" à l'OL",
-    "publisher": "Olympique-et-Lyonnais",
-    "time": "2026-11-29T10:50:00Z",
-    "url": "https://onefootball.com/fr/news/conscient-de-la-fragilite-de-son-poste-vicens-se-voit-sur-la-duree-a-lol-43863231"
-   },
-   {
-    "title": "Lyon – Monaco : l’OL de Carlos Vicens, invaincu à domicile, face à une ASM en quête de rachat, compositions probables, chaîne TV et heure",
-    "publisher": "BeFootball",
-    "time": "2026-11-29T10:31:00Z",
-    "url": "https://onefootball.com/fr/news/lyon-monaco-lol-de-carlos-vicens-invaincu-a-domicile-face-a-une-asm-en-quete-de-rachat-compositions-probables-chaine-tv-et-heure-43863156"
-   },
-   {
-    "title": "OL-Monaco : les compositions probables de cette affiche de la 12ème journée de Ligue 1",
+    "title": "OL-Monaco : Abline met le feu aux Gones, les Tops-Flops !",
     "publisher": "OnzeMondial",
-    "time": "2026-11-29T10:15:00Z",
-    "url": "https://onefootball.com/fr/news/ol-monaco-les-compositions-probables-de-cette-affiche-de-la-12eme-journee-de-ligue-1-43863049"
+    "time": "2026-11-29T21:50:00Z",
+    "url": "https://onefootball.com/fr/news/ol-monaco-abline-met-le-feu-aux-gones-les-tops-flops-43866994"
    },
    {
-    "title": "OL - Monaco : Jérôme Brisard, un bilan défavorable",
-    "publisher": "Olympique-et-Lyonnais",
-    "time": "2026-11-29T10:00:00Z",
-    "url": "https://onefootball.com/fr/news/ol-monaco-jerome-brisard-un-bilan-defavorable-43862948"
-   },
-   {
-    "title": "Ligue 1 : Monaco reste sur 6 matchs sans victoire avant l'OL",
-    "publisher": "Olympique-et-Lyonnais",
-    "time": "2026-11-29T08:30:00Z",
-    "url": "https://onefootball.com/fr/news/ligue-1-monaco-reste-sur-6-matchs-sans-victoire-avant-lol-43862499"
-   },
-   {
-    "title": "AS Monaco - Les nouvelles ne sont pas bonnes pour Paris Brunner, une longue indisponibilité se dessine",
+    "title": "OL - Keito Nakamura explique comment Lyon a craqué face à l'AS Monaco",
     "publisher": "MadeInFOOT",
-    "time": "2026-11-29T07:48:00Z",
-    "url": "https://onefootball.com/fr/news/as-monaco-les-nouvelles-ne-sont-pas-bonnes-pour-paris-brunner-une-longue-indisponibilite-se-dessine-43862283"
+    "time": "2026-11-29T21:50:00Z",
+    "url": "https://onefootball.com/fr/news/ol-keito-nakamura-explique-comment-lyon-a-craque-face-a-las-monaco-43867005"
+   },
+   {
+    "title": "Ligue 1 - Les notes de OL - AS Monaco : les Monégasques profitent des cadeaux lyonnais et se relancent en championnat !",
+    "publisher": "MadeInFOOT",
+    "time": "2026-11-29T21:47:00Z",
+    "url": "https://onefootball.com/fr/news/ligue-1-les-notes-de-ol-as-monaco-les-monegasques-profitent-des-cadeaux-lyonnais-et-se-relancent-en-championnat-43866990"
+   },
+   {
+    "title": "Monaco s'impose sur la pelouse de l'OL et se relance pour l'Europe !",
+    "publisher": "OnzeMondial",
+    "time": "2026-11-29T21:46:00Z",
+    "url": "https://onefootball.com/fr/news/monaco-simpose-sur-la-pelouse-de-lol-et-se-relance-pour-leurope-43866983"
+   },
+   {
+    "title": "Ligue 1 : l'OL s'incline contre Monaco et rate le coche",
+    "publisher": "Olympique-et-Lyonnais",
+    "time": "2026-11-29T21:45:39Z",
+    "url": "https://onefootball.com/fr/news/ligue-1-lol-sincline-contre-monaco-et-rate-le-coche-43866998"
+   },
+   {
+    "title": "Dans un choc somnolent, Monaco renverse Lyon et retrouve la victoire deux mois plus tard",
+    "publisher": "Foot National",
+    "time": "2026-11-29T21:42:00Z",
+    "url": "https://onefootball.com/fr/news/dans-un-choc-somnolent-monaco-renverse-lyon-et-retrouve-la-victoire-deux-mois-plus-tard-43866968"
+   },
+   {
+    "title": "OL - Loïs Openda forfait pour le choc face à l'AS Monaco",
+    "publisher": "MadeInFOOT",
+    "time": "2026-11-29T19:40:00Z",
+    "url": "https://onefootball.com/fr/news/ol-lois-openda-forfait-pour-le-choc-face-a-las-monaco-43866320"
+   },
+   {
+    "title": "Ligue 1 - OL - AS Monaco : les compos officielles, avec de la nouveauté côté lyonnais !",
+    "publisher": "MadeInFOOT",
+    "time": "2026-11-29T19:01:00Z",
+    "url": "https://onefootball.com/fr/news/ligue-1-ol-as-monaco-les-compos-officielles-avec-de-la-nouveaute-cote-lyonnais-43866063"
    }
   ],
   "Olympique de Marseille": [
    {
-    "title": "OM - Amine Gouiri affole les compteurs et égale une performance d'André-Pierre Gignac vieille de près de 13 ans",
-    "publisher": "MadeInFOOT",
-    "time": "2026-11-29T14:53:00Z",
-    "url": "https://onefootball.com/fr/news/om-amine-gouiri-affole-les-compteurs-et-egale-une-performance-dandre-pierre-gignac-vieille-de-pres-de-13-ans-43864508"
+    "title": "OM – L’OM a un calendrier chargé avant la trêve hivernale",
+    "publisher": "CoeurMarseillais",
+    "time": "2026-11-29T21:00:42Z",
+    "url": "https://onefootball.com/fr/news/om-lom-a-un-calendrier-charge-avant-la-treve-hivernale-43866767"
    },
    {
-    "title": "OM : encore buteur face à Auxerre, la folle série de Gouiri sous Genesio",
-    "publisher": "OnzeMondial",
-    "time": "2026-11-29T14:40:00Z",
-    "url": "https://onefootball.com/fr/news/om-encore-buteur-face-a-auxerre-la-folle-serie-de-gouiri-sous-genesio-43864442"
-   },
-   {
-    "title": "Auxerre – OM : les choix forts de Bruno Genesio pour le onze de départ",
+    "title": "OM : le message fort d’Himad Abdelli après la victoire à Auxerre",
     "publisher": "BeFootball",
-    "time": "2026-11-29T13:39:06Z",
-    "url": "https://onefootball.com/fr/news/auxerre-om-les-choix-forts-de-bruno-genesio-pour-le-onze-de-depart-43864101"
+    "time": "2026-11-29T20:14:00Z",
+    "url": "https://onefootball.com/fr/news/om-le-message-fort-dhimad-abdelli-apres-la-victoire-a-auxerre-43866547"
    },
    {
-    "title": "Auxerre-OM : Le onze officiel de Genesio",
-    "publisher": "CoeurMarseillais",
-    "time": "2026-11-29T13:12:21Z",
-    "url": "https://onefootball.com/fr/news/auxerre-om-le-onze-officiel-de-genesio-43863917"
-   },
-   {
-    "title": "Auxerre - OM : Weah et Harit de retour dans le onze olympien, les compositions officielles",
-    "publisher": "OnzeMondial",
-    "time": "2026-11-29T13:09:00Z",
-    "url": "https://onefootball.com/fr/news/auxerre-om-weah-et-harit-de-retour-dans-le-onze-olympien-les-compositions-officielles-43863895"
-   },
-   {
-    "title": "Auxerre-OM : Will Still élogieux envers Genesio",
-    "publisher": "CoeurMarseillais",
-    "time": "2026-11-29T13:00:58Z",
-    "url": "https://onefootball.com/fr/news/auxerre-om-will-still-elogieux-envers-genesio-43863853"
-   },
-   {
-    "title": "Alexandre Araujo : « On va prendre les passeports et les cartes d’identité à l’entrée du stade pour éviter ça… »",
+    "title": "Samir Nasri : « Je suis antiraciste donc… »",
     "publisher": "ConsultantsFoot",
-    "time": "2026-11-29T12:30:16Z",
-    "url": "https://onefootball.com/fr/news/alexandre-araujo-on-va-prendre-les-passeports-et-les-cartes-didentite-a-lentree-du-stade-pour-eviter-ca-43863700"
+    "time": "2026-11-29T20:02:29Z",
+    "url": "https://onefootball.com/fr/news/samir-nasri-je-suis-antiraciste-donc-43866475"
    },
    {
-    "title": "AJ Auxerre - Cinq absents et un retour dans le groupe de l'AJA pour la réception de l'OM",
+    "title": "OM - Bruno Genesio fait presque aussi bien que Roberto De Zerbi malgré un budget minime",
     "publisher": "MadeInFOOT",
-    "time": "2026-11-29T12:10:00Z",
-    "url": "https://onefootball.com/fr/news/aj-auxerre-cinq-absents-et-un-retour-dans-le-groupe-de-laja-pour-la-reception-de-lom-43863623"
+    "time": "2026-11-29T19:33:00Z",
+    "url": "https://onefootball.com/fr/news/om-bruno-genesio-fait-presque-aussi-bien-que-roberto-de-zerbi-malgre-un-budget-minime-43866294"
    },
    {
-    "title": "La Totale : l'OM fait le break à Auxerre, Gouiri encore buteur",
-    "publisher": "OneFootball",
-    "time": "2026-11-29T11:46:02Z",
-    "url": "https://onefootball.com/fr/news/la-totale-lom-fait-le-break-a-auxerre-gouiri-encore-buteur-43863512"
+    "title": "Auxerre-OM (0-2) Højbjerg satisfait de cette victoire",
+    "publisher": "CoeurMarseillais",
+    "time": "2026-11-29T18:00:27Z",
+    "url": "https://onefootball.com/fr/news/auxerre-om-0-2-hojbjerg-satisfait-de-cette-victoire-43865688"
    },
    {
-    "title": "OM - Nice : déjà une première grosse décision pour le choc ?",
+    "title": "OM : Genesio tient sa promesse et offre un superbe cadeau à ses joueurs",
     "publisher": "OnzeMondial",
-    "time": "2026-11-29T11:28:00Z",
-    "url": "https://onefootball.com/fr/news/om-nice-deja-une-premiere-grosse-decision-pour-le-choc-43863405"
+    "time": "2026-11-29T16:53:00Z",
+    "url": "https://onefootball.com/fr/news/om-genesio-tient-sa-promesse-et-offre-un-superbe-cadeau-a-ses-joueurs-43865267"
+   },
+   {
+    "title": "OM - La réaction forte de Bruno Genesio après le retour provisoire de l'OM sur le podium",
+    "publisher": "MadeInFOOT",
+    "time": "2026-11-29T16:53:00Z",
+    "url": "https://onefootball.com/fr/news/om-la-reaction-forte-de-bruno-genesio-apres-le-retour-provisoire-de-lom-sur-le-podium-43865273"
+   },
+   {
+    "title": "OM - La joie de Pierre-Emile Højbjerg après le retour provisoire des Marseillais sur le podium",
+    "publisher": "MadeInFOOT",
+    "time": "2026-11-29T16:40:00Z",
+    "url": "https://onefootball.com/fr/news/om-la-joie-de-pierre-emile-hojbjerg-apres-le-retour-provisoire-des-marseillais-sur-le-podium-43865201"
+   },
+   {
+    "title": "OM : buteur face à Auxerre, Gouiri dépasse Thomasson et s'offre une nouvelle distinction en Ligue 1",
+    "publisher": "OnzeMondial",
+    "time": "2026-11-29T16:25:00Z",
+    "url": "https://onefootball.com/fr/news/om-buteur-face-a-auxerre-gouiri-depasse-thomasson-et-soffre-une-nouvelle-distinction-en-ligue-1-43865095"
+   },
+   {
+    "title": "OM - L'immense compliment de Djibril Cissé à Amine Gouiri !",
+    "publisher": "MadeInFOOT",
+    "time": "2026-11-29T16:15:00Z",
+    "url": "https://onefootball.com/fr/news/om-limmense-compliment-de-djibril-cisse-a-amine-gouiri-43865064"
    }
   ],
   "PSG": [
+   {
+    "title": "Pierre Ménès : « Il n’y déjà plus de suspense pour l’équipe qui va être championne »",
+    "publisher": "ConsultantsFoot",
+    "time": "2026-11-29T21:00:01Z",
+    "url": "https://onefootball.com/fr/news/pierre-menes-il-ny-deja-plus-de-suspense-pour-lequipe-qui-va-etre-championne-43866783"
+   },
+   {
+    "title": "PSG : « Au service d’autres intérêts parallèles », Luis Campos dézingue les rumeurs, Nico Williams tranche !",
+    "publisher": "OnzeMondial",
+    "time": "2026-11-29T20:28:00Z",
+    "url": "https://onefootball.com/fr/news/psg-au-service-dautres-interets-paralleles-luis-campos-dezingue-les-rumeurs-nico-williams-tranche-43866608"
+   },
+   {
+    "title": "PSG/Lorient – Zaïre-Emery évoque la victoire et sa 200eme",
+    "publisher": "Parisfans.fr",
+    "time": "2026-11-29T20:00:27Z",
+    "url": "https://onefootball.com/fr/news/psglorient-zaire-emery-evoque-la-victoire-et-sa-200eme-43866419"
+   },
+   {
+    "title": "Jérôme Rothen : « Le Parc des Princes a été vidé de tous ces idiots qui foutaient le bordel »",
+    "publisher": "ConsultantsFoot",
+    "time": "2026-11-29T18:00:31Z",
+    "url": "https://onefootball.com/fr/news/jerome-rothen-le-parc-des-princes-a-ete-vide-de-tous-ces-idiots-qui-foutaient-le-bordel-43865711"
+   },
+   {
+    "title": "PSG/Lorient – Les supporters ont élu le meilleur joueur parisien, une grande première",
+    "publisher": "Parisfans.fr",
+    "time": "2026-11-29T18:00:08Z",
+    "url": "https://onefootball.com/fr/news/psglorient-les-supporters-ont-elu-le-meilleur-joueur-parisien-une-grande-premiere-43865666"
+   },
+   {
+    "title": "Loïc Tanzi : « Il a du mal à le comprendre »",
+    "publisher": "ConsultantsFoot",
+    "time": "2026-11-29T16:00:13Z",
+    "url": "https://onefootball.com/fr/news/loic-tanzi-il-a-du-mal-a-le-comprendre-43864945"
+   },
+   {
+    "title": "PSG/Lorient – Luis Enrique met en avant la force défensive de Lorient",
+    "publisher": "Parisfans.fr",
+    "time": "2026-11-29T16:00:07Z",
+    "url": "https://onefootball.com/fr/news/psglorient-luis-enrique-met-en-avant-la-force-defensive-de-lorient-43864942"
+   },
+   {
+    "title": "Walid Acherchour : « Il va falloir aller le chercher pour le sortir du onze… Il est indispensable »",
+    "publisher": "ConsultantsFoot",
+    "time": "2026-11-29T15:30:17Z",
+    "url": "https://onefootball.com/fr/news/walid-acherchour-il-va-falloir-aller-le-chercher-pour-le-sortir-du-onze-il-est-indispensable-43864733"
+   },
    {
     "title": "PSG – Ce témoignage qui a fait craquer Warren Zaïre-Emery",
     "publisher": "Parisfans.fr",
@@ -11187,54 +11308,6 @@
     "publisher": "ConsultantsFoot",
     "time": "2026-11-29T15:00:48Z",
     "url": "https://onefootball.com/fr/news/jerome-alonzo-aujourdhui-cest-lui-lespoir-43864588"
-   },
-   {
-    "title": "Maxime Chanot : « Cela peut être une solution »",
-    "publisher": "ConsultantsFoot",
-    "time": "2026-11-29T14:30:18Z",
-    "url": "https://onefootball.com/fr/news/maxime-chanot-cela-peut-etre-une-solution-43864372"
-   },
-   {
-    "title": "Vidéo PSG/Lorient – Une victoire réjouissante ?",
-    "publisher": "Parisfans.fr",
-    "time": "2026-11-29T14:08:31Z",
-    "url": "https://onefootball.com/fr/news/video-psglorient-une-victoire-rejouissante-43864239"
-   },
-   {
-    "title": "Coupe Intercontinentale - Les trois adversaires potentiels du PSG en finale",
-    "publisher": "MadeInFOOT",
-    "time": "2026-11-29T13:20:00Z",
-    "url": "https://onefootball.com/fr/news/coupe-intercontinentale-les-trois-adversaires-potentiels-du-psg-en-finale-43863941"
-   },
-   {
-    "title": "PSG/Lorient – Dujeux souligne la qualité parisienne et ses regrets",
-    "publisher": "Parisfans.fr",
-    "time": "2026-11-29T13:17:29Z",
-    "url": "https://onefootball.com/fr/news/psglorient-dujeux-souligne-la-qualite-parisienne-et-ses-regrets-43863953"
-   },
-   {
-    "title": "PSG - Le magnifique message de la grand-mère de Warren Zaïre-Emery qui fait fondre en larmes le Parisien (vidéo)",
-    "publisher": "MadeInFOOT",
-    "time": "2026-11-29T11:24:00Z",
-    "url": "https://onefootball.com/fr/news/psg-le-magnifique-message-de-la-grand-mere-de-warren-zaire-emery-qui-fait-fondre-en-larmes-le-parisien-video-43863381"
-   },
-   {
-    "title": "PSG : après avoir connu la gloire dans l'axe, Dembélé peut-il vraiment revenir à droite ?",
-    "publisher": "OnzeMondial",
-    "time": "2026-11-29T11:03:00Z",
-    "url": "https://onefootball.com/fr/news/psg-apres-avoir-connu-la-gloire-dans-laxe-dembele-peut-il-vraiment-revenir-a-droite-43863294"
-   },
-   {
-    "title": "Luis Enrique : \"Senny Mayulu, il vole !\"",
-    "publisher": "Stats Perform",
-    "time": "2026-11-29T09:09:16Z",
-    "url": "https://onefootball.com/fr/video/luis-enrique-senny-mayulu-il-vole-3Mm6TZOeJABiV2KDm0v7fSChTna"
-   },
-   {
-    "title": "Luis Enrique : \"Senny Mayulu, il vole !\"",
-    "publisher": "Stats Perform",
-    "time": "2026-11-29T09:08:53Z",
-    "url": "https://onefootball.com/fr/video/luis-enrique-senny-mayulu-il-vole-3Mm6oMMertJBpsH5ijLkiDvJTVC"
    }
   ],
   "Paris FC": [
@@ -11301,6 +11374,42 @@
   ],
   "RC Lens": [
    {
+    "title": "RC Lens : \"Je pensais que j'aurais trois matchs...\", Cahuzac brise le silence après son éviction à Lens",
+    "publisher": "OnzeMondial",
+    "time": "2026-11-29T19:26:00Z",
+    "url": "https://onefootball.com/fr/news/rc-lens-je-pensais-que-jaurais-trois-matchs-cahuzac-brise-le-silence-apres-son-eviction-a-lens-43866215"
+   },
+   {
+    "title": "RC Lens - Yannick Cahuzac sort du silence après son éviction du RC Lens",
+    "publisher": "MadeInFOOT",
+    "time": "2026-11-29T19:17:00Z",
+    "url": "https://onefootball.com/fr/news/rc-lens-yannick-cahuzac-sort-du-silence-apres-son-eviction-du-rc-lens-43866171"
+   },
+   {
+    "title": "\"Beaucoup de choses s'entremêlent\" : les mots touchants de Didier Digard envers Bryan Bergougnoux",
+    "publisher": "Foot National",
+    "time": "2026-11-29T18:02:00Z",
+    "url": "https://onefootball.com/fr/news/beaucoup-de-choses-sentremelent-les-mots-touchants-de-didier-digard-envers-bryan-bergougnoux-43865677"
+   },
+   {
+    "title": "[U19-J13] Après la Youth League, le RC Lens se fait peur mais ne s’arrête plus de gagner",
+    "publisher": "Lensois.com",
+    "time": "2026-11-29T16:50:09Z",
+    "url": "https://onefootball.com/fr/news/u19-j13-apres-la-youth-league-le-rc-lens-se-fait-peur-mais-ne-sarrete-plus-de-gagner-43865256"
+   },
+   {
+    "title": "Pierre Ménès : « Angers sera en Ligue 2 l’année prochaine, avec Le Havre »",
+    "publisher": "ConsultantsFoot",
+    "time": "2026-11-29T16:30:21Z",
+    "url": "https://onefootball.com/fr/news/pierre-menes-angers-sera-en-ligue-2-lannee-prochaine-avec-le-havre-43865179"
+   },
+   {
+    "title": "[L1-J12] Marseille retrouve le sourire et enfonce l’AJ Auxerre de Will Still",
+    "publisher": "Lensois.com",
+    "time": "2026-11-29T16:02:54Z",
+    "url": "https://onefootball.com/fr/news/l1-j12-marseille-retrouve-le-sourire-et-enfonce-laj-auxerre-de-will-still-43865021"
+   },
+   {
     "title": "[Vidéos] Le 29 novembre 2023, entre le cauchemar des pros et le bonheur des U19 du RC Lens à Arsenal",
     "publisher": "Lensois.com",
     "time": "2026-11-29T14:01:54Z",
@@ -11323,42 +11432,6 @@
     "publisher": "OnzeMondial",
     "time": "2026-11-29T10:01:00Z",
     "url": "https://onefootball.com/fr/news/lens-neymar-joao-neves-abdallah-sima-rejoint-un-cercle-tres-ferme-apres-son-quintuple-contre-angers-43862959"
-   },
-   {
-    "title": "[Vidéo] Angers – RC Lens : quand la caméra de l’arbitre nous plonge au cœur du match",
-    "publisher": "Lensois.com",
-    "time": "2026-11-29T09:02:33Z",
-    "url": "https://onefootball.com/fr/news/video-angers-rc-lens-quand-la-camera-de-larbitre-nous-plonge-au-coeur-du-match-43862659"
-   },
-   {
-    "title": "[Vidéo] A 10 jours de venir à Lens pour la Ligue des champions, Bodo/Glimt s’impose 6-0 face à KFUM",
-    "publisher": "Lensois.com",
-    "time": "2026-11-29T07:31:37Z",
-    "url": "https://onefootball.com/fr/news/video-a-10-jours-de-venir-a-lens-pour-la-ligue-des-champions-bodoglimt-simpose-6-0-face-a-kfum-43862205"
-   },
-   {
-    "title": "[CdF-8e tour] Prêté par le RC Lens, Gabin Capuano se qualifie pour les 32es avec Quevilly-Rouen",
-    "publisher": "Lensois.com",
-    "time": "2026-11-29T07:02:19Z",
-    "url": "https://onefootball.com/fr/news/cdf-8e-tour-prete-par-le-rc-lens-gabin-capuano-se-qualifie-pour-les-32es-avec-quevilly-rouen-43862058"
-   },
-   {
-    "title": "Angers – RC Lens (2-5) : une domination quasi totale des Artésiens, les stats de la rencontre",
-    "publisher": "Lensois.com",
-    "time": "2026-11-29T06:17:48Z",
-    "url": "https://onefootball.com/fr/news/angers-rc-lens-2-5-une-domination-quasi-totale-des-artesiens-les-stats-de-la-rencontre-43861946"
-   },
-   {
-    "title": "[L1-J12] Futur adversaire du RC Lens, Le Havre s’incline à domicile, Elye Wahi voit triple avec Nice",
-    "publisher": "Lensois.com",
-    "time": "2026-11-29T05:50:55Z",
-    "url": "https://onefootball.com/fr/news/l1-j12-futur-adversaire-du-rc-lens-le-havre-sincline-a-domicile-elye-wahi-voit-triple-avec-nice-43861845"
-   },
-   {
-    "title": "Ligue 1 : premier quintuplé depuis 2014, Abdallah Sima rejoint un cercle très fermé",
-    "publisher": "Foot National",
-    "time": "2026-11-29T04:02:00Z",
-    "url": "https://onefootball.com/fr/news/ligue-1-premier-quintuple-depuis-2014-abdallah-sima-rejoint-un-cercle-tres-ferme-43861674"
    }
   ],
   "RC Strasbourg": [
@@ -11487,16 +11560,52 @@
   ],
   "Stade Rennais": [
    {
+    "title": "Maxime Chanot : « Aujourd’hui, tu dois donner du temps à ton entraineur »",
+    "publisher": "ConsultantsFoot",
+    "time": "2026-11-29T22:00:55Z",
+    "url": "https://onefootball.com/fr/news/maxime-chanot-aujourdhui-tu-dois-donner-du-temps-a-ton-entraineur-43867100"
+   },
+   {
+    "title": "Stade Rennais - Sébastien Tambouret explique la nouvelle défaite de Rennes face au TFC",
+    "publisher": "MadeInFOOT",
+    "time": "2026-11-29T20:15:00Z",
+    "url": "https://onefootball.com/fr/news/stade-rennais-sebastien-tambouret-explique-la-nouvelle-defaite-de-rennes-face-au-tfc-43866583"
+   },
+   {
+    "title": "Toulouse - Stade rennais : Rennes poursuit sa chute",
+    "publisher": "Stade Rennais Online",
+    "time": "2026-11-29T18:45:07Z",
+    "url": "https://onefootball.com/fr/news/toulouse-stade-rennais-rennes-poursuit-sa-chute-43865962"
+   },
+   {
+    "title": "Kévin Diaz : « On n’a jamais retrouvé le feu qu’il avait dans les yeux »",
+    "publisher": "ConsultantsFoot",
+    "time": "2026-11-29T18:30:26Z",
+    "url": "https://onefootball.com/fr/news/kevin-diaz-on-na-jamais-retrouve-le-feu-quil-avait-dans-les-yeux-43865910"
+   },
+   {
+    "title": "Ligue 1 - Les notes de TFC - Stade Rennais : Toulouse régale et finit par se faire peur face à des Rennais toujours malades",
+    "publisher": "MadeInFOOT",
+    "time": "2026-11-29T18:19:00Z",
+    "url": "https://onefootball.com/fr/news/ligue-1-les-notes-de-tfc-stade-rennais-toulouse-regale-et-finit-par-se-faire-peur-face-a-des-rennais-toujours-malades-43865780"
+   },
+   {
+    "title": "Malgré un doublé tardif de Lepaul, Rennes s'incline à Toulouse qui passe dans le top 10 !",
+    "publisher": "OnzeMondial",
+    "time": "2026-11-29T18:18:00Z",
+    "url": "https://onefootball.com/fr/news/malgre-un-double-tardif-de-lepaul-rennes-sincline-a-toulouse-qui-passe-dans-le-top-10-43865774"
+   },
+   {
+    "title": "Ligue 1 : plus réaliste, Toulouse enfonce Rennes et remonte dans le top 10",
+    "publisher": "Foot National",
+    "time": "2026-11-29T18:14:00Z",
+    "url": "https://onefootball.com/fr/news/ligue-1-plus-realiste-toulouse-enfonce-rennes-et-remonte-dans-le-top-10-43865787"
+   },
+   {
     "title": "Ligue 1 - TFC - Stade Rennais : les compos officielles",
     "publisher": "MadeInFOOT",
     "time": "2026-11-29T15:20:00Z",
     "url": "https://onefootball.com/fr/news/ligue-1-tfc-stade-rennais-les-compos-officielles-43864684"
-   },
-   {
-    "title": "Toulouse - Rennes : les compositions officielles",
-    "publisher": "OnzeMondial",
-    "time": "2026-11-29T15:16:00Z",
-    "url": "https://onefootball.com/fr/news/toulouse-rennes-les-compositions-officielles-43864643"
    },
    {
     "title": "Tidiany M’Bo : « J’attends le club qui aura les couilles de dire ‘vous passez en autogestion, vous allez choisir comment vous jouez’ »",
@@ -11509,56 +11618,32 @@
     "publisher": "ConsultantsFoot",
     "time": "2026-11-29T13:00:02Z",
     "url": "https://onefootball.com/fr/news/margot-dumont-il-faut-un-vrai-coup-de-balai-dans-le-club-43863824"
-   },
-   {
-    "title": "Sébastien Tambouret : « Je pense qu’ils vont vouloir aussi nous tester »",
-    "publisher": "Stade Rennais Online",
-    "time": "2026-11-29T11:25:05Z",
-    "url": "https://onefootball.com/fr/news/sebastien-tambouret-je-pense-quils-vont-vouloir-aussi-nous-tester-43863383"
-   },
-   {
-    "title": "Stade Rennais - Un retour et cinq absents dans le groupe rennais pour affronter le TFC",
-    "publisher": "MadeInFOOT",
-    "time": "2026-11-29T10:27:00Z",
-    "url": "https://onefootball.com/fr/news/stade-rennais-un-retour-et-cinq-absents-dans-le-groupe-rennais-pour-affronter-le-tfc-43863132"
-   },
-   {
-    "title": "José Pierre-Fanfan : « On n’avait pas non plus forcément le sentiment qu’il avait les leviers »",
-    "publisher": "ConsultantsFoot",
-    "time": "2026-11-29T10:00:49Z",
-    "url": "https://onefootball.com/fr/news/jose-pierre-fanfan-on-navait-pas-non-plus-forcement-le-sentiment-quil-avait-les-leviers-43863006"
-   },
-   {
-    "title": "Toulouse - Stade rennais : Tambouret n’exclut pas un retour à une défense à quatre",
-    "publisher": "Stade Rennais Online",
-    "time": "2026-11-29T09:20:06Z",
-    "url": "https://onefootball.com/fr/news/toulouse-stade-rennais-tambouret-nexclut-pas-un-retour-a-une-defense-a-quatre-43862747"
-   },
-   {
-    "title": "Sage pour remplacer Haise, Rennes a pris une première décision",
-    "publisher": "OnzeMondial",
-    "time": "2026-11-29T09:01:00Z",
-    "url": "https://onefootball.com/fr/news/sage-pour-remplacer-haise-rennes-a-pris-une-premiere-decision-43862642"
-   },
-   {
-    "title": "Dominique Armand : « Il y a un mois, ils étaient leaders de Ligue 1… »",
-    "publisher": "ConsultantsFoot",
-    "time": "2026-11-29T08:30:18Z",
-    "url": "https://onefootball.com/fr/news/dominique-armand-il-y-a-un-mois-ils-etaient-leaders-de-ligue-1-43862533"
    }
   ],
   "Toulouse FC": [
+   {
+    "title": "Ligue 1 - Les notes de TFC - Stade Rennais : Toulouse régale et finit par se faire peur face à des Rennais toujours malades",
+    "publisher": "MadeInFOOT",
+    "time": "2026-11-29T18:19:00Z",
+    "url": "https://onefootball.com/fr/news/ligue-1-les-notes-de-tfc-stade-rennais-toulouse-regale-et-finit-par-se-faire-peur-face-a-des-rennais-toujours-malades-43865780"
+   },
+   {
+    "title": "Malgré un doublé tardif de Lepaul, Rennes s'incline à Toulouse qui passe dans le top 10 !",
+    "publisher": "OnzeMondial",
+    "time": "2026-11-29T18:18:00Z",
+    "url": "https://onefootball.com/fr/news/malgre-un-double-tardif-de-lepaul-rennes-sincline-a-toulouse-qui-passe-dans-le-top-10-43865774"
+   },
+   {
+    "title": "Ligue 1 : plus réaliste, Toulouse enfonce Rennes et remonte dans le top 10",
+    "publisher": "Foot National",
+    "time": "2026-11-29T18:14:00Z",
+    "url": "https://onefootball.com/fr/news/ligue-1-plus-realiste-toulouse-enfonce-rennes-et-remonte-dans-le-top-10-43865787"
+   },
    {
     "title": "Ligue 1 - TFC - Stade Rennais : les compos officielles",
     "publisher": "MadeInFOOT",
     "time": "2026-11-29T15:20:00Z",
     "url": "https://onefootball.com/fr/news/ligue-1-tfc-stade-rennais-les-compos-officielles-43864684"
-   },
-   {
-    "title": "Toulouse - Rennes : les compositions officielles",
-    "publisher": "OnzeMondial",
-    "time": "2026-11-29T15:16:00Z",
-    "url": "https://onefootball.com/fr/news/toulouse-rennes-les-compositions-officielles-43864643"
    },
    {
     "title": "Stade Rennais - Un retour et cinq absents dans le groupe rennais pour affronter le TFC",
@@ -11595,23 +11680,11 @@
     "publisher": "MAIK mit AI",
     "time": "2026-11-29T00:00:00Z",
     "url": "https://onefootball.com/fr/news/restes-au-psg-pas-plus-que-doublure-43862748"
-   },
-   {
-    "title": "Auxerre, Paris FC, Toulouse... la DNCG rend ses premiers verdicts !",
-    "publisher": "OnzeMondial",
-    "time": "2026-11-24T17:55:00Z",
-    "url": "https://onefootball.com/fr/news/auxerre-paris-fc-toulouse-la-dncg-rend-ses-premiers-verdicts-43832436"
-   },
-   {
-    "title": "Mercato TFC - Les dirigeants du Toulouse FC s'activent pour prolonger Guillaume Restes !",
-    "publisher": "MadeInFOOT",
-    "time": "2026-11-23T18:26:00Z",
-    "url": "https://onefootball.com/fr/news/mercato-tfc-les-dirigeants-du-toulouse-fc-sactivent-pour-prolonger-guillaume-restes-43826770"
    }
   ]
  },
  "backfilled": true,
- "fetchedAt": "2026-11-29T19:05+00:00",
+ "fetchedAt": "2026-11-29T23:09+00:00",
  "schedule": {
   "AJ Auxerre": [
    {
@@ -11750,13 +11823,6 @@
   ],
   "AS Monaco": [
    {
-    "kickoff": "2026-10-10T18:45:00Z",
-    "competition": "Ligue 1",
-    "home": "AS Monaco",
-    "away": "Toulouse FC",
-    "link": "/fr/match/2688693"
-   },
-   {
     "kickoff": "2026-10-15T16:45:00Z",
     "competition": "UEFA Ligue Conférence",
     "home": "CSKA Sofia",
@@ -11881,6 +11947,13 @@
     "home": "AS Monaco",
     "away": "PSG",
     "link": "/fr/match/2688802"
+   },
+   {
+    "kickoff": "2027-02-06T12:00:00Z",
+    "competition": "Ligue 1",
+    "home": "AJ Auxerre",
+    "away": "AS Monaco",
+    "link": "/fr/match/2688806"
    }
   ],
   "Angers SCO": [
@@ -12830,13 +12903,6 @@
   ],
   "Olympique Lyonnais": [
    {
-    "kickoff": "2026-10-09T18:45:00Z",
-    "competition": "Ligue 1",
-    "home": "RC Lens",
-    "away": "Olympique Lyonnais",
-    "link": "/fr/match/2688690"
-   },
-   {
     "kickoff": "2026-10-15T16:45:00Z",
     "competition": "UEFA Europa League",
     "home": "Olympique Lyonnais",
@@ -12961,6 +13027,13 @@
     "home": "Olympique Lyonnais",
     "away": "Bayer Leverkusen",
     "link": "/fr/match/2732345"
+   },
+   {
+    "kickoff": "2027-01-31T19:45:00Z",
+    "competition": "Ligue 1",
+    "home": "Olympique Lyonnais",
+    "away": "LOSC",
+    "link": "/fr/match/2688800"
    }
   ],
   "Olympique de Marseille": [
@@ -13775,13 +13848,6 @@
   ],
   "Stade Rennais": [
    {
-    "kickoff": "2026-10-11T15:15:00Z",
-    "competition": "Ligue 1",
-    "home": "Stade Rennais",
-    "away": "AJ Auxerre",
-    "link": "/fr/match/2688696"
-   },
-   {
     "kickoff": "2026-10-15T19:00:00Z",
     "competition": "UEFA Europa League",
     "home": "Stade Rennais",
@@ -13906,16 +13972,16 @@
     "home": "Sparta Prague",
     "away": "Stade Rennais",
     "link": "/fr/match/2732340"
+   },
+   {
+    "kickoff": "2027-01-31T14:00:00Z",
+    "competition": "Ligue 1",
+    "home": "Stade Rennais",
+    "away": "FC Lorient",
+    "link": "/fr/match/2688804"
    }
   ],
   "Toulouse FC": [
-   {
-    "kickoff": "2026-09-03T18:45:00Z",
-    "competition": "Ligue 1",
-    "home": "Toulouse FC",
-    "away": "LOSC",
-    "link": "/fr/match/2688669"
-   },
    {
     "kickoff": "2026-09-12T18:45:00Z",
     "competition": "Ligue 1",
@@ -14041,6 +14107,13 @@
     "home": "Toulouse FC",
     "away": "AS Monaco",
     "link": "/fr/match/2688823"
+   },
+   {
+    "kickoff": "2027-02-20T12:00:00Z",
+    "competition": "Ligue 1",
+    "home": "Stade Rennais",
+    "away": "Toulouse FC",
+    "link": "/fr/match/2688831"
    }
   ]
  },
