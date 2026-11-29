@@ -6,8 +6,8 @@
   "lastResult": "2026-11-28",
   "lastMatchday": 12,
   "nextMatchday": 13,
-  "fetchedAt": "2026-11-29T01:57+00:00",
-  "generatedAt": "2026-11-29T01:57+00:00",
+  "fetchedAt": "2026-11-29T15:36+00:00",
+  "generatedAt": "2026-11-29T15:40+00:00",
   "checks": {
    "compared": 105,
    "agree": 105,
@@ -19,11 +19,11 @@
     "id": "onefootball",
     "label": "OneFootball (matchs, compos, presse)",
     "status": "ok",
-    "lastOk": "2026-11-28T22:48+00:00",
-    "lastAttempt": "2026-11-28T22:48+00:00",
+    "lastOk": "2026-11-29T15:36+00:00",
+    "lastAttempt": "2026-11-29T15:36+00:00",
     "error": null,
     "failures": 0,
-    "count": 173
+    "count": 174
    },
    {
     "id": "onefootball_quick",
@@ -39,8 +39,8 @@
     "id": "espn",
     "label": "ESPN (scores à la pause)",
     "status": "ok",
-    "lastOk": "2026-11-29T01:57+00:00",
-    "lastAttempt": "2026-11-29T01:57+00:00",
+    "lastOk": "2026-11-29T15:38+00:00",
+    "lastAttempt": "2026-11-29T15:38+00:00",
     "error": null,
     "failures": 0,
     "count": 105
@@ -49,18 +49,18 @@
     "id": "weather",
     "label": "Prévisions météo (Open-Meteo)",
     "status": "ok",
-    "lastOk": "2026-11-28T22:50+00:00",
-    "lastAttempt": "2026-11-28T22:50+00:00",
+    "lastOk": "2026-11-29T15:38+00:00",
+    "lastAttempt": "2026-11-29T15:38+00:00",
     "error": null,
     "failures": 0,
-    "count": 15
+    "count": 18
    },
    {
     "id": "footballdata",
     "label": "football-data.co.uk (cotes)",
     "status": "ok",
-    "lastOk": "2026-11-28T22:51+00:00",
-    "lastAttempt": "2026-11-28T22:51+00:00",
+    "lastOk": "2026-11-29T15:39+00:00",
+    "lastAttempt": "2026-11-29T15:39+00:00",
     "error": null,
     "failures": 0,
     "count": 99
@@ -69,8 +69,8 @@
     "id": "history",
     "label": "Historique (ESPN, archives météo)",
     "status": "ok",
-    "lastOk": "2026-11-28T22:51+00:00",
-    "lastAttempt": "2026-11-28T22:51+00:00",
+    "lastOk": "2026-11-29T15:39+00:00",
+    "lastAttempt": "2026-11-29T15:39+00:00",
     "error": null,
     "failures": 0,
     "count": 1243
@@ -797,7 +797,7 @@
    "notInCommon": 0
   },
   "linked": 1023,
-  "generatedAt": "2026-11-28T22:51+00:00",
+  "generatedAt": "2026-11-29T15:39+00:00",
   "levers": {
    "buteur": {
     "n": 338,
@@ -10994,25 +10994,32 @@
     "weather": "beau",
     "press": {
      "H": {
-      "absences": [],
+      "absences": [
+       {
+        "title": "AJ Auxerre - Cinq absents et un retour dans le groupe de l'AJA pour la réception de l'OM",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/aj-auxerre-cinq-absents-et-un-retour-dans-le-groupe-de-laja-pour-la-reception-de-lom-43863623",
+        "time": "2026-11-29T12:10:00Z"
+       }
+      ],
       "other": [
        {
-        "title": "AJ Auxerre : Will Still perd un atout majeur mais en retrouve déjà un autre",
+        "title": "Auxerre – OM : les choix forts de Bruno Genesio pour le onze de départ",
+        "publisher": "BeFootball",
+        "url": "https://onefootball.com/fr/news/auxerre-om-les-choix-forts-de-bruno-genesio-pour-le-onze-de-depart-43864101",
+        "time": "2026-11-29T13:39:06Z"
+       },
+       {
+        "title": "Auxerre - OM : Weah et Harit de retour dans le onze olympien, les compositions officielles",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/auxerre-om-weah-et-harit-de-retour-dans-le-onze-olympien-les-compositions-officielles-43863895",
+        "time": "2026-11-29T13:09:00Z"
+       },
+       {
+        "title": "AJ Auxerre : un gros pari de David Wantier tourne mal",
         "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/aj-auxerre-will-still-perd-un-atout-majeur-mais-en-retrouve-deja-un-autre-43858029",
-        "time": "2026-11-28T15:00:44Z"
-       },
-       {
-        "title": "AJ Auxerre - Will Still rend un bel hommage à Bruno Genesio avant le match contre l'OM",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/aj-auxerre-will-still-rend-un-bel-hommage-a-bruno-genesio-avant-le-match-contre-lom-43852359",
-        "time": "2026-11-27T16:04:00Z"
-       },
-       {
-        "title": "AJ Auxerre - La tuile pour ce cadre de l'AJA avant la réception de l'OM",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/aj-auxerre-la-tuile-pour-ce-cadre-de-laja-avant-la-reception-de-lom-43852127",
-        "time": "2026-11-27T15:15:00Z"
+        "url": "https://onefootball.com/fr/news/aj-auxerre-un-gros-pari-de-david-wantier-tourne-mal-43862843",
+        "time": "2026-11-29T09:30:59Z"
        }
       ],
       "scorer": {
@@ -11025,22 +11032,22 @@
       "absences": [],
       "other": [
        {
-        "title": "OM – L’OM aura un statut différent avec Adidas",
-        "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/om-lom-aura-un-statut-different-avec-adidas-43860613",
-        "time": "2026-11-28T22:00:14Z"
+        "title": "OM - Amine Gouiri affole les compteurs et égale une performance d'André-Pierre Gignac vieille de près de 13 ans",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/om-amine-gouiri-affole-les-compteurs-et-egale-une-performance-dandre-pierre-gignac-vieille-de-pres-de-13-ans-43864508",
+        "time": "2026-11-29T14:53:00Z"
        },
        {
-        "title": "OM – La réserve marseillaise s’impose contre Le Levski Sofia",
-        "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/om-la-reserve-marseillaise-simpose-contre-le-levski-sofia-43859940",
-        "time": "2026-11-28T20:00:30Z"
-       },
-       {
-        "title": "L'OM radié de la Ligue Europa, la demande folle des Bulgares !",
+        "title": "OM : encore buteur face à Auxerre, la folle série de Gouiri sous Genesio",
         "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/lom-radie-de-la-ligue-europa-la-demande-folle-des-bulgares-43859183",
-        "time": "2026-11-28T18:01:00Z"
+        "url": "https://onefootball.com/fr/news/om-encore-buteur-face-a-auxerre-la-folle-serie-de-gouiri-sous-genesio-43864442",
+        "time": "2026-11-29T14:40:00Z"
+       },
+       {
+        "title": "Auxerre - OM : Weah et Harit de retour dans le onze olympien, les compositions officielles",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/auxerre-om-weah-et-harit-de-retour-dans-le-onze-olympien-les-compositions-officielles-43863895",
+        "time": "2026-11-29T13:09:00Z"
        }
       ],
       "scorer": {
@@ -11061,23 +11068,23 @@
      "kind": "beau",
      "stadium": "Stade de l'Abbé-Deschamps",
      "roof": false,
-     "daysBefore": 1,
-     "temp": 6,
-     "desc": "bruine légère",
-     "code": 51,
-     "rain": 1.1,
-     "rainMax": 4.1,
-     "gust": 18,
-     "pRain": 0.22,
+     "daysBefore": 0,
+     "temp": 7,
+     "desc": "pluie faible",
+     "code": 61,
+     "rain": 0.3,
+     "rainMax": 1.9,
+     "gust": 20,
+     "pRain": 0.04,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 82,
+     "confidence": 94,
      "confidenceLabel": "forte",
      "sources": [
       "ECMWF (51 scénarios)",
       "Météo-France"
      ],
-     "updated": "2026-11-28T22:50+00:00",
+     "updated": "2026-11-29T15:38+00:00",
      "history": [
       {
        "day": "2026-11-22",
@@ -11134,6 +11141,14 @@
        "pWind": 0.0,
        "temp": 7,
        "conf": 82
+      },
+      {
+       "day": "2026-11-29",
+       "daysBefore": 0,
+       "pRain": 0.04,
+       "pWind": 0.0,
+       "temp": 8,
+       "conf": 94
       }
      ]
     }
@@ -11254,7 +11269,6 @@
      0.231,
      0.445
     ],
-    "over25": 0.624,
     "levers": [
      "eurA"
     ],
@@ -11266,7 +11280,8 @@
      "version": "ac02ae7",
      "mu": 0.231,
      "home": 0.229
-    }
+    },
+    "frozen": true
    }
   },
   {
@@ -11293,10 +11308,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Mercato TFC - Les dirigeants du Toulouse FC s'activent pour prolonger Guillaume Restes !",
+        "title": "Ligue 1 - TFC - Stade Rennais : les compos officielles",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-tfc-les-dirigeants-du-toulouse-fc-sactivent-pour-prolonger-guillaume-restes-43826770",
-        "time": "2026-11-23T18:26:00Z"
+        "url": "https://onefootball.com/fr/news/ligue-1-tfc-stade-rennais-les-compos-officielles-43864684",
+        "time": "2026-11-29T15:20:00Z"
+       },
+       {
+        "title": "Toulouse - Rennes : les compositions officielles",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/toulouse-rennes-les-compositions-officielles-43864643",
+        "time": "2026-11-29T15:16:00Z"
+       },
+       {
+        "title": "Ligue 1 - TFC - Stade Rennais : les compos probables",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ligue-1-tfc-stade-rennais-les-compos-probables-43862322",
+        "time": "2026-11-29T08:00:00Z"
        }
       ],
       "scorer": {
@@ -11308,30 +11335,18 @@
      "A": {
       "absences": [
        {
-        "title": "Toulouse - Stade rennais : Samba, Rongier et Camara incertains",
-        "publisher": "Stade Rennais Online",
-        "url": "https://onefootball.com/fr/news/toulouse-stade-rennais-samba-rongier-et-camara-incertains-43859092",
-        "time": "2026-11-28T17:45:05Z"
+        "title": "Stade Rennais - Un retour et cinq absents dans le groupe rennais pour affronter le TFC",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/stade-rennais-un-retour-et-cinq-absents-dans-le-groupe-rennais-pour-affronter-le-tfc-43863132",
+        "time": "2026-11-29T10:27:00Z"
        }
       ],
       "other": [
        {
-        "title": "Mercato Rennes - Le Stade Rennais multiplie les pistes pour trouver son nouvel entraîneur, plusieurs noms prestigieux évoqués !",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-rennes-le-stade-rennais-multiplie-les-pistes-pour-trouver-son-nouvel-entraineur-plusieurs-noms-prestigieux-evoques-43860158",
-        "time": "2026-11-28T20:46:00Z"
-       },
-       {
-        "title": "Rennes : un entraîneur portugais favori pour remplacer Franck Haise ?",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/rennes-un-entraineur-portugais-favori-pour-remplacer-franck-haise-43857291",
-        "time": "2026-11-28T13:02:00Z"
-       },
-       {
-        "title": "Benoît Costil défend Franck Haise et charge la direction du Stade rennais",
-        "publisher": "Stade Rennais Online",
-        "url": "https://onefootball.com/fr/news/benoit-costil-defend-franck-haise-et-charge-la-direction-du-stade-rennais-43857093",
-        "time": "2026-11-28T12:20:07Z"
+        "title": "Sage pour remplacer Haise, Rennes a pris une première décision",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/sage-pour-remplacer-haise-rennes-a-pris-une-premiere-decision-43862642",
+        "time": "2026-11-29T09:01:00Z"
        }
       ],
       "scorer": {
@@ -11352,23 +11367,23 @@
      "kind": "beau",
      "stadium": "Stadium de Toulouse",
      "roof": false,
-     "daysBefore": 1,
-     "temp": 10,
-     "desc": "bruine",
-     "code": 53,
+     "daysBefore": 0,
+     "temp": 11,
+     "desc": "bruine légère",
+     "code": 51,
      "rain": 0.2,
-     "rainMax": 2.2,
-     "gust": 18,
-     "pRain": 0.06,
+     "rainMax": 1.3,
+     "gust": 15,
+     "pRain": 0.0,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 88,
+     "confidence": 98,
      "confidenceLabel": "forte",
      "sources": [
       "ECMWF (51 scénarios)",
       "Météo-France"
      ],
-     "updated": "2026-11-28T00:34+00:00",
+     "updated": "2026-11-29T15:38+00:00",
      "history": [
       {
        "day": "2026-11-22",
@@ -11417,6 +11432,14 @@
        "pWind": 0.0,
        "temp": 11,
        "conf": 88
+      },
+      {
+       "day": "2026-11-29",
+       "daysBefore": 0,
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 10,
+       "conf": 98
       }
      ]
     }
@@ -11541,12 +11564,12 @@
     "levers": [
      "eurA"
     ],
-    "at": "2026-11-29T01:57+00:00",
+    "at": "2026-11-29T15:40+00:00",
     "firstAt": "2026-11-20T00:33+00:00",
-    "dataAt": "2026-11-29T01:57+00:00",
+    "dataAt": "2026-11-29T15:36+00:00",
     "changes": 1,
     "model": {
-     "version": "ac02ae7",
+     "version": "cf0a7e5",
      "mu": 0.231,
      "home": 0.229
     }
@@ -11575,36 +11598,30 @@
      "H": {
       "absences": [
        {
-        "title": "OL - Six absents dans le groupe lyonnais pour la réception de l'AS Monaco",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ol-six-absents-dans-le-groupe-lyonnais-pour-la-reception-de-las-monaco-43859638",
-        "time": "2026-11-28T19:20:00Z"
-       },
-       {
-        "title": "OL - Monaco : Bidstrup et Mata toujours absents de l'entraînement",
+        "title": "Ligue 1 : l'OL peut faire une belle opération comptable contre Monaco",
         "publisher": "Olympique-et-Lyonnais",
-        "url": "https://onefootball.com/fr/news/ol-monaco-bidstrup-et-mata-toujours-absents-de-lentrainement-43856613",
-        "time": "2026-11-28T10:51:12Z"
+        "url": "https://onefootball.com/fr/news/ligue-1-lol-peut-faire-une-belle-operation-comptable-contre-monaco-43863950",
+        "time": "2026-11-29T13:20:00Z"
        }
       ],
       "other": [
        {
-        "title": "Ligue 1 J12 / OL – AS Monaco : Le point médical et le groupe pour le match des Lumières",
-        "publisher": "FerveurLyonnaise",
-        "url": "https://onefootball.com/fr/news/ligue-1-j12-ol-as-monaco-le-point-medical-et-le-groupe-pour-le-match-des-lumieres-43859318",
-        "time": "2026-11-28T18:23:36Z"
-       },
-       {
-        "title": "OL-Monaco : Vicens devra faire sans deux joueurs majeurs",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/ol-monaco-vicens-devra-faire-sans-deux-joueurs-majeurs-43858128",
-        "time": "2026-11-28T15:31:00Z"
-       },
-       {
-        "title": "OL : Vicens veut \"davantage de réalisme et de lucidité\" offensivement",
+        "title": "L'OL peut appuyer sur la perméabilité de Monaco en Ligue 1",
         "publisher": "Olympique-et-Lyonnais",
-        "url": "https://onefootball.com/fr/news/ol-vicens-veut-davantage-de-realisme-et-de-lucidite-offensivement-43857844",
-        "time": "2026-11-28T14:35:00Z"
+        "url": "https://onefootball.com/fr/news/lol-peut-appuyer-sur-la-permeabilite-de-monaco-en-ligue-1-43864271",
+        "time": "2026-11-29T14:10:00Z"
+       },
+       {
+        "title": "OL - Karl Toko Ekambi ne garde aucune rancoeur envers l'OL malgré une fin d'aventure conflictuelle avec les supporters",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ol-karl-toko-ekambi-ne-garde-aucune-rancoeur-envers-lol-malgre-une-fin-daventure-conflictuelle-avec-les-supporters-43864131",
+        "time": "2026-11-29T13:50:00Z"
+       },
+       {
+        "title": "Conscient de la fragilité de son poste, Vicens se voit \"sur la durée\" à l'OL",
+        "publisher": "Olympique-et-Lyonnais",
+        "url": "https://onefootball.com/fr/news/conscient-de-la-fragilite-de-son-poste-vicens-se-voit-sur-la-duree-a-lol-43863231",
+        "time": "2026-11-29T10:50:00Z"
        }
       ],
       "scorer": {
@@ -11617,22 +11634,16 @@
       "absences": [],
       "other": [
        {
+        "title": "AS Monaco - Les nouvelles ne sont pas bonnes pour Paris Brunner, une longue indisponibilité se dessine",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/as-monaco-les-nouvelles-ne-sont-pas-bonnes-pour-paris-brunner-une-longue-indisponibilite-se-dessine-43862283",
+        "time": "2026-11-29T07:48:00Z"
+       },
+       {
         "title": "AS Monaco - Filipe Luis livre son analyse détaillée de l'OL version Carlos Vicens et annonce la couleur",
         "publisher": "MadeInFOOT",
         "url": "https://onefootball.com/fr/news/as-monaco-filipe-luis-livre-son-analyse-detaillee-de-lol-version-carlos-vicens-et-annonce-la-couleur-43857803",
         "time": "2026-11-28T14:27:00Z"
-       },
-       {
-        "title": "HEA-ASM : Les réactions",
-        "publisher": "ASM-SUPPORTERS.FR",
-        "url": "https://onefootball.com/fr/news/hea-asm-les-reactions-43850659",
-        "time": "2026-11-27T11:33:36Z"
-       },
-       {
-        "title": "Ligue 1 : Monaco, grande victime de l’arbitrage devant Rennes",
-        "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/ligue-1-monaco-grande-victime-de-larbitrage-devant-rennes-43849464",
-        "time": "2026-11-27T08:00:09Z"
        }
       ],
       "scorer": {
@@ -11660,23 +11671,23 @@
      "kind": "beau",
      "stadium": "Groupama Stadium",
      "roof": false,
-     "daysBefore": 1,
-     "temp": 6,
-     "desc": "bruine légère",
-     "code": 51,
-     "rain": 0.2,
-     "rainMax": 3.7,
-     "gust": 10,
-     "pRain": 0.08,
+     "daysBefore": 0,
+     "temp": 5,
+     "desc": "bruine forte",
+     "code": 55,
+     "rain": 0,
+     "rainMax": 0.9,
+     "gust": 8,
+     "pRain": 0.0,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 92,
+     "confidence": 98,
      "confidenceLabel": "forte",
      "sources": [
       "ECMWF (51 scénarios)",
       "Météo-France"
      ],
-     "updated": "2026-11-28T22:50+00:00",
+     "updated": "2026-11-29T15:38+00:00",
      "history": [
       {
        "day": "2026-11-22",
@@ -11733,6 +11744,14 @@
        "pWind": 0.0,
        "temp": 7,
        "conf": 92
+      },
+      {
+       "day": "2026-11-29",
+       "daysBefore": 0,
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 6,
+       "conf": 98
       }
      ]
     }
@@ -11858,12 +11877,12 @@
      "eurH",
      "eurA"
     ],
-    "at": "2026-11-29T01:57+00:00",
+    "at": "2026-11-29T15:40+00:00",
     "firstAt": "2026-11-20T00:33+00:00",
-    "dataAt": "2026-11-29T01:57+00:00",
+    "dataAt": "2026-11-29T15:36+00:00",
     "changes": 2,
     "model": {
-     "version": "ac02ae7",
+     "version": "cf0a7e5",
      "mu": 0.231,
      "home": 0.229
     }
@@ -11889,10 +11908,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Mercato TFC - Les dirigeants du Toulouse FC s'activent pour prolonger Guillaume Restes !",
+        "title": "Ligue 1 - TFC - Stade Rennais : les compos officielles",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-tfc-les-dirigeants-du-toulouse-fc-sactivent-pour-prolonger-guillaume-restes-43826770",
-        "time": "2026-11-23T18:26:00Z"
+        "url": "https://onefootball.com/fr/news/ligue-1-tfc-stade-rennais-les-compos-officielles-43864684",
+        "time": "2026-11-29T15:20:00Z"
+       },
+       {
+        "title": "Toulouse - Rennes : les compositions officielles",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/toulouse-rennes-les-compositions-officielles-43864643",
+        "time": "2026-11-29T15:16:00Z"
+       },
+       {
+        "title": "Ligue 1 - TFC - Stade Rennais : les compos probables",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ligue-1-tfc-stade-rennais-les-compos-probables-43862322",
+        "time": "2026-11-29T08:00:00Z"
        }
       ],
       "scorer": {
@@ -11905,22 +11936,22 @@
       "absences": [],
       "other": [
        {
-        "title": "PSG - Lorient : \"Ça a été difficile jusqu’à la dernière minute\", Luis Enrique l'avoue, les Parisiens ont eu du mal face aux Merlus",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/psg-lorient-ca-a-ete-difficile-jusqua-la-derniere-minute-luis-enrique-lavoue-les-parisiens-ont-eu-du-mal-face-aux-merlus-43860820",
-        "time": "2026-11-28T22:35:00Z"
+        "title": "PSG – Ce témoignage qui a fait craquer Warren Zaïre-Emery",
+        "publisher": "Parisfans.fr",
+        "url": "https://onefootball.com/fr/news/psg-ce-temoignage-qui-a-fait-craquer-warren-zaire-emery-43864551",
+        "time": "2026-11-29T15:02:37Z"
        },
        {
-        "title": "PSG/Lorient – Zaïre-Emery dévoile ses axes de progression après la victoire!",
+        "title": "Vidéo PSG/Lorient – Une victoire réjouissante ?",
         "publisher": "Parisfans.fr",
-        "url": "https://onefootball.com/fr/news/psglorient-zaire-emery-devoile-ses-axes-de-progression-apres-la-victoire-43860724",
-        "time": "2026-11-28T22:20:23Z"
+        "url": "https://onefootball.com/fr/news/video-psglorient-une-victoire-rejouissante-43864239",
+        "time": "2026-11-29T14:08:31Z"
        },
        {
-        "title": "PSG/Lorient – Luis Enrique particulièrement satisfait après la victoire",
-        "publisher": "Parisfans.fr",
-        "url": "https://onefootball.com/fr/news/psglorient-luis-enrique-particulierement-satisfait-apres-la-victoire-43860657",
-        "time": "2026-11-28T22:13:23Z"
+        "title": "Coupe Intercontinentale - Les trois adversaires potentiels du PSG en finale",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/coupe-intercontinentale-les-trois-adversaires-potentiels-du-psg-en-finale-43863941",
+        "time": "2026-11-29T13:20:00Z"
        }
       ],
       "scorer": {
@@ -11934,23 +11965,23 @@
      "kind": "beau",
      "stadium": "Stadium de Toulouse",
      "roof": false,
-     "daysBefore": 6,
-     "temp": 7,
-     "desc": "partiellement nuageux",
-     "code": 2,
+     "daysBefore": 5,
+     "temp": 8,
+     "desc": "couvert",
+     "code": 3,
      "rain": 0,
-     "rainMax": 0.3,
+     "rainMax": 2.9,
      "gust": 17,
-     "pRain": 0.0,
+     "pRain": 0.04,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 64,
+     "confidence": 65,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-11-28T22:50+00:00",
+     "updated": "2026-11-29T15:38+00:00",
      "history": [
       {
        "day": "2026-11-27",
@@ -11967,6 +11998,14 @@
        "pWind": 0.0,
        "temp": 7,
        "conf": 64
+      },
+      {
+       "day": "2026-11-29",
+       "daysBefore": 5,
+       "pRain": 0.04,
+       "pWind": 0.0,
+       "temp": 7,
+       "conf": 65
       }
      ]
     }
@@ -12089,12 +12128,12 @@
     ],
     "over25": 0.575,
     "levers": [],
-    "at": "2026-11-29T01:57+00:00",
+    "at": "2026-11-29T15:40+00:00",
     "firstAt": "2026-11-25T02:16+00:00",
-    "dataAt": "2026-11-29T01:57+00:00",
+    "dataAt": "2026-11-29T15:36+00:00",
     "changes": 2,
     "model": {
-     "version": "ac02ae7",
+     "version": "cf0a7e5",
      "mu": 0.231,
      "home": 0.229
     }
@@ -12118,7 +12157,14 @@
     "press": {
      "H": {
       "absences": [],
-      "other": [],
+      "other": [
+       {
+        "title": "AVEC KANTÉ, FENER N'A PAS BESOIN DE MUKAU",
+        "publisher": "MAIK mit AI",
+        "url": "https://onefootball.com/fr/news/avec-kante-fener-na-pas-besoin-de-mukau-43863918",
+        "time": "2026-11-29T00:00:00Z"
+       }
+      ],
       "scorer": {
        "name": "Olivier Giroud",
        "goals": 3
@@ -12126,25 +12172,32 @@
       "scorerOut": null
      },
      "A": {
-      "absences": [],
+      "absences": [
+       {
+        "title": "AJ Auxerre - Cinq absents et un retour dans le groupe de l'AJA pour la réception de l'OM",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/aj-auxerre-cinq-absents-et-un-retour-dans-le-groupe-de-laja-pour-la-reception-de-lom-43863623",
+        "time": "2026-11-29T12:10:00Z"
+       }
+      ],
       "other": [
        {
-        "title": "AJ Auxerre : Will Still perd un atout majeur mais en retrouve déjà un autre",
+        "title": "Auxerre – OM : les choix forts de Bruno Genesio pour le onze de départ",
+        "publisher": "BeFootball",
+        "url": "https://onefootball.com/fr/news/auxerre-om-les-choix-forts-de-bruno-genesio-pour-le-onze-de-depart-43864101",
+        "time": "2026-11-29T13:39:06Z"
+       },
+       {
+        "title": "Auxerre - OM : Weah et Harit de retour dans le onze olympien, les compositions officielles",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/auxerre-om-weah-et-harit-de-retour-dans-le-onze-olympien-les-compositions-officielles-43863895",
+        "time": "2026-11-29T13:09:00Z"
+       },
+       {
+        "title": "AJ Auxerre : un gros pari de David Wantier tourne mal",
         "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/aj-auxerre-will-still-perd-un-atout-majeur-mais-en-retrouve-deja-un-autre-43858029",
-        "time": "2026-11-28T15:00:44Z"
-       },
-       {
-        "title": "AJ Auxerre - Will Still rend un bel hommage à Bruno Genesio avant le match contre l'OM",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/aj-auxerre-will-still-rend-un-bel-hommage-a-bruno-genesio-avant-le-match-contre-lom-43852359",
-        "time": "2026-11-27T16:04:00Z"
-       },
-       {
-        "title": "AJ Auxerre - La tuile pour ce cadre de l'AJA avant la réception de l'OM",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/aj-auxerre-la-tuile-pour-ce-cadre-de-laja-avant-la-reception-de-lom-43852127",
-        "time": "2026-11-27T15:15:00Z"
+        "url": "https://onefootball.com/fr/news/aj-auxerre-un-gros-pari-de-david-wantier-tourne-mal-43862843",
+        "time": "2026-11-29T09:30:59Z"
        }
       ],
       "scorer": {
@@ -12158,23 +12211,23 @@
      "kind": "beau",
      "stadium": "Stade Pierre-Mauroy",
      "roof": true,
-     "daysBefore": 7,
-     "temp": 0,
-     "desc": "plutôt dégagé",
-     "code": 1,
+     "daysBefore": 6,
+     "temp": 4,
+     "desc": "couvert",
+     "code": 3,
      "rain": 0,
-     "rainMax": 0.5,
-     "gust": 13,
+     "rainMax": 0.1,
+     "gust": 17,
      "pRain": 0.0,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 59,
+     "confidence": 62,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-11-28T22:50+00:00",
+     "updated": "2026-11-29T15:38+00:00",
      "history": [
       {
        "day": "2026-11-28",
@@ -12183,6 +12236,14 @@
        "pWind": 0.0,
        "temp": 2,
        "conf": 59
+      },
+      {
+       "day": "2026-11-29",
+       "daysBefore": 6,
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 2,
+       "conf": 62
       }
      ]
     }
@@ -12305,12 +12366,12 @@
     ],
     "over25": 0.458,
     "levers": [],
-    "at": "2026-11-29T01:57+00:00",
+    "at": "2026-11-29T15:40+00:00",
     "firstAt": "2026-11-26T01:05+00:00",
-    "dataAt": "2026-11-29T01:57+00:00",
+    "dataAt": "2026-11-29T15:36+00:00",
     "changes": 2,
     "model": {
-     "version": "ac02ae7",
+     "version": "cf0a7e5",
      "mu": 0.231,
      "home": 0.229
     }
@@ -12336,22 +12397,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Lens : premier sénégalais de l'histoire du top 5 européen, les chiffres totalement fous du quintuplé historique de Sima",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/lens-premier-senegalais-de-lhistoire-du-top-5-europeen-les-chiffres-totalement-fous-du-quintuple-historique-de-sima-43859649",
-        "time": "2026-11-28T19:24:00Z"
-       },
-       {
-        "title": "Abdallah Sima après Ahmed Oudjani, tous les chiffres fous d’un quintuplé historique !",
+        "title": "[Vidéos] Le 29 novembre 2023, entre le cauchemar des pros et le bonheur des U19 du RC Lens à Arsenal",
         "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/abdallah-sima-apres-ahmed-oudjani-tous-les-chiffres-fous-dun-quintuple-historique-43859659",
-        "time": "2026-11-28T19:23:10Z"
+        "url": "https://onefootball.com/fr/news/videos-le-29-novembre-2023-entre-le-cauchemar-des-pros-et-le-bonheur-des-u19-du-rc-lens-a-arsenal-43864228",
+        "time": "2026-11-29T14:01:54Z"
        },
        {
-        "title": "RC Lens - Abdallah Sima livre un témoignage poignant après son quintuplé contre Angers SCO",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/rc-lens-abdallah-sima-livre-un-temoignage-poignant-apres-son-quintuple-contre-angers-sco-43859603",
-        "time": "2026-11-28T19:13:00Z"
+        "title": "Didier Digard sur Abdallah Sima : « Il était dans un tel état de grâce qu’on ne pouvait pas s’en priver »",
+        "publisher": "Lensois.com",
+        "url": "https://onefootball.com/fr/news/didier-digard-sur-abdallah-sima-il-etait-dans-un-tel-etat-de-grace-quon-ne-pouvait-pas-sen-priver-43863812",
+        "time": "2026-11-29T12:55:46Z"
+       },
+       {
+        "title": "Lens : Neymar, João Neves ... Abdallah Sima rejoint un cercle très fermé après son quintuplé contre Angers",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/lens-neymar-joao-neves-abdallah-sima-rejoint-un-cercle-tres-ferme-apres-son-quintuple-contre-angers-43862959",
+        "time": "2026-11-29T10:01:00Z"
        }
       ],
       "scorer": {
@@ -12381,23 +12442,23 @@
      "kind": "beau",
      "stadium": "Stade Bollaert-Delelis",
      "roof": false,
-     "daysBefore": 7,
-     "temp": -1,
-     "desc": "plutôt dégagé",
-     "code": 1,
+     "daysBefore": 6,
+     "temp": 3,
+     "desc": "couvert",
+     "code": 3,
      "rain": 0,
-     "rainMax": 0.8,
-     "gust": 13,
+     "rainMax": 0.1,
+     "gust": 15,
      "pRain": 0.0,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 57,
+     "confidence": 61,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-11-28T22:50+00:00",
+     "updated": "2026-11-29T15:38+00:00",
      "history": [
       {
        "day": "2026-11-28",
@@ -12406,6 +12467,14 @@
        "pWind": 0.0,
        "temp": 1,
        "conf": 57
+      },
+      {
+       "day": "2026-11-29",
+       "daysBefore": 6,
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 2,
+       "conf": 61
       }
      ]
     }
@@ -12528,12 +12597,12 @@
     ],
     "over25": 0.72,
     "levers": [],
-    "at": "2026-11-29T01:57+00:00",
+    "at": "2026-11-29T15:40+00:00",
     "firstAt": "2026-11-26T01:05+00:00",
-    "dataAt": "2026-11-29T01:57+00:00",
+    "dataAt": "2026-11-29T15:36+00:00",
     "changes": 3,
     "model": {
-     "version": "ac02ae7",
+     "version": "cf0a7e5",
      "mu": 0.231,
      "home": 0.229
     }
@@ -12559,22 +12628,16 @@
       "absences": [],
       "other": [
        {
+        "title": "AS Monaco - Les nouvelles ne sont pas bonnes pour Paris Brunner, une longue indisponibilité se dessine",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/as-monaco-les-nouvelles-ne-sont-pas-bonnes-pour-paris-brunner-une-longue-indisponibilite-se-dessine-43862283",
+        "time": "2026-11-29T07:48:00Z"
+       },
+       {
         "title": "AS Monaco - Filipe Luis livre son analyse détaillée de l'OL version Carlos Vicens et annonce la couleur",
         "publisher": "MadeInFOOT",
         "url": "https://onefootball.com/fr/news/as-monaco-filipe-luis-livre-son-analyse-detaillee-de-lol-version-carlos-vicens-et-annonce-la-couleur-43857803",
         "time": "2026-11-28T14:27:00Z"
-       },
-       {
-        "title": "HEA-ASM : Les réactions",
-        "publisher": "ASM-SUPPORTERS.FR",
-        "url": "https://onefootball.com/fr/news/hea-asm-les-reactions-43850659",
-        "time": "2026-11-27T11:33:36Z"
-       },
-       {
-        "title": "Ligue 1 : Monaco, grande victime de l’arbitrage devant Rennes",
-        "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/ligue-1-monaco-grande-victime-de-larbitrage-devant-rennes-43849464",
-        "time": "2026-11-27T08:00:09Z"
        }
       ],
       "scorer": {
@@ -12744,12 +12807,12 @@
     ],
     "over25": 0.581,
     "levers": [],
-    "at": "2026-11-29T01:57+00:00",
+    "at": "2026-11-29T15:40+00:00",
     "firstAt": "2026-11-26T01:05+00:00",
-    "dataAt": "2026-11-29T01:57+00:00",
+    "dataAt": "2026-11-29T15:36+00:00",
     "changes": 2,
     "model": {
-     "version": "ac02ae7",
+     "version": "cf0a7e5",
      "mu": 0.231,
      "home": 0.229
     }
@@ -12791,6 +12854,12 @@
       "absences": [],
       "other": [
        {
+        "title": "☕️🥐 FC Ptit Déj : Le Mans sur un nuage 🚀, Sima régale 🔥",
+        "publisher": "OneFootball",
+        "url": "https://onefootball.com/fr/news/fc-ptit-dej-le-mans-sur-un-nuage-sima-regale-43862315",
+        "time": "2026-11-29T07:55:31Z"
+       },
+       {
         "title": "Ligue 1 : Le Mans crée un nouvel exploit, Strasbourg respire, tous les résultats du multiplex",
         "publisher": "OnzeMondial",
         "url": "https://onefootball.com/fr/news/ligue-1-le-mans-cree-un-nouvel-exploit-strasbourg-respire-tous-les-resultats-du-multiplex-43860502",
@@ -12814,23 +12883,23 @@
      "kind": "beau",
      "stadium": "Stade Jean-Bouin",
      "roof": false,
-     "daysBefore": 7,
-     "temp": 0,
-     "desc": "plutôt dégagé",
-     "code": 1,
+     "daysBefore": 6,
+     "temp": 3,
+     "desc": "couvert",
+     "code": 3,
      "rain": 0,
-     "rainMax": 0.1,
+     "rainMax": 0.5,
      "gust": 19,
      "pRain": 0.0,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 58,
+     "confidence": 62,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-11-28T22:50+00:00",
+     "updated": "2026-11-29T15:38+00:00",
      "history": [
       {
        "day": "2026-11-28",
@@ -12839,6 +12908,14 @@
        "pWind": 0.0,
        "temp": 2,
        "conf": 58
+      },
+      {
+       "day": "2026-11-29",
+       "daysBefore": 6,
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 2,
+       "conf": 62
       }
      ]
     }
@@ -12961,12 +13038,12 @@
     ],
     "over25": 0.563,
     "levers": [],
-    "at": "2026-11-29T01:57+00:00",
+    "at": "2026-11-29T15:40+00:00",
     "firstAt": "2026-11-26T01:05+00:00",
-    "dataAt": "2026-11-29T01:57+00:00",
+    "dataAt": "2026-11-29T15:36+00:00",
     "changes": 2,
     "model": {
-     "version": "ac02ae7",
+     "version": "cf0a7e5",
      "mu": 0.231,
      "home": 0.229
     }
@@ -13018,23 +13095,23 @@
      "kind": "beau",
      "stadium": "Stade de la Meinau",
      "roof": false,
-     "daysBefore": 7,
+     "daysBefore": 6,
      "temp": 0,
      "desc": "brouillard",
      "code": 45,
      "rain": 0,
      "rainMax": 0.1,
-     "gust": 17,
+     "gust": 16,
      "pRain": 0.0,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 59,
+     "confidence": 63,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-11-28T22:50+00:00",
+     "updated": "2026-11-29T15:38+00:00",
      "history": [
       {
        "day": "2026-11-28",
@@ -13043,6 +13120,14 @@
        "pWind": 0.0,
        "temp": 0,
        "conf": 59
+      },
+      {
+       "day": "2026-11-29",
+       "daysBefore": 6,
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 0,
+       "conf": 63
       }
      ]
     }
@@ -13165,12 +13250,12 @@
     ],
     "over25": 0.503,
     "levers": [],
-    "at": "2026-11-29T01:57+00:00",
+    "at": "2026-11-29T15:40+00:00",
     "firstAt": "2026-11-26T01:05+00:00",
-    "dataAt": "2026-11-29T01:57+00:00",
+    "dataAt": "2026-11-29T15:36+00:00",
     "changes": 2,
     "model": {
-     "version": "ac02ae7",
+     "version": "cf0a7e5",
      "mu": 0.231,
      "home": 0.229
     }
@@ -13190,7 +13275,7 @@
     "absA": [],
     "europeH": false,
     "europeA": false,
-    "weather": "inconnu",
+    "weather": "beau",
     "press": {
      "H": {
       "absences": [],
@@ -13204,36 +13289,30 @@
      "A": {
       "absences": [
        {
-        "title": "OL - Six absents dans le groupe lyonnais pour la réception de l'AS Monaco",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ol-six-absents-dans-le-groupe-lyonnais-pour-la-reception-de-las-monaco-43859638",
-        "time": "2026-11-28T19:20:00Z"
-       },
-       {
-        "title": "OL - Monaco : Bidstrup et Mata toujours absents de l'entraînement",
+        "title": "Ligue 1 : l'OL peut faire une belle opération comptable contre Monaco",
         "publisher": "Olympique-et-Lyonnais",
-        "url": "https://onefootball.com/fr/news/ol-monaco-bidstrup-et-mata-toujours-absents-de-lentrainement-43856613",
-        "time": "2026-11-28T10:51:12Z"
+        "url": "https://onefootball.com/fr/news/ligue-1-lol-peut-faire-une-belle-operation-comptable-contre-monaco-43863950",
+        "time": "2026-11-29T13:20:00Z"
        }
       ],
       "other": [
        {
-        "title": "Ligue 1 J12 / OL – AS Monaco : Le point médical et le groupe pour le match des Lumières",
-        "publisher": "FerveurLyonnaise",
-        "url": "https://onefootball.com/fr/news/ligue-1-j12-ol-as-monaco-le-point-medical-et-le-groupe-pour-le-match-des-lumieres-43859318",
-        "time": "2026-11-28T18:23:36Z"
-       },
-       {
-        "title": "OL-Monaco : Vicens devra faire sans deux joueurs majeurs",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/ol-monaco-vicens-devra-faire-sans-deux-joueurs-majeurs-43858128",
-        "time": "2026-11-28T15:31:00Z"
-       },
-       {
-        "title": "OL : Vicens veut \"davantage de réalisme et de lucidité\" offensivement",
+        "title": "L'OL peut appuyer sur la perméabilité de Monaco en Ligue 1",
         "publisher": "Olympique-et-Lyonnais",
-        "url": "https://onefootball.com/fr/news/ol-vicens-veut-davantage-de-realisme-et-de-lucidite-offensivement-43857844",
-        "time": "2026-11-28T14:35:00Z"
+        "url": "https://onefootball.com/fr/news/lol-peut-appuyer-sur-la-permeabilite-de-monaco-en-ligue-1-43864271",
+        "time": "2026-11-29T14:10:00Z"
+       },
+       {
+        "title": "OL - Karl Toko Ekambi ne garde aucune rancoeur envers l'OL malgré une fin d'aventure conflictuelle avec les supporters",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ol-karl-toko-ekambi-ne-garde-aucune-rancoeur-envers-lol-malgre-une-fin-daventure-conflictuelle-avec-les-supporters-43864131",
+        "time": "2026-11-29T13:50:00Z"
+       },
+       {
+        "title": "Conscient de la fragilité de son poste, Vicens se voit \"sur la durée\" à l'OL",
+        "publisher": "Olympique-et-Lyonnais",
+        "url": "https://onefootball.com/fr/news/conscient-de-la-fragilite-de-son-poste-vicens-se-voit-sur-la-duree-a-lol-43863231",
+        "time": "2026-11-29T10:50:00Z"
        }
       ],
       "scorer": {
@@ -13242,6 +13321,38 @@
       },
       "scorerOut": null
      }
+    },
+    "meteo": {
+     "kind": "beau",
+     "stadium": "Stade de l'Aube",
+     "roof": false,
+     "daysBefore": 7,
+     "temp": 0,
+     "desc": "couvert",
+     "code": 3,
+     "rain": 0,
+     "rainMax": 0.1,
+     "gust": 18,
+     "pRain": 0.0,
+     "pWind": 0.0,
+     "members": 51,
+     "confidence": 59,
+     "confidenceLabel": "moyenne",
+     "sources": [
+      "ECMWF (51 scénarios)",
+      "modèle mondial"
+     ],
+     "updated": "2026-11-29T15:38+00:00",
+     "history": [
+      {
+       "day": "2026-11-29",
+       "daysBefore": 7,
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 2,
+       "conf": 59
+      }
+     ]
     }
    },
    "lh": 1.081,
@@ -13362,12 +13473,12 @@
     ],
     "over25": 0.439,
     "levers": [],
-    "at": "2026-11-29T01:57+00:00",
+    "at": "2026-11-29T15:40+00:00",
     "firstAt": "2026-11-27T01:05+00:00",
-    "dataAt": "2026-11-29T01:57+00:00",
+    "dataAt": "2026-11-29T15:36+00:00",
     "changes": 2,
     "model": {
-     "version": "ac02ae7",
+     "version": "cf0a7e5",
      "mu": 0.231,
      "home": 0.229
     }
@@ -13387,35 +13498,23 @@
     "absA": [],
     "europeH": false,
     "europeA": false,
-    "weather": "inconnu",
+    "weather": "beau",
     "press": {
      "H": {
       "absences": [
        {
-        "title": "Toulouse - Stade rennais : Samba, Rongier et Camara incertains",
-        "publisher": "Stade Rennais Online",
-        "url": "https://onefootball.com/fr/news/toulouse-stade-rennais-samba-rongier-et-camara-incertains-43859092",
-        "time": "2026-11-28T17:45:05Z"
+        "title": "Stade Rennais - Un retour et cinq absents dans le groupe rennais pour affronter le TFC",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/stade-rennais-un-retour-et-cinq-absents-dans-le-groupe-rennais-pour-affronter-le-tfc-43863132",
+        "time": "2026-11-29T10:27:00Z"
        }
       ],
       "other": [
        {
-        "title": "Mercato Rennes - Le Stade Rennais multiplie les pistes pour trouver son nouvel entraîneur, plusieurs noms prestigieux évoqués !",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-rennes-le-stade-rennais-multiplie-les-pistes-pour-trouver-son-nouvel-entraineur-plusieurs-noms-prestigieux-evoques-43860158",
-        "time": "2026-11-28T20:46:00Z"
-       },
-       {
-        "title": "Rennes : un entraîneur portugais favori pour remplacer Franck Haise ?",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/rennes-un-entraineur-portugais-favori-pour-remplacer-franck-haise-43857291",
-        "time": "2026-11-28T13:02:00Z"
-       },
-       {
-        "title": "Benoît Costil défend Franck Haise et charge la direction du Stade rennais",
-        "publisher": "Stade Rennais Online",
-        "url": "https://onefootball.com/fr/news/benoit-costil-defend-franck-haise-et-charge-la-direction-du-stade-rennais-43857093",
-        "time": "2026-11-28T12:20:07Z"
+        "title": "Sage pour remplacer Haise, Rennes a pris une première décision",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/sage-pour-remplacer-haise-rennes-a-pris-une-premiere-decision-43862642",
+        "time": "2026-11-29T09:01:00Z"
        }
       ],
       "scorer": {
@@ -13446,6 +13545,38 @@
       },
       "scorerOut": null
      }
+    },
+    "meteo": {
+     "kind": "beau",
+     "stadium": "Roazhon Park",
+     "roof": false,
+     "daysBefore": 7,
+     "temp": 4,
+     "desc": "ciel dégagé",
+     "code": 0,
+     "rain": 0,
+     "rainMax": 0,
+     "gust": 20,
+     "pRain": 0.0,
+     "pWind": 0.0,
+     "members": 51,
+     "confidence": 57,
+     "confidenceLabel": "moyenne",
+     "sources": [
+      "ECMWF (51 scénarios)",
+      "modèle mondial"
+     ],
+     "updated": "2026-11-29T15:38+00:00",
+     "history": [
+      {
+       "day": "2026-11-29",
+       "daysBefore": 7,
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 4,
+       "conf": 57
+      }
+     ]
     }
    },
    "lh": 1.725,
@@ -13566,12 +13697,12 @@
     ],
     "over25": 0.633,
     "levers": [],
-    "at": "2026-11-29T01:57+00:00",
+    "at": "2026-11-29T15:40+00:00",
     "firstAt": "2026-11-27T01:05+00:00",
-    "dataAt": "2026-11-29T01:57+00:00",
+    "dataAt": "2026-11-29T15:36+00:00",
     "changes": 1,
     "model": {
-     "version": "ac02ae7",
+     "version": "cf0a7e5",
      "mu": 0.231,
      "home": 0.229
     }
@@ -13591,28 +13722,28 @@
     "absA": [],
     "europeH": false,
     "europeA": false,
-    "weather": "inconnu",
+    "weather": "beau",
     "press": {
      "H": {
       "absences": [],
       "other": [
        {
-        "title": "OM – L’OM aura un statut différent avec Adidas",
-        "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/om-lom-aura-un-statut-different-avec-adidas-43860613",
-        "time": "2026-11-28T22:00:14Z"
+        "title": "OM - Amine Gouiri affole les compteurs et égale une performance d'André-Pierre Gignac vieille de près de 13 ans",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/om-amine-gouiri-affole-les-compteurs-et-egale-une-performance-dandre-pierre-gignac-vieille-de-pres-de-13-ans-43864508",
+        "time": "2026-11-29T14:53:00Z"
        },
        {
-        "title": "OM – La réserve marseillaise s’impose contre Le Levski Sofia",
-        "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/om-la-reserve-marseillaise-simpose-contre-le-levski-sofia-43859940",
-        "time": "2026-11-28T20:00:30Z"
-       },
-       {
-        "title": "L'OM radié de la Ligue Europa, la demande folle des Bulgares !",
+        "title": "OM : encore buteur face à Auxerre, la folle série de Gouiri sous Genesio",
         "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/lom-radie-de-la-ligue-europa-la-demande-folle-des-bulgares-43859183",
-        "time": "2026-11-28T18:01:00Z"
+        "url": "https://onefootball.com/fr/news/om-encore-buteur-face-a-auxerre-la-folle-serie-de-gouiri-sous-genesio-43864442",
+        "time": "2026-11-29T14:40:00Z"
+       },
+       {
+        "title": "Auxerre - OM : Weah et Harit de retour dans le onze olympien, les compositions officielles",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/auxerre-om-weah-et-harit-de-retour-dans-le-onze-olympien-les-compositions-officielles-43863895",
+        "time": "2026-11-29T13:09:00Z"
        }
       ],
       "scorer": {
@@ -13625,22 +13756,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Ligue 1 - Elye Wahi inscrit un triplé et porte l'OGC Nice face à l'ESTAC Troyes (résumé)",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ligue-1-elye-wahi-inscrit-un-triple-et-porte-logc-nice-face-a-lestac-troyes-resume-43860590",
-        "time": "2026-11-28T21:59:00Z"
+        "title": "Nice : la solution enfin trouvée pour amener plus de supporters au stade ?",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/nice-la-solution-enfin-trouvee-pour-amener-plus-de-supporters-au-stade-43862790",
+        "time": "2026-11-29T09:28:00Z"
        },
        {
-        "title": "Ligue 1 - Elye Wahi inscrit un triplé et porte l'OGC Nice face à l'ESTAC Troyes, le RC Strasbourg enfonce encore Le Havre AC",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ligue-1-elye-wahi-inscrit-un-triple-et-porte-logc-nice-face-a-lestac-troyes-le-rc-strasbourg-enfonce-encore-le-havre-ac-43860550",
-        "time": "2026-11-28T21:55:00Z"
+        "title": "OGC Nice : Elye Wahi remet ça et affole les compteurs",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/ogc-nice-elye-wahi-remet-ca-et-affole-les-compteurs-43862538",
+        "time": "2026-11-29T08:30:33Z"
        },
        {
-        "title": "Ligue 1 : Le Mans refait le coup contre Lille, Wahi porte Nice, Strasbourg enfonce Le Havre",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/ligue-1-le-mans-refait-le-coup-contre-lille-wahi-porte-nice-strasbourg-enfonce-le-havre-43860476",
-        "time": "2026-11-28T21:48:00Z"
+        "title": "Nice - Troyes : les réactions",
+        "publisher": "Ogcnissa.com",
+        "url": "https://onefootball.com/fr/news/nice-troyes-les-reactions-43860877",
+        "time": "2026-11-28T21:59:58Z"
        }
       ],
       "scorer": {
@@ -13649,6 +13780,38 @@
       },
       "scorerOut": null
      }
+    },
+    "meteo": {
+     "kind": "beau",
+     "stadium": "Orange Vélodrome",
+     "roof": false,
+     "daysBefore": 7,
+     "temp": 9,
+     "desc": "ciel dégagé",
+     "code": 0,
+     "rain": 0,
+     "rainMax": 1.0,
+     "gust": 17,
+     "pRain": 0.0,
+     "pWind": 0.0,
+     "members": 51,
+     "confidence": 57,
+     "confidenceLabel": "moyenne",
+     "sources": [
+      "ECMWF (51 scénarios)",
+      "modèle mondial"
+     ],
+     "updated": "2026-11-29T15:38+00:00",
+     "history": [
+      {
+       "day": "2026-11-29",
+       "daysBefore": 7,
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 8,
+       "conf": 57
+      }
+     ]
     }
    },
    "lh": 1.894,
@@ -13769,12 +13932,12 @@
     ],
     "over25": 0.649,
     "levers": [],
-    "at": "2026-11-29T01:57+00:00",
+    "at": "2026-11-29T15:40+00:00",
     "firstAt": "2026-11-27T01:05+00:00",
-    "dataAt": "2026-11-29T01:57+00:00",
+    "dataAt": "2026-11-29T15:36+00:00",
     "changes": 2,
     "model": {
-     "version": "ac02ae7",
+     "version": "cf0a7e5",
      "mu": 0.231,
      "home": 0.229
     }
