@@ -175,94 +175,6 @@
    }
   ]
  },
- "2026-11-27-BRE-PFC": {
-  "kind": "beau",
-  "stadium": "Stade Francis-Le Blé",
-  "roof": false,
-  "daysBefore": 0,
-  "temp": 10,
-  "desc": "couvert",
-  "code": 3,
-  "rain": 0,
-  "rainMax": 0.1,
-  "gust": 10,
-  "pRain": 0.0,
-  "pWind": 0.0,
-  "members": 51,
-  "confidence": 97,
-  "confidenceLabel": "forte",
-  "sources": [
-   "ECMWF (51 scénarios)",
-   "Météo-France"
-  ],
-  "updated": "2026-11-27T16:43+00:00",
-  "history": [
-   {
-    "day": "2026-11-20",
-    "daysBefore": 7,
-    "pRain": 0.22,
-    "pWind": 0.12,
-    "temp": 9,
-    "conf": 43
-   },
-   {
-    "day": "2026-11-21",
-    "daysBefore": 6,
-    "pRain": 0.18,
-    "pWind": 0.08,
-    "temp": 8,
-    "conf": 51
-   },
-   {
-    "day": "2026-11-22",
-    "daysBefore": 5,
-    "pRain": 0.06,
-    "pWind": 0.08,
-    "temp": 9,
-    "conf": 60
-   },
-   {
-    "day": "2026-11-23",
-    "daysBefore": 4,
-    "pRain": 0.2,
-    "pWind": 0.08,
-    "temp": 8,
-    "conf": 58
-   },
-   {
-    "day": "2026-11-24",
-    "daysBefore": 3,
-    "pRain": 0.14,
-    "pWind": 0.0,
-    "temp": 10,
-    "conf": 72
-   },
-   {
-    "day": "2026-11-25",
-    "daysBefore": 2,
-    "pRain": 0.2,
-    "pWind": 0.0,
-    "temp": 11,
-    "conf": 74
-   },
-   {
-    "day": "2026-11-26",
-    "daysBefore": 1,
-    "pRain": 0.25,
-    "pWind": 0.0,
-    "temp": 10,
-    "conf": 75
-   },
-   {
-    "day": "2026-11-27",
-    "daysBefore": 0,
-    "pRain": 0.0,
-    "pWind": 0.0,
-    "temp": 7,
-    "conf": 97
-   }
-  ]
- },
  "2026-11-28-HAV-STR": {
   "kind": "beau",
   "stadium": "Stade Océane",
@@ -763,23 +675,23 @@
   "kind": "beau",
   "stadium": "Stade Bollaert-Delelis",
   "roof": false,
-  "daysBefore": 5,
-  "temp": 4,
+  "daysBefore": 3,
+  "temp": 3,
   "desc": "couvert",
   "code": 3,
   "rain": 0,
-  "rainMax": 0.5,
+  "rainMax": 0.2,
   "gust": 16,
   "pRain": 0.0,
   "pWind": 0.0,
   "members": 51,
-  "confidence": 67,
-  "confidenceLabel": "moyenne",
+  "confidence": 77,
+  "confidenceLabel": "forte",
   "sources": [
    "ECMWF (51 scénarios)",
-   "modèle mondial"
+   "Météo-France"
   ],
-  "updated": "2026-11-30T19:19+00:00",
+  "updated": "2026-12-02T02:39+00:00",
   "history": [
    {
     "day": "2026-11-28",
@@ -804,6 +716,14 @@
     "pWind": 0.0,
     "temp": 3,
     "conf": 67
+   },
+   {
+    "day": "2026-12-02",
+    "daysBefore": 3,
+    "pRain": 0.0,
+    "pWind": 0.0,
+    "temp": 4,
+    "conf": 77
    }
   ]
  },
@@ -811,8 +731,8 @@
   "kind": "beau",
   "stadium": "Stade Pierre-Mauroy",
   "roof": true,
-  "daysBefore": 5,
-  "temp": 4,
+  "daysBefore": 3,
+  "temp": 3,
   "desc": "couvert",
   "code": 3,
   "rain": 0,
@@ -821,13 +741,13 @@
   "pRain": 0.0,
   "pWind": 0.0,
   "members": 51,
-  "confidence": 69,
-  "confidenceLabel": "moyenne",
+  "confidence": 79,
+  "confidenceLabel": "forte",
   "sources": [
    "ECMWF (51 scénarios)",
-   "modèle mondial"
+   "Météo-France"
   ],
-  "updated": "2026-11-30T19:19+00:00",
+  "updated": "2026-12-02T02:39+00:00",
   "history": [
    {
     "day": "2026-11-28",
@@ -852,6 +772,14 @@
     "pWind": 0.0,
     "temp": 4,
     "conf": 69
+   },
+   {
+    "day": "2026-12-02",
+    "daysBefore": 3,
+    "pRain": 0.0,
+    "pWind": 0.0,
+    "temp": 5,
+    "conf": 79
    }
   ]
  },
@@ -859,23 +787,23 @@
   "kind": "beau",
   "stadium": "Orange Vélodrome",
   "roof": false,
-  "daysBefore": 6,
-  "temp": 9,
+  "daysBefore": 4,
+  "temp": 7,
   "desc": "plutôt dégagé",
   "code": 1,
   "rain": 0,
   "rainMax": 0,
-  "gust": 17,
+  "gust": 18,
   "pRain": 0.0,
   "pWind": 0.02,
   "members": 51,
-  "confidence": 64,
-  "confidenceLabel": "moyenne",
+  "confidence": 73,
+  "confidenceLabel": "forte",
   "sources": [
    "ECMWF (51 scénarios)",
    "modèle mondial"
   ],
-  "updated": "2026-11-30T19:19+00:00",
+  "updated": "2026-12-02T02:39+00:00",
   "history": [
    {
     "day": "2026-11-29",
@@ -892,6 +820,14 @@
     "pWind": 0.02,
     "temp": 8,
     "conf": 64
+   },
+   {
+    "day": "2026-12-02",
+    "daysBefore": 4,
+    "pRain": 0.0,
+    "pWind": 0.02,
+    "temp": 8,
+    "conf": 73
    }
   ]
  },
@@ -899,23 +835,23 @@
   "kind": "beau",
   "stadium": "Stade Louis-II",
   "roof": false,
-  "daysBefore": 5,
-  "temp": 10,
-  "desc": "ciel dégagé",
-  "code": 0,
+  "daysBefore": 3,
+  "temp": 7,
+  "desc": "partiellement nuageux",
+  "code": 2,
   "rain": 0,
   "rainMax": 0,
   "gust": 20,
   "pRain": 0.0,
   "pWind": 0.0,
   "members": 51,
-  "confidence": 72,
+  "confidence": 81,
   "confidenceLabel": "forte",
   "sources": [
    "ECMWF (51 scénarios)",
-   "modèle mondial"
+   "Météo-France"
   ],
-  "updated": "2026-11-30T19:19+00:00",
+  "updated": "2026-12-02T02:39+00:00",
   "history": [
    {
     "day": "2026-11-28",
@@ -932,6 +868,14 @@
     "pWind": 0.0,
     "temp": 7,
     "conf": 72
+   },
+   {
+    "day": "2026-12-02",
+    "daysBefore": 3,
+    "pRain": 0.0,
+    "pWind": 0.0,
+    "temp": 7,
+    "conf": 81
    }
   ]
  },
@@ -939,8 +883,8 @@
   "kind": "beau",
   "stadium": "Stade Jean-Bouin",
   "roof": false,
-  "daysBefore": 5,
-  "temp": 3,
+  "daysBefore": 3,
+  "temp": 1,
   "desc": "couvert",
   "code": 3,
   "rain": 0,
@@ -949,13 +893,13 @@
   "pRain": 0.0,
   "pWind": 0.0,
   "members": 51,
-  "confidence": 69,
-  "confidenceLabel": "moyenne",
+  "confidence": 78,
+  "confidenceLabel": "forte",
   "sources": [
    "ECMWF (51 scénarios)",
-   "modèle mondial"
+   "Météo-France"
   ],
-  "updated": "2026-11-30T19:19+00:00",
+  "updated": "2026-12-02T02:39+00:00",
   "history": [
    {
     "day": "2026-11-28",
@@ -980,6 +924,14 @@
     "pWind": 0.0,
     "temp": 4,
     "conf": 69
+   },
+   {
+    "day": "2026-12-02",
+    "daysBefore": 3,
+    "pRain": 0.0,
+    "pWind": 0.0,
+    "temp": 3,
+    "conf": 78
    }
   ]
  },
@@ -987,23 +939,23 @@
   "kind": "beau",
   "stadium": "Roazhon Park",
   "roof": false,
-  "daysBefore": 6,
+  "daysBefore": 4,
   "temp": 6,
   "desc": "couvert",
   "code": 3,
   "rain": 0,
-  "rainMax": 0.6,
-  "gust": 17,
+  "rainMax": 0,
+  "gust": 20,
   "pRain": 0.0,
   "pWind": 0.0,
   "members": 51,
-  "confidence": 63,
-  "confidenceLabel": "moyenne",
+  "confidence": 73,
+  "confidenceLabel": "forte",
   "sources": [
    "ECMWF (51 scénarios)",
    "modèle mondial"
   ],
-  "updated": "2026-11-30T19:19+00:00",
+  "updated": "2026-12-02T02:39+00:00",
   "history": [
    {
     "day": "2026-11-29",
@@ -1020,6 +972,14 @@
     "pWind": 0.0,
     "temp": 6,
     "conf": 63
+   },
+   {
+    "day": "2026-12-02",
+    "daysBefore": 4,
+    "pRain": 0.0,
+    "pWind": 0.0,
+    "temp": 6,
+    "conf": 73
    }
   ]
  },
@@ -1027,23 +987,23 @@
   "kind": "beau",
   "stadium": "Stade de la Meinau",
   "roof": false,
-  "daysBefore": 5,
-  "temp": 1,
-  "desc": "brouillard",
-  "code": 45,
+  "daysBefore": 3,
+  "temp": 0,
+  "desc": "couvert",
+  "code": 3,
   "rain": 0,
   "rainMax": 0,
   "gust": 16,
   "pRain": 0.0,
   "pWind": 0.0,
   "members": 51,
-  "confidence": 70,
+  "confidence": 81,
   "confidenceLabel": "forte",
   "sources": [
    "ECMWF (51 scénarios)",
-   "modèle mondial"
+   "Météo-France"
   ],
-  "updated": "2026-11-30T19:19+00:00",
+  "updated": "2026-12-02T02:39+00:00",
   "history": [
    {
     "day": "2026-11-28",
@@ -1068,6 +1028,14 @@
     "pWind": 0.0,
     "temp": 0,
     "conf": 70
+   },
+   {
+    "day": "2026-12-02",
+    "daysBefore": 3,
+    "pRain": 0.0,
+    "pWind": 0.0,
+    "temp": 0,
+    "conf": 81
    }
   ]
  },
@@ -1131,23 +1099,23 @@
   "kind": "beau",
   "stadium": "Stade de l'Aube",
   "roof": false,
-  "daysBefore": 6,
-  "temp": 6,
+  "daysBefore": 4,
+  "temp": 2,
   "desc": "couvert",
   "code": 3,
   "rain": 0,
-  "rainMax": 0.6,
-  "gust": 16,
+  "rainMax": 0.1,
+  "gust": 17,
   "pRain": 0.0,
   "pWind": 0.0,
   "members": 51,
-  "confidence": 60,
-  "confidenceLabel": "moyenne",
+  "confidence": 75,
+  "confidenceLabel": "forte",
   "sources": [
    "ECMWF (51 scénarios)",
    "modèle mondial"
   ],
-  "updated": "2026-11-29T23:11+00:00",
+  "updated": "2026-12-02T02:39+00:00",
   "history": [
    {
     "day": "2026-11-29",
@@ -1164,6 +1132,14 @@
     "pWind": 0.0,
     "temp": 3,
     "conf": 60
+   },
+   {
+    "day": "2026-12-02",
+    "daysBefore": 4,
+    "pRain": 0.0,
+    "pWind": 0.0,
+    "temp": 3,
+    "conf": 75
    }
   ]
  }
