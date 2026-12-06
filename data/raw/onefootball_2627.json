@@ -9581,15 +9581,15 @@
    "stats": {},
    "starters": {
     "home": [
-     "Estéban Lepaul",
-     "Mousa Al-Taamari",
-     "Sebastian Szymański",
      "Boulaye Dia",
-     "Valentin Rongier",
+     "Estéban Lepaul",
+     "Eliezer Mayenda",
      "Adrien Thomasson",
+     "Valentin Rongier",
+     "Sebastian Szymański",
      "Aboubakar Nagida",
      "Anthony Rouault",
-     "Abdelhamid Aït Boudlal",
+     "Charlie Cresswell",
      "Przemysław Frankowski",
      "Kilian Belazzoug"
     ],
@@ -9597,7 +9597,7 @@
      "Ludovic Ajorque",
      "Pathé Mboup",
      "Kamory Doumbia",
-     "Noah Edjouma",
+     "Giovani Versini",
      "Hugo Magnetti",
      "Joris Chotard",
      "Bradley Locko",
@@ -9771,38 +9771,77 @@
    "id": 2688760,
    "competition": "Ligue 1",
    "kickoff": "2026-12-06T14:00:00Z",
-   "status": "",
-   "period": 1,
+   "status": "81'",
+   "period": 8,
    "home": "ESTAC Troyes",
    "away": "Olympique Lyonnais",
    "homeLink": "/fr/equipe/estac-troyes-700",
    "awayLink": "/fr/equipe/olympique-lyonnais-19",
-   "hg": null,
-   "ag": null,
-   "goals": [],
+   "hg": 1,
+   "ag": 2,
+   "goals": [
+    {
+     "side": "home",
+     "min": 71,
+     "half": 1,
+     "kind": "but",
+     "player": "Lucas Maronnier"
+    },
+    {
+     "side": "away",
+     "min": 49,
+     "half": 1,
+     "kind": "but",
+     "player": "Rémi Himbert"
+    },
+    {
+     "side": "away",
+     "min": 23,
+     "half": 1,
+     "kind": "but",
+     "player": "Alejandro Gomes Rodríguez"
+    }
+   ],
    "reds": [],
-   "stats": {},
+   "stats": {
+    "Possession": [
+     35,
+     65
+    ],
+    "Tirs": [
+     13,
+     9
+    ],
+    "Tirs cadrés": [
+     2,
+     4
+    ],
+    "Duels gagnés": [
+     56,
+     44
+    ]
+   },
    "starters": {
     "home": [
-     "Renaud Ripart",
+     "Timothée Nkada",
      "Kandet Diawara",
      "Mouhamed Diop",
      "Antoine Mille",
      "Merwan Ifnaoui",
      "Dermane Karim",
-     "Anis Ouzenadji",
      "Ismaël Boura",
+     "Junior Diaz",
      "Adrien Monfray",
      "Lucas Maronnier",
      "Hillel Konaté"
     ],
     "away": [
      "Keito Nakamura",
-     "Khalis Merah",
+     "Alejandro Gomes Rodríguez",
      "Ernest Nuamah",
-     "Noah Nartey",
      "Corentin Tolisso",
      "Tanner Tessmann",
+     "Khalis Merah",
      "Abner Vinicius Da Silva Santos",
      "Moussa Niakhaté",
      "Felix Bacher",
@@ -11110,10 +11149,36 @@
     "home": [],
     "away": []
    }
+  },
+  "2688826": {
+   "id": 2688826,
+   "competition": "Ligue 1",
+   "kickoff": "2027-02-20T12:00:00Z",
+   "status": "",
+   "period": 1,
+   "home": "RC Lens",
+   "away": "ESTAC Troyes",
+   "homeLink": "/fr/equipe/rc-lens-256",
+   "awayLink": "/fr/equipe/estac-troyes-700",
+   "hg": null,
+   "ag": null,
+   "goals": [],
+   "reds": [],
+   "stats": {},
+   "starters": {
+    "home": [],
+    "away": []
+   }
   }
  },
  "news": {
   "AJ Auxerre": [
+   {
+    "title": "AJ Auxerre : Will Still tente de relancer Arthur Piedfort",
+    "publisher": "Morning Foot",
+    "time": "2026-12-06T08:00:49Z",
+    "url": "https://onefootball.com/fr/news/aj-auxerre-will-still-tente-de-relancer-arthur-piedfort-43907102"
+   },
    {
     "title": "Lille – Auxerre : un partage des points plein de rebondissements, les 3 hommes du match",
     "publisher": "BeFootball",
@@ -11167,15 +11232,27 @@
     "publisher": "MadeInFOOT",
     "time": "2026-12-05T15:23:00Z",
     "url": "https://onefootball.com/fr/news/ligue-1-losc-aj-auxerre-les-compos-officielles-43903588"
-   },
-   {
-    "title": "Lille – AJ Auxerre : compos probables, chaîne TV et heure",
-    "publisher": "BeFootball",
-    "time": "2026-12-05T07:51:00Z",
-    "url": "https://onefootball.com/fr/news/lille-aj-auxerre-compos-probables-chaine-tv-et-heure-43901040"
    }
   ],
   "AS Monaco": [
+   {
+    "title": "ASM-SCO : les tops, les flops",
+    "publisher": "ASM-SUPPORTERS.FR",
+    "time": "2026-12-06T12:53:46Z",
+    "url": "https://onefootball.com/fr/news/asm-sco-les-tops-les-flops-43908381"
+   },
+   {
+    "title": "ASM-SCO : Les réactions",
+    "publisher": "ASM-SUPPORTERS.FR",
+    "time": "2026-12-06T10:24:27Z",
+    "url": "https://onefootball.com/fr/news/asm-sco-les-reactions-43907686"
+   },
+   {
+    "title": "Matthis Abline révèle le match qui l’a relancé à Monaco",
+    "publisher": "BeFootball",
+    "time": "2026-12-06T10:01:06Z",
+    "url": "https://onefootball.com/fr/news/matthis-abline-revele-le-match-qui-la-relance-a-monaco-43907625"
+   },
    {
     "title": "AS Monaco - Filipe Luis analyse le succès renversant de l'ASM face à Angers SCO",
     "publisher": "MadeInFOOT",
@@ -11217,24 +11294,6 @@
     "publisher": "MadeInFOOT",
     "time": "2026-12-05T18:57:00Z",
     "url": "https://onefootball.com/fr/news/ligue-1-as-monaco-angers-sco-les-compos-officielles-43904927"
-   },
-   {
-    "title": "Angers : le périple fou du SCO pour se rendre à Monaco",
-    "publisher": "OnzeMondial",
-    "time": "2026-12-05T18:31:00Z",
-    "url": "https://onefootball.com/fr/news/angers-le-periple-fou-du-sco-pour-se-rendre-a-monaco-43904782"
-   },
-   {
-    "title": "Liverpool et Chelsea à l’affût : Monaco veut garder sa star du milieu",
-    "publisher": "fussball-news.de",
-    "time": "2026-12-05T14:38:09Z",
-    "url": "https://onefootball.com/fr/news/liverpool-et-chelsea-a-laffut-monaco-veut-garder-sa-star-du-milieu-43903273"
-   },
-   {
-    "title": "AS Monaco : Filipe Luís a trouvé son Koundé et son Nuno Mendes",
-    "publisher": "Morning Foot",
-    "time": "2026-12-05T14:30:49Z",
-    "url": "https://onefootball.com/fr/news/as-monaco-filipe-luis-a-trouve-son-kounde-et-son-nuno-mendes-43903261"
    }
   ],
   "Angers SCO": [
@@ -11301,6 +11360,48 @@
   ],
   "ESTAC Troyes": [
    {
+    "title": "OL - Le magnifique tifo des supporters lyonnais pour la Fête des Lumières (photo)",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T14:55:00Z",
+    "url": "https://onefootball.com/fr/news/ol-le-magnifique-tifo-des-supporters-lyonnais-pour-la-fete-des-lumieres-photo-43909133"
+   },
+   {
+    "title": "OL - Le chef d'oeuvre d'Alejandro Gomes Rodriguez pour sa toute première titularisation en Ligue 1 face à l'ESTAC Troyes (vidéo)",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T14:40:00Z",
+    "url": "https://onefootball.com/fr/news/ol-le-chef-doeuvre-dalejandro-gomes-rodriguez-pour-sa-toute-premiere-titularisation-en-ligue-1-face-a-lestac-troyes-video-43909003"
+   },
+   {
+    "title": "Troyes - OL : Vicens tente un énorme pari en attaque, les compositions officielles !",
+    "publisher": "OnzeMondial",
+    "time": "2026-12-06T13:12:00Z",
+    "url": "https://onefootball.com/fr/news/troyes-ol-vicens-tente-un-enorme-pari-en-attaque-les-compositions-officielles-43908509"
+   },
+   {
+    "title": "Ligue 1 - ESTAC Troyes - OL : les compos officielles",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T13:00:00Z",
+    "url": "https://onefootball.com/fr/news/ligue-1-estac-troyes-ol-les-compos-officielles-43908474"
+   },
+   {
+    "title": "Troyes – Lyon : compos probables, chaîne TV et heure",
+    "publisher": "BeFootball",
+    "time": "2026-12-06T10:07:59Z",
+    "url": "https://onefootball.com/fr/news/troyes-lyon-compos-probables-chaine-tv-et-heure-43907653"
+   },
+   {
+    "title": "Ligue 1 - ESTAC Troyes - OL : les compos probables",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T07:40:00Z",
+    "url": "https://onefootball.com/fr/news/ligue-1-estac-troyes-ol-les-compos-probables-43906977"
+   },
+   {
+    "title": "Troyes-OL : chaîne TV, streaming… À quelle heure et où suivre ce rendez-vous de la 13ème journée de Ligue 1 ?",
+    "publisher": "OnzeMondial",
+    "time": "2026-12-06T05:00:00Z",
+    "url": "https://onefootball.com/fr/news/troyes-ol-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-rendez-vous-de-la-13eme-journee-de-ligue-1-43906541"
+   },
+   {
     "title": "OL - Le groupe décimé de l'OL pour le match face à l'ESTAC Troyes",
     "publisher": "MadeInFOOT",
     "time": "2026-12-05T18:30:00Z",
@@ -11317,51 +11418,15 @@
     "publisher": "OnzeMondial",
     "time": "2026-12-04T16:26:00Z",
     "url": "https://onefootball.com/fr/news/ol-encore-quatre-enormes-absents-pour-vicens-avant-troyes-lhecatombe-continue-43897851"
-   },
-   {
-    "title": "OL - Carlos Vicens insiste sur deux axes de progression chez son équipe avant le déplacement à Troyes",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-04T15:05:00Z",
-    "url": "https://onefootball.com/fr/news/ol-carlos-vicens-insiste-sur-deux-axes-de-progression-chez-son-equipe-avant-le-deplacement-a-troyes-43897340"
-   },
-   {
-    "title": "OL - Lyon sera encore très amoindri à Troyes, de nombreux absents à l'entraînement à deux jours du match",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-04T10:45:00Z",
-    "url": "https://onefootball.com/fr/news/ol-lyon-sera-encore-tres-amoindri-a-troyes-de-nombreux-absents-a-lentrainement-a-deux-jours-du-match-43895628"
-   },
-   {
-    "title": "Ligue 1 - ESTAC Troyes - OL : déplacement encadré et jauge limitée pour les supporters lyonnais",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-02T20:25:00Z",
-    "url": "https://onefootball.com/fr/news/ligue-1-estac-troyes-ol-deplacement-encadre-et-jauge-limitee-pour-les-supporters-lyonnais-43885400"
-   },
-   {
-    "title": "ESTAC Troyes - Stéphane Dumont privé de trois éléments importants pour la réception de l'OL",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-02T14:16:00Z",
-    "url": "https://onefootball.com/fr/news/estac-troyes-stephane-dumont-prive-de-trois-elements-importants-pour-la-reception-de-lol-43883326"
-   },
-   {
-    "title": "Coupe de France : quand l'ESTAC frôlait le camouflet contre un club de Régional 3",
-    "publisher": "Foot National",
-    "time": "2026-12-01T22:03:00Z",
-    "url": "https://onefootball.com/fr/news/coupe-de-france-quand-lestac-frolait-le-camouflet-contre-un-club-de-regional-3-43879785"
-   },
-   {
-    "title": "Mercato ESTAC - Florian Maurice justifie son arrivée à l'ESTAC Troyes",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-01T15:55:00Z",
-    "url": "https://onefootball.com/fr/news/mercato-estac-florian-maurice-justifie-son-arrivee-a-lestac-troyes-43877525"
-   },
-   {
-    "title": "OL - Bonne nouvelle concernant Loïs Openda !",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-01T15:45:00Z",
-    "url": "https://onefootball.com/fr/news/ol-bonne-nouvelle-concernant-lois-openda-43877408"
    }
   ],
   "FC Lorient": [
+   {
+    "title": "RC Strasbourg : l’effet Vitor Matos se fait toujours attendre",
+    "publisher": "Morning Foot",
+    "time": "2026-12-06T13:30:13Z",
+    "url": "https://onefootball.com/fr/news/rc-strasbourg-leffet-vitor-matos-se-fait-toujours-attendre-43908634"
+   },
    {
     "title": "Ligue 1 - Grâce à un doublé de Mamadou Koné, le FC Lorient l'emporte sur la pelouse du RC Strasbourg (résumé)",
     "publisher": "MadeInFOOT",
@@ -11415,15 +11480,21 @@
     "publisher": "OnzeMondial",
     "time": "2026-12-05T05:30:00Z",
     "url": "https://onefootball.com/fr/news/strasbourg-lorient-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-duel-dans-le-cadre-de-la-13eme-journee-de-ligue-1-43900544"
-   },
-   {
-    "title": "Ligue 1 - La DNCG rend son verdict pour le FC Lorient",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-02T18:10:00Z",
-    "url": "https://onefootball.com/fr/news/ligue-1-la-dncg-rend-son-verdict-pour-le-fc-lorient-43884625"
    }
   ],
   "LOSC": [
+   {
+    "title": "Bixente Lizarazu fait le bilan de la journée de Ligue 1 : Paris, Godts, Lens, Lille",
+    "publisher": "ConsultantsFoot",
+    "time": "2026-12-06T13:00:42Z",
+    "url": "https://onefootball.com/fr/news/bixente-lizarazu-fait-le-bilan-de-la-journee-de-ligue-1-paris-godts-lens-lille-43908420"
+   },
+   {
+    "title": "AJ Auxerre : Will Still tente de relancer Arthur Piedfort",
+    "publisher": "Morning Foot",
+    "time": "2026-12-06T08:00:49Z",
+    "url": "https://onefootball.com/fr/news/aj-auxerre-will-still-tente-de-relancer-arthur-piedfort-43907102"
+   },
    {
     "title": "Lille – Auxerre : un partage des points plein de rebondissements, les 3 hommes du match",
     "publisher": "BeFootball",
@@ -11471,21 +11542,45 @@
     "publisher": "MadeInFOOT",
     "time": "2026-12-05T15:23:00Z",
     "url": "https://onefootball.com/fr/news/ligue-1-losc-aj-auxerre-les-compos-officielles-43903588"
-   },
-   {
-    "title": "Gervinho et Eden Hazard, les joueurs les plus forts dans la carrière de Matthieu Dossevi",
-    "publisher": "Le Petit Lillois",
-    "time": "2026-12-05T13:00:08Z",
-    "url": "https://onefootball.com/fr/news/gervinho-et-eden-hazard-les-joueurs-les-plus-forts-dans-la-carriere-de-matthieu-dossevi-43902654"
-   },
-   {
-    "title": "Lille – AJ Auxerre : compos probables, chaîne TV et heure",
-    "publisher": "BeFootball",
-    "time": "2026-12-05T07:51:00Z",
-    "url": "https://onefootball.com/fr/news/lille-aj-auxerre-compos-probables-chaine-tv-et-heure-43901040"
    }
   ],
   "Le Havre AC": [
+   {
+    "title": "Le paradoxe statistique du HAC !",
+    "publisher": "Doyens",
+    "time": "2026-12-06T11:58:49Z",
+    "url": "https://onefootball.com/fr/news/le-paradoxe-statistique-du-hac-43908108"
+   },
+   {
+    "title": "Lens-Le Havre : \"Ce n'est pas respectueux...\", la vive explication entre Digard et Yacine Alaoui",
+    "publisher": "Foot National",
+    "time": "2026-12-06T10:30:00Z",
+    "url": "https://onefootball.com/fr/news/lens-le-havre-ce-nest-pas-respectueux-la-vive-explication-entre-digard-et-yacine-alaoui-43907709"
+   },
+   {
+    "title": "RC Lens : la série noire de 18 matchs qui plombe les hommes de Digard",
+    "publisher": "BeFootball",
+    "time": "2026-12-06T09:15:00Z",
+    "url": "https://onefootball.com/fr/news/rc-lens-la-serie-noire-de-18-matchs-qui-plombe-les-hommes-de-digard-43907398"
+   },
+   {
+    "title": "RC Lens : la douche froide pour Didier Digard",
+    "publisher": "Morning Foot",
+    "time": "2026-12-06T09:00:56Z",
+    "url": "https://onefootball.com/fr/news/rc-lens-la-douche-froide-pour-didier-digard-43907338"
+   },
+   {
+    "title": "RC Lens - Didier Digard règle ses comptes avec la direction du Havre AC et dénonce les conditions de son éviction",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T07:19:00Z",
+    "url": "https://onefootball.com/fr/news/rc-lens-didier-digard-regle-ses-comptes-avec-la-direction-du-havre-ac-et-denonce-les-conditions-de-son-eviction-43906860"
+   },
+   {
+    "title": "Lens - Le Havre : \"Ça leur fait mal à la tête d’entendre qu’ils sont nuls\", la réaction géniale d'Ismaël",
+    "publisher": "OnzeMondial",
+    "time": "2026-12-06T07:03:00Z",
+    "url": "https://onefootball.com/fr/news/lens-le-havre-ca-leur-fait-mal-a-la-tete-dentendre-quils-sont-nuls-la-reaction-geniale-dismaeal-43906832"
+   },
    {
     "title": "Lens – Le Havre : Vincent Sasso offre au HAC sa première victoire",
     "publisher": "BeFootball",
@@ -11509,45 +11604,15 @@
     "publisher": "OnzeMondial",
     "time": "2026-12-05T21:41:00Z",
     "url": "https://onefootball.com/fr/news/le-havre-cree-la-sensation-a-lens-monaco-arrache-la-victoire-le-pfc-frustre-lorient-frappe-fort-a-strasbourg-43905707"
-   },
-   {
-    "title": "RC Lens-HAC : Nos coups de cœur !",
-    "publisher": "Doyens",
-    "time": "2026-12-05T21:39:11Z",
-    "url": "https://onefootball.com/fr/news/rc-lens-hac-nos-coups-de-coeur-43905687"
-   },
-   {
-    "title": "Ligue 1 - Les notes de RC Lens - Le Havre AC : Lens retombe dans ses travers et offre au HAC son premier succès de la saison",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-05T21:38:00Z",
-    "url": "https://onefootball.com/fr/news/ligue-1-les-notes-de-rc-lens-le-havre-ac-lens-retombe-dans-ses-travers-et-offre-au-hac-son-premier-succes-de-la-saison-43905686"
-   },
-   {
-    "title": "Lens – Le Havre : deux surprises dans le onze de Digard, les compos officielles",
-    "publisher": "BeFootball",
-    "time": "2026-12-05T19:33:20Z",
-    "url": "https://onefootball.com/fr/news/lens-le-havre-deux-surprises-dans-le-onze-de-digard-les-compos-officielles-43905177"
-   },
-   {
-    "title": "Lens, Strasbourg, Paris FC, Monaco ... Les compos du Multiplex de la 13e journée de Ligue 1",
-    "publisher": "OnzeMondial",
-    "time": "2026-12-05T19:06:00Z",
-    "url": "https://onefootball.com/fr/news/lens-strasbourg-paris-fc-monaco-les-compos-du-multiplex-de-la-13e-journee-de-ligue-1-43904996"
-   },
-   {
-    "title": "Ligue 1 - RC Lens - Le Havre AC : les compos officielles",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-05T18:55:00Z",
-    "url": "https://onefootball.com/fr/news/ligue-1-rc-lens-le-havre-ac-les-compos-officielles-43904920"
-   },
-   {
-    "title": "Le Havre AC - Le groupe havrais décimé pour la rencontre face au RC Lens",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-05T14:12:00Z",
-    "url": "https://onefootball.com/fr/news/le-havre-ac-le-groupe-havrais-decime-pour-la-rencontre-face-au-rc-lens-43903121"
    }
   ],
   "Le Mans FC": [
+   {
+    "title": "Chambly-Furiani : un entraîneur de Ligue 1 attendu dans les tribunes du stade Walter Luzi",
+    "publisher": "Foot National",
+    "time": "2026-12-06T08:24:00Z",
+    "url": "https://onefootball.com/fr/news/chambly-furiani-un-entraineur-de-ligue-1-attendu-dans-les-tribunes-du-stade-walter-luzi-43907163"
+   },
    {
     "title": "Paris FC – Le Mans : les Parisiens calent à Jean-Bouin",
     "publisher": "BeFootball",
@@ -11601,260 +11666,254 @@
     "publisher": "Frühes-Tor.de",
     "time": "2026-11-29T09:01:01Z",
     "url": "https://onefootball.com/fr/news/un-football-seduisant-cet-entraineur-fait-vibrer-les-fans-43862637"
-   },
-   {
-    "title": "☕️🥐 FC Ptit Déj : Le Mans sur un nuage 🚀, Sima régale 🔥",
-    "publisher": "OneFootball",
-    "time": "2026-11-29T07:55:31Z",
-    "url": "https://onefootball.com/fr/news/fc-ptit-dej-le-mans-sur-un-nuage-sima-regale-43862315"
    }
   ],
   "OGC Nice": [
    {
+    "title": "OGC Nice - Le groupe niçois retenu par Olivier Pantaloni pour le match face à l'OM",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T14:38:00Z",
+    "url": "https://onefootball.com/fr/news/ogc-nice-le-groupe-nicois-retenu-par-olivier-pantaloni-pour-le-match-face-a-lom-43908974"
+   },
+   {
+    "title": "OM-Nice : \"Je sais à quoi m'attendre\", Elye Wahi se prépare à un accueil hostile au Vélodrome",
+    "publisher": "Foot National",
+    "time": "2026-12-06T14:01:00Z",
+    "url": "https://onefootball.com/fr/news/om-nice-je-sais-a-quoi-mattendre-elye-wahi-se-prepare-a-un-accueil-hostile-au-velodrome-43908909"
+   },
+   {
+    "title": "Elye Wahi se livre avant ses retrouvailles avec l’OM au Vélodrome",
+    "publisher": "BeFootball",
+    "time": "2026-12-06T13:16:00Z",
+    "url": "https://onefootball.com/fr/news/elye-wahi-se-livre-avant-ses-retrouvailles-avec-lom-au-velodrome-43908539"
+   },
+   {
+    "title": "OGC Nice - Fumigènes, chants... la belle communion entre les joueurs et les fans avant le derby contre l'OM (vidéo)",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T11:08:00Z",
+    "url": "https://onefootball.com/fr/news/ogc-nice-fumigenes-chants-la-belle-communion-entre-les-joueurs-et-les-fans-avant-le-derby-contre-lom-video-43907930"
+   },
+   {
+    "title": "OM – Nice : un choc brûlant le 6 décembre, le Gym ne craint plus le Vélodrome",
+    "publisher": "BeFootball",
+    "time": "2026-12-06T11:00:00Z",
+    "url": "https://onefootball.com/fr/news/om-nice-un-choc-brulant-le-6-decembre-le-gym-ne-craint-plus-le-velodrome-43907883"
+   },
+   {
+    "title": "OM – Nice : compos probables, chaîne TV et heure",
+    "publisher": "BeFootball",
+    "time": "2026-12-06T10:17:47Z",
+    "url": "https://onefootball.com/fr/news/om-nice-compos-probables-chaine-tv-et-heure-43907677"
+   },
+   {
+    "title": "OM - Un retour de taille mais cinq absents dans le groupe marseillais pour le derby face à l'OGC Nice",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T09:16:00Z",
+    "url": "https://onefootball.com/fr/news/om-un-retour-de-taille-mais-cinq-absents-dans-le-groupe-marseillais-pour-le-derby-face-a-logc-nice-43907399"
+   },
+   {
+    "title": "Ligue 1 - OM - OGC Nice : les compos probables",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T07:20:00Z",
+    "url": "https://onefootball.com/fr/news/ligue-1-om-ogc-nice-les-compos-probables-43906872"
+   },
+   {
+    "title": "OM-Nice : chaîne TV, streaming… À quelle heure et où suivre le derby du Sud-Est en clôture de la 13ème journée de Ligue 1 ?",
+    "publisher": "OnzeMondial",
+    "time": "2026-12-06T05:40:00Z",
+    "url": "https://onefootball.com/fr/news/om-nice-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-derby-du-sud-est-en-cloture-de-la-13eme-journee-de-ligue-1-43906598"
+   },
+   {
     "title": "OGC Nice : les chiffres donnent raison à Jonathan Clauss",
     "publisher": "Morning Foot",
     "time": "2026-12-05T16:00:23Z",
     "url": "https://onefootball.com/fr/news/ogc-nice-les-chiffres-donnent-raison-a-jonathan-clauss-43903861"
-   },
-   {
-    "title": "OM - Jul fait son retour sur le maillot de l'OM avec un flocage spécial pour l'affiche face à l'OGC Nice !",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-05T13:50:00Z",
-    "url": "https://onefootball.com/fr/news/om-jul-fait-son-retour-sur-le-maillot-de-lom-avec-un-flocage-special-pour-laffiche-face-a-logc-nice-43902981"
-   },
-   {
-    "title": "Ligue 1 : les trois nommés pour le titre de joueur du mois de novembre",
-    "publisher": "Foot National",
-    "time": "2026-12-05T11:30:00Z",
-    "url": "https://onefootball.com/fr/news/ligue-1-les-trois-nommes-pour-le-titre-de-joueur-du-mois-de-novembre-43902183"
-   },
-   {
-    "title": "OGC Nice Mercato : le Gym travaille sur un retour inattendu (INFO MF)",
-    "publisher": "Morning Foot",
-    "time": "2026-12-05T11:00:07Z",
-    "url": "https://onefootball.com/fr/news/ogc-nice-mercato-le-gym-travaille-sur-un-retour-inattendu-info-mf-43902062"
-   },
-   {
-    "title": "Nice : les mots forts de Jonathan Clauss avant son retour au Vélodrome",
-    "publisher": "BeFootball",
-    "time": "2026-12-05T06:51:00Z",
-    "url": "https://onefootball.com/fr/news/nice-les-mots-forts-de-jonathan-clauss-avant-son-retour-au-velodrome-43900801"
-   },
-   {
-    "title": "Ligue 1 - Les trois joueurs nommés pour le trophée UNFP du mois de novembre sont connus",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-04T19:57:00Z",
-    "url": "https://onefootball.com/fr/news/ligue-1-les-trois-joueurs-nommes-pour-le-trophee-unfp-du-mois-de-novembre-sont-connus-43899139"
-   },
-   {
-    "title": "OGC Nice - Jonathan Clauss affiche de grandes ambitions pour le derby face à l'OM",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-04T18:39:00Z",
-    "url": "https://onefootball.com/fr/news/ogc-nice-jonathan-clauss-affiche-de-grandes-ambitions-pour-le-derby-face-a-lom-43898652"
-   },
-   {
-    "title": "OM-Nice : \"Imposer ce qu'on a envie de mettre en place\", Clauss annonce ses ambitions pour le Vélodrome",
-    "publisher": "OnzeMondial",
-    "time": "2026-12-04T17:29:00Z",
-    "url": "https://onefootball.com/fr/news/om-nice-imposer-ce-quon-a-envie-de-mettre-en-place-clauss-annonce-ses-ambitions-pour-le-velodrome-43898212"
-   },
-   {
-    "title": "OGC Nice - Olivier Pantaloni place toute la pression sur les épaules marseillaises avant le derby face à l'OM",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-04T13:56:00Z",
-    "url": "https://onefootball.com/fr/news/ogc-nice-olivier-pantaloni-place-toute-la-pression-sur-les-epaules-marseillaises-avant-le-derby-face-a-lom-43896810"
-   },
-   {
-    "title": "Rennes, OL, AJA : une 13e journée qui pourrait faire de gros dégâts",
-    "publisher": "Morning Foot",
-    "time": "2026-12-04T12:30:35Z",
-    "url": "https://onefootball.com/fr/news/rennes-ol-aja-une-13e-journee-qui-pourrait-faire-de-gros-degats-43896346"
    }
   ],
   "Olympique Lyonnais": [
    {
-    "title": "OL - Le groupe décimé de l'OL pour le match face à l'ESTAC Troyes",
+    "title": "OL - Le magnifique tifo des supporters lyonnais pour la Fête des Lumières (photo)",
     "publisher": "MadeInFOOT",
-    "time": "2026-12-05T18:30:00Z",
-    "url": "https://onefootball.com/fr/news/ol-le-groupe-decime-de-lol-pour-le-match-face-a-lestac-troyes-43904819"
+    "time": "2026-12-06T14:55:00Z",
+    "url": "https://onefootball.com/fr/news/ol-le-magnifique-tifo-des-supporters-lyonnais-pour-la-fete-des-lumieres-photo-43909133"
    },
    {
-    "title": "Ligue 1 J13 / ESTAC – OL : Le point médical et le groupe de Carlos Vicens avec Openda, Bidstrup et Mata absents",
-    "publisher": "FerveurLyonnaise",
-    "time": "2026-12-05T18:20:43Z",
-    "url": "https://onefootball.com/fr/news/ligue-1-j13-estac-ol-le-point-medical-et-le-groupe-de-carlos-vicens-avec-openda-bidstrup-et-mata-absents-43904726"
+    "title": "OL - Le chef d'oeuvre d'Alejandro Gomes Rodriguez pour sa toute première titularisation en Ligue 1 face à l'ESTAC Troyes (vidéo)",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T14:40:00Z",
+    "url": "https://onefootball.com/fr/news/ol-le-chef-doeuvre-dalejandro-gomes-rodriguez-pour-sa-toute-premiere-titularisation-en-ligue-1-face-a-lestac-troyes-video-43909003"
    },
    {
-    "title": "L'OL sans sept blessés et un nouveau 3e gardien à Troyes",
-    "publisher": "Olympique-et-Lyonnais",
-    "time": "2026-12-05T18:03:59Z",
-    "url": "https://onefootball.com/fr/news/lol-sans-sept-blesses-et-un-nouveau-3e-gardien-a-troyes-43904619"
+    "title": "La Totale : un crack de l'OL brille, Dortmund domine son derby",
+    "publisher": "OneFootball",
+    "time": "2026-12-06T13:50:31Z",
+    "url": "https://onefootball.com/fr/news/la-totale-un-crack-de-lol-brille-dortmund-domine-son-derby-43908697"
    },
    {
-    "title": "OL Académie : un Gone avec l'équipe de France U15 mi-décembre",
-    "publisher": "Olympique-et-Lyonnais",
-    "time": "2026-12-05T16:30:00Z",
-    "url": "https://onefootball.com/fr/news/ol-academie-un-gone-avec-lequipe-de-france-u15-mi-decembre-43904017"
-   },
-   {
-    "title": "OL : Moussa Niakhaté face à la surcharge du calendrier",
-    "publisher": "Olympique-et-Lyonnais",
-    "time": "2026-12-05T15:00:00Z",
-    "url": "https://onefootball.com/fr/news/ol-moussa-niakhate-face-a-la-surcharge-du-calendrier-43903434"
-   },
-   {
-    "title": "OL : Noah Nartey heureux de l'arrivée de Mads Bidstrup",
-    "publisher": "Olympique-et-Lyonnais",
-    "time": "2026-12-05T13:20:00Z",
-    "url": "https://onefootball.com/fr/news/ol-noah-nartey-heureux-de-larrivee-de-mads-bidstrup-43902798"
-   },
-   {
-    "title": "Monaco, Rennes et l’OL restent les plus lésés par l’arbitrage en Ligue 1",
-    "publisher": "Morning Foot",
-    "time": "2026-12-05T12:30:42Z",
-    "url": "https://onefootball.com/fr/news/monaco-rennes-et-lol-restent-les-plus-leses-par-larbitrage-en-ligue-1-43902523"
-   },
-   {
-    "title": "Troyes - OL : qui gagnera la bataille des couloirs ?",
-    "publisher": "Olympique-et-Lyonnais",
-    "time": "2026-12-05T12:30:00Z",
-    "url": "https://onefootball.com/fr/news/troyes-ol-qui-gagnera-la-bataille-des-couloirs-43902494"
-   },
-   {
-    "title": "OL : Michele Kang et Michael Gerlinger ont assisté au lancement de la Fête des Lumières",
-    "publisher": "Olympique-et-Lyonnais",
-    "time": "2026-12-05T09:10:00Z",
-    "url": "https://onefootball.com/fr/news/ol-michele-kang-et-michael-gerlinger-ont-assiste-au-lancement-de-la-fete-des-lumieres-43901428"
-   },
-   {
-    "title": "OL : grosse inquiétude autour de Loïs Openda avant le déplacement à Troyes",
+    "title": "Robert Nouzaret : le football français perd une figure de l’OL et des Verts",
     "publisher": "BeFootball",
-    "time": "2026-12-05T07:06:00Z",
-    "url": "https://onefootball.com/fr/news/ol-grosse-inquietude-autour-de-lois-openda-avant-le-deplacement-a-troyes-43900862"
+    "time": "2026-12-06T13:46:00Z",
+    "url": "https://onefootball.com/fr/news/robert-nouzaret-le-football-francais-perd-une-figure-de-lol-et-des-verts-43908701"
+   },
+   {
+    "title": "Disparition - Ancien joueur de l'OL et légende du MHSC, Robert Nouzaret est décédé",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T13:30:00Z",
+    "url": "https://onefootball.com/fr/news/disparition-ancien-joueur-de-lol-et-legende-du-mhsc-robert-nouzaret-est-decede-43908593"
+   },
+   {
+    "title": "Troyes - OL : Vicens tente un énorme pari en attaque, les compositions officielles !",
+    "publisher": "OnzeMondial",
+    "time": "2026-12-06T13:12:00Z",
+    "url": "https://onefootball.com/fr/news/troyes-ol-vicens-tente-un-enorme-pari-en-attaque-les-compositions-officielles-43908509"
+   },
+   {
+    "title": "Troyes - OL : jour de première pour Alejandro Gomes Rodriguez",
+    "publisher": "Olympique-et-Lyonnais",
+    "time": "2026-12-06T13:11:44Z",
+    "url": "https://onefootball.com/fr/news/troyes-ol-jour-de-premiere-pour-alejandro-gomes-rodriguez-43908524"
+   },
+   {
+    "title": "Disparition : Robert Nouzaret, ancien joueur de l'OL puis entraineur de l'ASSE et du MHSC, est mort à l'âge de 83 ans",
+    "publisher": "OnzeMondial",
+    "time": "2026-12-06T13:09:00Z",
+    "url": "https://onefootball.com/fr/news/disparition-robert-nouzaret-ancien-joueur-de-lol-puis-entraineur-de-lasse-et-du-mhsc-est-mort-a-lage-de-83-ans-43908487"
+   },
+   {
+    "title": "Ligue 1 - ESTAC Troyes - OL : les compos officielles",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T13:00:00Z",
+    "url": "https://onefootball.com/fr/news/ligue-1-estac-troyes-ol-les-compos-officielles-43908474"
+   },
+   {
+    "title": "OL - Troyes : l’ESTAC a besoin d'air",
+    "publisher": "Olympique-et-Lyonnais",
+    "time": "2026-12-06T11:40:00Z",
+    "url": "https://onefootball.com/fr/news/ol-troyes-lestac-a-besoin-dair-43908030"
    }
   ],
   "Olympique de Marseille": [
    {
-    "title": "OM-Nice : Le programme de Ligue 1+ pour le derby méditerranéen",
-    "publisher": "CoeurMarseillais",
-    "time": "2026-12-05T22:00:44Z",
-    "url": "https://onefootball.com/fr/news/om-nice-le-programme-de-ligue-1-pour-le-derby-mediterraneen-43905874"
-   },
-   {
-    "title": "Justice – Michel Platini réclame 54M€ à la FIFA",
-    "publisher": "CoeurMarseillais",
-    "time": "2026-12-05T21:00:04Z",
-    "url": "https://onefootball.com/fr/news/justice-michel-platini-reclame-54m-a-la-fifa-43905570"
-   },
-   {
-    "title": "OM - Les groupes de supporters marseillais annoncent une grande mobilisation pour lutter contre le racisme",
+    "title": "OGC Nice - Le groupe niçois retenu par Olivier Pantaloni pour le match face à l'OM",
     "publisher": "MadeInFOOT",
-    "time": "2026-12-05T19:49:00Z",
-    "url": "https://onefootball.com/fr/news/om-les-groupes-de-supporters-marseillais-annoncent-une-grande-mobilisation-pour-lutter-contre-le-racisme-43905230"
+    "time": "2026-12-06T14:38:00Z",
+    "url": "https://onefootball.com/fr/news/ogc-nice-le-groupe-nicois-retenu-par-olivier-pantaloni-pour-le-match-face-a-lom-43908974"
    },
    {
-    "title": "Pierre Ménès : « Ce n’est pas la faute de Brest, c’est la faute des grands clubs »",
-    "publisher": "ConsultantsFoot",
-    "time": "2026-12-05T19:00:56Z",
-    "url": "https://onefootball.com/fr/news/pierre-menes-ce-nest-pas-la-faute-de-brest-cest-la-faute-des-grands-clubs-43904993"
+    "title": "OM-Nice : \"Je sais à quoi m'attendre\", Elye Wahi se prépare à un accueil hostile au Vélodrome",
+    "publisher": "Foot National",
+    "time": "2026-12-06T14:01:00Z",
+    "url": "https://onefootball.com/fr/news/om-nice-je-sais-a-quoi-mattendre-elye-wahi-se-prepare-a-un-accueil-hostile-au-velodrome-43908909"
    },
    {
-    "title": "OM – Un marseillais nommé pour le titre du meilleur joueur du mois de novembre",
+    "title": "OM-Nice : La compo probable de la 13ᵉ journée",
     "publisher": "CoeurMarseillais",
-    "time": "2026-12-05T18:00:24Z",
-    "url": "https://onefootball.com/fr/news/om-un-marseillais-nomme-pour-le-titre-du-meilleur-joueur-du-mois-de-novembre-43904609"
+    "time": "2026-12-06T14:00:19Z",
+    "url": "https://onefootball.com/fr/news/om-nice-la-compo-probable-de-la-13-journee-43908783"
    },
    {
-    "title": "Mercato OM : Amine Harit fait un choix pour son avenir",
+    "title": "OM : Amine Harit dévoile ce que représente Marseille pour lui",
+    "publisher": "BeFootball",
+    "time": "2026-12-06T13:31:00Z",
+    "url": "https://onefootball.com/fr/news/om-amine-harit-devoile-ce-que-represente-marseille-pour-lui-43908633"
+   },
+   {
+    "title": "OM : \"C'est mon club de coeur\", la magnifique déclaration d'amour d'Amine Harit",
+    "publisher": "OnzeMondial",
+    "time": "2026-12-06T13:26:00Z",
+    "url": "https://onefootball.com/fr/news/om-cest-mon-club-de-coeur-la-magnifique-declaration-damour-damine-harit-43908579"
+   },
+   {
+    "title": "Elye Wahi se livre avant ses retrouvailles avec l’OM au Vélodrome",
+    "publisher": "BeFootball",
+    "time": "2026-12-06T13:16:00Z",
+    "url": "https://onefootball.com/fr/news/elye-wahi-se-livre-avant-ses-retrouvailles-avec-lom-au-velodrome-43908539"
+   },
+   {
+    "title": "OM-Nice : « Je pense sincèrement que l’OM part favori » déclare Pantaloni",
     "publisher": "CoeurMarseillais",
-    "time": "2026-12-05T17:00:49Z",
-    "url": "https://onefootball.com/fr/news/mercato-om-amine-harit-fait-un-choix-pour-son-avenir-43904262"
+    "time": "2026-12-06T12:00:32Z",
+    "url": "https://onefootball.com/fr/news/om-nice-je-pense-sincerement-que-lom-part-favori-declare-pantaloni-43908131"
    },
    {
-    "title": "OM – Anthony : « Je pense qu’on a fait partir les personnes les plus toxiques pour le club »",
-    "publisher": "CoeurMarseillais",
-    "time": "2026-12-05T16:00:40Z",
-    "url": "https://onefootball.com/fr/news/om-anthony-je-pense-quon-a-fait-partir-les-personnes-les-plus-toxiques-pour-le-club-43903843"
+    "title": "OM – Nice : un choc brûlant le 6 décembre, le Gym ne craint plus le Vélodrome",
+    "publisher": "BeFootball",
+    "time": "2026-12-06T11:00:00Z",
+    "url": "https://onefootball.com/fr/news/om-nice-un-choc-brulant-le-6-decembre-le-gym-ne-craint-plus-le-velodrome-43907883"
    },
    {
-    "title": "OGC Nice : les chiffres donnent raison à Jonathan Clauss",
-    "publisher": "Morning Foot",
-    "time": "2026-12-05T16:00:23Z",
-    "url": "https://onefootball.com/fr/news/ogc-nice-les-chiffres-donnent-raison-a-jonathan-clauss-43903861"
-   },
-   {
-    "title": "OM – Le label de Jul de retour sur les maillots de l’OM",
-    "publisher": "CoeurMarseillais",
-    "time": "2026-12-05T15:00:58Z",
-    "url": "https://onefootball.com/fr/news/om-le-label-de-jul-de-retour-sur-les-maillots-de-lom-43903488"
-   },
-   {
-    "title": "OM - Jul fait son retour sur le maillot de l'OM avec un flocage spécial pour l'affiche face à l'OGC Nice !",
+    "title": "OM - La nouvelle sortie puissante d'Amine Harit sur l'OM",
     "publisher": "MadeInFOOT",
-    "time": "2026-12-05T13:50:00Z",
-    "url": "https://onefootball.com/fr/news/om-jul-fait-son-retour-sur-le-maillot-de-lom-avec-un-flocage-special-pour-laffiche-face-a-logc-nice-43902981"
+    "time": "2026-12-06T10:34:00Z",
+    "url": "https://onefootball.com/fr/news/om-la-nouvelle-sortie-puissante-damine-harit-sur-lom-43907768"
+   },
+   {
+    "title": "OM – Nice : compos probables, chaîne TV et heure",
+    "publisher": "BeFootball",
+    "time": "2026-12-06T10:17:47Z",
+    "url": "https://onefootball.com/fr/news/om-nice-compos-probables-chaine-tv-et-heure-43907677"
    }
   ],
   "PSG": [
    {
-    "title": "Philippe Carayon : « Pour entrer dans sa sauce Luis Enrique, il faut être compatible »",
-    "publisher": "ConsultantsFoot",
-    "time": "2026-12-05T21:00:06Z",
-    "url": "https://onefootball.com/fr/news/philippe-carayon-pour-entrer-dans-sa-sauce-luis-enrique-il-faut-etre-compatible-43905557"
+    "title": "Offre XXL en vue : le PSG sort les millions pour Jules Koundé",
+    "publisher": "Dosis Futbolera",
+    "time": "2026-12-06T14:41:21Z",
+    "url": "https://onefootball.com/fr/news/offre-xxl-en-vue-le-psg-sort-les-millions-pour-jules-kounde-43909000"
    },
    {
-    "title": "Toulouse/PSG – Ferran Torres se projette déjà vers la Ligue des Champions",
-    "publisher": "Parisfans.fr",
-    "time": "2026-12-05T21:00:00Z",
-    "url": "https://onefootball.com/fr/news/toulousepsg-ferran-torres-se-projette-deja-vers-la-ligue-des-champions-43905579"
-   },
-   {
-    "title": "Sorti en larmes à Alavés, Gabriel Moscardo connaît le verdict",
-    "publisher": "Parisfans.fr",
-    "time": "2026-12-05T20:10:54Z",
-    "url": "https://onefootball.com/fr/news/sorti-en-larmes-a-alaves-gabriel-moscardo-connait-le-verdict-43905352"
-   },
-   {
-    "title": "Toulouse/PSG – Luis Enrique satisfait et tourné vers Aston Villa",
-    "publisher": "Parisfans.fr",
-    "time": "2026-12-05T20:00:12Z",
-    "url": "https://onefootball.com/fr/news/toulousepsg-luis-enrique-satisfait-et-tourne-vers-aston-villa-43905294"
-   },
-   {
-    "title": "« Un moment fort à l’approche des fêtes » : Brest se réjouit d’accueillir Milizac-PSG en Coupe de France",
+    "title": "Aston Villa-PSG : un arbitre espagnol désigné par l'UEFA",
     "publisher": "Foot National",
-    "time": "2026-12-05T19:30:00Z",
-    "url": "https://onefootball.com/fr/news/un-moment-fort-a-lapproche-des-fetes-brest-se-rejouit-daccueillir-milizac-psg-en-coupe-de-france-43905131"
+    "time": "2026-12-06T13:37:00Z",
+    "url": "https://onefootball.com/fr/news/aston-villa-psg-un-arbitre-espagnol-designe-par-luefa-43908643"
    },
    {
-    "title": "Ludovic Obraniak : « Il ne faut pas croire tout ce que Luis Enrique nous dit »",
-    "publisher": "ConsultantsFoot",
-    "time": "2026-12-05T18:30:59Z",
-    "url": "https://onefootball.com/fr/news/ludovic-obraniak-il-ne-faut-pas-croire-tout-ce-que-luis-enrique-nous-dit-43904816"
-   },
-   {
-    "title": "Ligue 1 – Les nommés pour le titre de joueur du mois de novembre",
+    "title": "PSG/Paris FC – Kebbal est cash « qu’on arrête de se faire des films »",
     "publisher": "Parisfans.fr",
-    "time": "2026-12-05T17:14:27Z",
-    "url": "https://onefootball.com/fr/news/ligue-1-les-nommes-pour-le-titre-de-joueur-du-mois-de-novembre-43904394"
+    "time": "2026-12-06T13:30:53Z",
+    "url": "https://onefootball.com/fr/news/psgparis-fc-kebbal-est-cash-quon-arrete-de-se-faire-des-films-43908599"
    },
    {
-    "title": "Toulouse/PSG – Ce que Berthel Askou retient de la défaite",
-    "publisher": "Parisfans.fr",
-    "time": "2026-12-05T14:45:18Z",
-    "url": "https://onefootball.com/fr/news/toulousepsg-ce-que-berthel-askou-retient-de-la-defaite-43903444"
-   },
-   {
-    "title": "PSG : Luis Enrique explique le nouveau rôle d’Ousmane Dembélé",
-    "publisher": "BeFootball",
-    "time": "2026-12-05T14:24:58Z",
-    "url": "https://onefootball.com/fr/news/psg-luis-enrique-explique-le-nouveau-role-dousmane-dembele-43903191"
-   },
-   {
-    "title": "Olivier Tallaron : « Au club, on considère que ce serait un exploit de gagner la Ligue des Champions »",
+    "title": "Bixente Lizarazu fait le bilan de la journée de Ligue 1 : Paris, Godts, Lens, Lille",
     "publisher": "ConsultantsFoot",
-    "time": "2026-12-05T14:00:54Z",
-    "url": "https://onefootball.com/fr/news/olivier-tallaron-au-club-on-considere-que-ce-serait-un-exploit-de-gagner-la-ligue-des-champions-43903067"
+    "time": "2026-12-06T13:00:42Z",
+    "url": "https://onefootball.com/fr/news/bixente-lizarazu-fait-le-bilan-de-la-journee-de-ligue-1-paris-godts-lens-lille-43908420"
+   },
+   {
+    "title": "Pierre Ménès : « Ce club est insubmersible, quasiment imbattable »",
+    "publisher": "ConsultantsFoot",
+    "time": "2026-12-06T12:30:13Z",
+    "url": "https://onefootball.com/fr/news/pierre-menes-ce-club-est-insubmersible-quasiment-imbattable-43908249"
+   },
+   {
+    "title": "Berthel Askou explique pourquoi le PSG est « la meilleure équipe au monde »",
+    "publisher": "Parisfans.fr",
+    "time": "2026-12-06T11:00:37Z",
+    "url": "https://onefootball.com/fr/news/berthel-askou-explique-pourquoi-le-psg-est-la-meilleure-equipe-au-monde-43907885"
+   },
+   {
+    "title": "PSG - Bixente Lizarazu se prononce sur la capacité de Mika Godts à pallier les absences de Désiré Doué et Khvicha Kvaratskhelia",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T10:13:00Z",
+    "url": "https://onefootball.com/fr/news/psg-bixente-lizarazu-se-prononce-sur-la-capacite-de-mika-godts-a-pallier-les-absences-de-desire-doue-et-khvicha-kvaratskhelia-43907661"
+   },
+   {
+    "title": "PSG : Luis Enrique prépare une belle récompense pour Mika Godts en Ligue des champions",
+    "publisher": "OnzeMondial",
+    "time": "2026-12-06T10:01:00Z",
+    "url": "https://onefootball.com/fr/news/psg-luis-enrique-prepare-une-belle-recompense-pour-mika-godts-en-ligue-des-champions-43907592"
+   },
+   {
+    "title": "Ludovic Obraniak : « Tu ne peux pas jouer le PSG de cette manière, tu es sûr de te faire laminer »",
+    "publisher": "ConsultantsFoot",
+    "time": "2026-12-06T10:00:06Z",
+    "url": "https://onefootball.com/fr/news/ludovic-obraniak-tu-ne-peux-pas-jouer-le-psg-de-cette-maniere-tu-es-sur-de-te-faire-laminer-43907624"
+   },
+   {
+    "title": "LDC - L'arbitre de Aston Villa - PSG est connu",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T09:30:00Z",
+    "url": "https://onefootball.com/fr/news/ldc-larbitre-de-aston-villa-psg-est-connu-43907453"
    }
   ],
   "Paris FC": [
@@ -11911,77 +11970,77 @@
     "publisher": "Morning Foot",
     "time": "2026-12-01T06:30:45Z",
     "url": "https://onefootball.com/fr/news/stade-brestois-une-chance-sur-deux-de-retrouver-leurope-43874262"
-   },
-   {
-    "title": "Stade Brestois : plongée dans la salle des machines des Pirates",
-    "publisher": "Morning Foot",
-    "time": "2026-11-28T16:00:44Z",
-    "url": "https://onefootball.com/fr/news/stade-brestois-plongee-dans-la-salle-des-machines-des-pirates-43858344"
    }
   ],
   "RC Lens": [
    {
-    "title": "Didier Digard : « C’était très insuffisant techniquement »",
+    "title": "Après RC Lens – Le Havre et les retrouvailles, Didier Digard s’explique avec le président du Havre",
     "publisher": "Lensois.com",
-    "time": "2026-12-05T22:53:01Z",
-    "url": "https://onefootball.com/fr/news/didier-digard-cetait-tres-insuffisant-techniquement-43906100"
+    "time": "2026-12-06T14:57:48Z",
+    "url": "https://onefootball.com/fr/news/apres-rc-lens-le-havre-et-les-retrouvailles-didier-digard-sexplique-avec-le-president-du-havre-43909077"
    },
    {
-    "title": "Robin Risser : « On a complètement failli à nos devoirs »",
-    "publisher": "Lensois.com",
-    "time": "2026-12-05T22:46:07Z",
-    "url": "https://onefootball.com/fr/news/robin-risser-on-a-completement-failli-a-nos-devoirs-43906087"
+    "title": "Bixente Lizarazu fait le bilan de la journée de Ligue 1 : Paris, Godts, Lens, Lille",
+    "publisher": "ConsultantsFoot",
+    "time": "2026-12-06T13:00:42Z",
+    "url": "https://onefootball.com/fr/news/bixente-lizarazu-fait-le-bilan-de-la-journee-de-ligue-1-paris-godts-lens-lille-43908420"
    },
    {
-    "title": "Lens – Le Havre : Vincent Sasso offre au HAC sa première victoire",
+    "title": "Florian Thauvin : « C’est un match important pour les supporters, et on n’a pas fait ce qu’il fallait »",
+    "publisher": "Lensois.com",
+    "time": "2026-12-06T12:55:31Z",
+    "url": "https://onefootball.com/fr/news/florian-thauvin-cest-un-match-important-pour-les-supporters-et-on-na-pas-fait-ce-quil-fallait-43908411"
+   },
+   {
+    "title": "« Ça part d’un contrôle raté et ça nous pénalise », le regard de Didier Digard sur Jean-Clair Todibo",
+    "publisher": "Lensois.com",
+    "time": "2026-12-06T11:04:00Z",
+    "url": "https://onefootball.com/fr/news/ca-part-dun-controle-rate-et-ca-nous-penalise-le-regard-de-didier-digard-sur-jean-clair-todibo-43907911"
+   },
+   {
+    "title": "Lens-Le Havre : \"Ce n'est pas respectueux...\", la vive explication entre Digard et Yacine Alaoui",
+    "publisher": "Foot National",
+    "time": "2026-12-06T10:30:00Z",
+    "url": "https://onefootball.com/fr/news/lens-le-havre-ce-nest-pas-respectueux-la-vive-explication-entre-digard-et-yacine-alaoui-43907709"
+   },
+   {
+    "title": "Valérien Ismaël (Le Havre) : « C’est ma première victoire en Ligue 1, ça va rester mémorable »",
+    "publisher": "Lensois.com",
+    "time": "2026-12-06T10:06:29Z",
+    "url": "https://onefootball.com/fr/news/valerien-ismaeal-le-havre-cest-ma-premiere-victoire-en-ligue-1-ca-va-rester-memorable-43907641"
+   },
+   {
+    "title": "RC Lens : la série noire de 18 matchs qui plombe les hommes de Digard",
     "publisher": "BeFootball",
-    "time": "2026-12-05T22:37:27Z",
-    "url": "https://onefootball.com/fr/news/lens-le-havre-vincent-sasso-offre-au-hac-sa-premiere-victoire-43906062"
+    "time": "2026-12-06T09:15:00Z",
+    "url": "https://onefootball.com/fr/news/rc-lens-la-serie-noire-de-18-matchs-qui-plombe-les-hommes-de-digard-43907398"
    },
    {
-    "title": "RC Lens - Didier Digard donne les raisons de la défaite lensoise face au Havre AC",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-05T22:19:00Z",
-    "url": "https://onefootball.com/fr/news/rc-lens-didier-digard-donne-les-raisons-de-la-defaite-lensoise-face-au-havre-ac-43905958"
-   },
-   {
-    "title": "Valérien Ismaël : « C’est mérité ! »",
+    "title": "Matthieu Udol sur les sifflets de Bollaert : « On ne mérite pas grand-chose, c’est légitime »",
     "publisher": "Lensois.com",
-    "time": "2026-12-05T22:11:18Z",
-    "url": "https://onefootball.com/fr/news/valerien-ismaeal-cest-merite-43905936"
+    "time": "2026-12-06T09:03:12Z",
+    "url": "https://onefootball.com/fr/news/matthieu-udol-sur-les-sifflets-de-bollaert-on-ne-merite-pas-grand-chose-cest-legitime-43907329"
    },
    {
-    "title": "Averti pour la 5e fois cette saison, Florian Thauvin sera suspendu en Coupe de France",
+    "title": "RC Lens : la douche froide pour Didier Digard",
+    "publisher": "Morning Foot",
+    "time": "2026-12-06T09:00:56Z",
+    "url": "https://onefootball.com/fr/news/rc-lens-la-douche-froide-pour-didier-digard-43907338"
+   },
+   {
+    "title": "RC Lens – Le Havre (0-1) : Mezian Mesloub est votre Lensois du match",
     "publisher": "Lensois.com",
-    "time": "2026-12-05T21:57:07Z",
-    "url": "https://onefootball.com/fr/news/averti-pour-la-5e-fois-cette-saison-florian-thauvin-sera-suspendu-en-coupe-de-france-43905820"
-   },
-   {
-    "title": "[Vidéo] Bollaert a superbement su mettre la Sainte-Barbe et Daniel Krawczyk à l’honneur",
-    "publisher": "Lensois.com",
-    "time": "2026-12-05T21:50:39Z",
-    "url": "https://onefootball.com/fr/news/video-bollaert-a-superbement-su-mettre-la-sainte-barbe-et-daniel-krawczyk-a-lhonneur-43905784"
-   },
-   {
-    "title": "Le Havre crée la sensation à Lens, Monaco arrache la victoire, le PFC frustré, Lorient frappe fort à Strasbourg",
-    "publisher": "OnzeMondial",
-    "time": "2026-12-05T21:41:00Z",
-    "url": "https://onefootball.com/fr/news/le-havre-cree-la-sensation-a-lens-monaco-arrache-la-victoire-le-pfc-frustre-lorient-frappe-fort-a-strasbourg-43905707"
-   },
-   {
-    "title": "RC Lens – Le Havre (0-1) : les tops et les flops de la rédac’",
-    "publisher": "Lensois.com",
-    "time": "2026-12-05T21:39:32Z",
-    "url": "https://onefootball.com/fr/news/rc-lens-le-havre-0-1-les-tops-et-les-flops-de-la-redac-43905692"
-   },
-   {
-    "title": "Elisez le meilleur lensois de RC Lens – Le Havre !",
-    "publisher": "Lensois.com",
-    "time": "2026-12-05T21:38:01Z",
-    "url": "https://onefootball.com/fr/news/elisez-le-meilleur-lensois-de-rc-lens-le-havre-43905719"
+    "time": "2026-12-06T08:16:35Z",
+    "url": "https://onefootball.com/fr/news/rc-lens-le-havre-0-1-mezian-mesloub-est-votre-lensois-du-match-43907150"
    }
   ],
   "RC Strasbourg": [
+   {
+    "title": "RC Strasbourg : l’effet Vitor Matos se fait toujours attendre",
+    "publisher": "Morning Foot",
+    "time": "2026-12-06T13:30:13Z",
+    "url": "https://onefootball.com/fr/news/rc-strasbourg-leffet-vitor-matos-se-fait-toujours-attendre-43908634"
+   },
    {
     "title": "Ligue 1 - Grâce à un doublé de Mamadou Koné, le FC Lorient l'emporte sur la pelouse du RC Strasbourg (résumé)",
     "publisher": "MadeInFOOT",
@@ -12035,15 +12094,51 @@
     "publisher": "Foot National",
     "time": "2026-12-04T09:54:00Z",
     "url": "https://onefootball.com/fr/news/strasbourg-surprise-a-la-meinau-le-racing-officialise-la-tenue-dun-choc-de-top-14-dans-quelques-mois-43895238"
-   },
-   {
-    "title": "Coupe de France : Oberlauterbach-Strasbourg va bel et bien se jouer à la Meinau",
-    "publisher": "Foot National",
-    "time": "2026-12-03T09:30:00Z",
-    "url": "https://onefootball.com/fr/news/coupe-de-france-oberlauterbach-strasbourg-va-bel-et-bien-se-jouer-a-la-meinau-43888428"
    }
   ],
   "Stade Brestois": [
+   {
+    "title": "Ligue 1 - Stade Rennais - Stade Brestois : les compos officielles du derby breton",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T15:15:00Z",
+    "url": "https://onefootball.com/fr/news/ligue-1-stade-rennais-stade-brestois-les-compos-officielles-du-derby-breton-43909200"
+   },
+   {
+    "title": "Rennes – Brest : compos probables, chaîne TV et heure",
+    "publisher": "BeFootball",
+    "time": "2026-12-06T11:46:00Z",
+    "url": "https://onefootball.com/fr/news/rennes-brest-compos-probables-chaine-tv-et-heure-43908068"
+   },
+   {
+    "title": "Stade Rennais - Trois retours et quatre absents dans le groupe rennais pour le derby face au Stade Brestois",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T10:59:00Z",
+    "url": "https://onefootball.com/fr/news/stade-rennais-trois-retours-et-quatre-absents-dans-le-groupe-rennais-pour-le-derby-face-au-stade-brestois-43907894"
+   },
+   {
+    "title": "Stade Brestois - Un retour confirmé dans le groupe brestois pour le derby face au Stade Rennais",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T10:23:00Z",
+    "url": "https://onefootball.com/fr/news/stade-brestois-un-retour-confirme-dans-le-groupe-brestois-pour-le-derby-face-au-stade-rennais-43907693"
+   },
+   {
+    "title": "Ligue 1 - Stade Rennais - Stade Brestois : les compos probables du derby",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T08:00:00Z",
+    "url": "https://onefootball.com/fr/news/ligue-1-stade-rennais-stade-brestois-les-compos-probables-du-derby-43907073"
+   },
+   {
+    "title": "Stade Rennais : les trois raisons de se méfier de Brest",
+    "publisher": "Morning Foot",
+    "time": "2026-12-06T06:30:17Z",
+    "url": "https://onefootball.com/fr/news/stade-rennais-les-trois-raisons-de-se-mefier-de-brest-43906735"
+   },
+   {
+    "title": "Rennes-Brest : chaîne TV, streaming… À quelle heure et où suivre ce derby breton de la 13ème journée de Ligue 1 ?",
+    "publisher": "OnzeMondial",
+    "time": "2026-12-06T04:40:00Z",
+    "url": "https://onefootball.com/fr/news/rennes-brest-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-derby-breton-de-la-13eme-journee-de-ligue-1-43906528"
+   },
    {
     "title": "Pierre Ménès : « Ce n’est pas la faute de Brest, c’est la faute des grands clubs »",
     "publisher": "ConsultantsFoot",
@@ -12061,113 +12156,89 @@
     "publisher": "Morning Foot",
     "time": "2026-12-04T19:30:50Z",
     "url": "https://onefootball.com/fr/news/stade-brestois-christophe-le-roux-devoile-les-secrets-dun-mercato-reussi-43899017"
-   },
-   {
-    "title": "Stade Rennais - Malgré l'urgence de la situation, Sébastien Tambouret affiche sa confiance avant le derby face au Stade Brestois !",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-04T17:45:00Z",
-    "url": "https://onefootball.com/fr/news/stade-rennais-malgre-lurgence-de-la-situation-sebastien-tambouret-affiche-sa-confiance-avant-le-derby-face-au-stade-brestois-43898360"
-   },
-   {
-    "title": "Stade Rennais - Deux joueurs de retour pour le derby face au Stade Brestois, trois forfaits actés",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-04T15:40:00Z",
-    "url": "https://onefootball.com/fr/news/stade-rennais-deux-joueurs-de-retour-pour-le-derby-face-au-stade-brestois-trois-forfaits-actes-43897588"
-   },
-   {
-    "title": "Stade Brestois - Un énorme retour se confirme pour les Ty-Zefs !",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-04T15:39:00Z",
-    "url": "https://onefootball.com/fr/news/stade-brestois-un-enorme-retour-se-confirme-pour-les-ty-zefs-43897607"
-   },
-   {
-    "title": "Stade Rennais : trois bonnes nouvelles qui peuvent tout changer",
-    "publisher": "Morning Foot",
-    "time": "2026-12-04T13:31:08Z",
-    "url": "https://onefootball.com/fr/news/stade-rennais-trois-bonnes-nouvelles-qui-peuvent-tout-changer-43896702"
-   },
-   {
-    "title": "« Un rendez-vous historique » : les Voltigeurs de Châteaubriant affronteront Brest dans leur stade en Coupe de France",
-    "publisher": "Foot National",
-    "time": "2026-12-03T16:25:00Z",
-    "url": "https://onefootball.com/fr/news/un-rendez-vous-historique-les-voltigeurs-de-chateaubriant-affronteront-brest-dans-leur-stade-en-coupe-de-france-43891184"
-   },
-   {
-    "title": "RC Lens Mercato : trois attaquants qui pourraient faire le bonheur des Sang et Or",
-    "publisher": "Morning Foot",
-    "time": "2026-12-02T20:00:09Z",
-    "url": "https://onefootball.com/fr/news/rc-lens-mercato-trois-attaquants-qui-pourraient-faire-le-bonheur-des-sang-et-or-43885312"
-   },
-   {
-    "title": "Rennes : touché à la hanche, Brice Samba va être opéré et sera absent plusieurs semaines",
-    "publisher": "Foot National",
-    "time": "2026-12-02T18:29:00Z",
-    "url": "https://onefootball.com/fr/news/rennes-touche-a-la-hanche-brice-samba-va-etre-opere-et-sera-absent-plusieurs-semaines-43884724"
    }
   ],
   "Stade Rennais": [
    {
-    "title": "Rennes : pourquoi Regragui a tout d'une bonne idée pour redresser les Bretons ?",
-    "publisher": "OnzeMondial",
-    "time": "2026-12-05T20:02:00Z",
-    "url": "https://onefootball.com/fr/news/rennes-pourquoi-regragui-a-tout-dune-bonne-idee-pour-redresser-les-bretons-43905305"
+    "title": "Ligue 1 - Stade Rennais - Stade Brestois : les compos officielles du derby breton",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T15:15:00Z",
+    "url": "https://onefootball.com/fr/news/ligue-1-stade-rennais-stade-brestois-les-compos-officielles-du-derby-breton-43909200"
    },
    {
-    "title": "Le Roazhon Celtic Kop souhaite rencontrer les décideurs du club",
+    "title": "Florian Maurice revient sur son départ de Rennes et le choix de Julien Stéphan",
     "publisher": "Stade Rennais Online",
-    "time": "2026-12-05T19:55:06Z",
-    "url": "https://onefootball.com/fr/news/le-roazhon-celtic-kop-souhaite-rencontrer-les-decideurs-du-club-43905259"
+    "time": "2026-12-06T12:25:05Z",
+    "url": "https://onefootball.com/fr/news/florian-maurice-revient-sur-son-depart-de-rennes-et-le-choix-de-julien-stephan-43908218"
    },
    {
-    "title": "Stade rennais - Brest : quels enseignements tactiques tirer du match à Toulouse ?",
+    "title": "Stade rennais - Brest : le groupe rennais, première pour Bopaka",
     "publisher": "Stade Rennais Online",
-    "time": "2026-12-05T18:45:07Z",
-    "url": "https://onefootball.com/fr/news/stade-rennais-brest-quels-enseignements-tactiques-tirer-du-match-a-toulouse-43904861"
+    "time": "2026-12-06T12:15:06Z",
+    "url": "https://onefootball.com/fr/news/stade-rennais-brest-le-groupe-rennais-premiere-pour-bopaka-43908193"
    },
    {
-    "title": "Bertrand Latour : « J’ai mon neveu qui sort de la paternité, son père n’était pas mauvais au ballon »",
-    "publisher": "ConsultantsFoot",
-    "time": "2026-12-05T18:00:15Z",
-    "url": "https://onefootball.com/fr/news/bertrand-latour-jai-mon-neveu-qui-sort-de-la-paternite-son-pere-netait-pas-mauvais-au-ballon-43904626"
+    "title": "Rennes – Brest : compos probables, chaîne TV et heure",
+    "publisher": "BeFootball",
+    "time": "2026-12-06T11:46:00Z",
+    "url": "https://onefootball.com/fr/news/rennes-brest-compos-probables-chaine-tv-et-heure-43908068"
    },
    {
-    "title": "Rennes : en cas d'arrivée de Walid Regragui, un ancien adjoint ferait son retour au Roazhon Park",
-    "publisher": "Foot National",
-    "time": "2026-12-05T15:30:00Z",
-    "url": "https://onefootball.com/fr/news/rennes-en-cas-darrivee-de-walid-regragui-un-ancien-adjoint-ferait-son-retour-au-roazhon-park-43903627"
-   },
-   {
-    "title": "Liga : prêté par Rennes, Yassir Zabiri marche sur les traces de Ronaldo et Bellingham !",
-    "publisher": "OnzeMondial",
-    "time": "2026-12-05T15:29:00Z",
-    "url": "https://onefootball.com/fr/news/liga-prete-par-rennes-yassir-zabiri-marche-sur-les-traces-de-ronaldo-et-bellingham-43903611"
-   },
-   {
-    "title": "Stade Rennais : Philippe Carayon alerte sur le contrat pro de Thyméo Hanyurwimana Ferreira Cruz",
-    "publisher": "ConsultantsFoot",
-    "time": "2026-12-05T15:00:16Z",
-    "url": "https://onefootball.com/fr/news/stade-rennais-philippe-carayon-alerte-sur-le-contrat-pro-de-thymeo-hanyurwimana-ferreira-cruz-43904625"
-   },
-   {
-    "title": "Face à Brest, Sébastien Tambouret veut « faire du Stade rennais »",
+    "title": "Sébastien Tambouret : « Il ne faut pas jouer avec le poids des dernières rencontres »",
     "publisher": "Stade Rennais Online",
-    "time": "2026-12-05T14:05:12Z",
-    "url": "https://onefootball.com/fr/news/face-a-brest-sebastien-tambouret-veut-faire-du-stade-rennais-43903057"
+    "time": "2026-12-06T11:25:06Z",
+    "url": "https://onefootball.com/fr/news/sebastien-tambouret-il-ne-faut-pas-jouer-avec-le-poids-des-dernieres-rencontres-43907963"
    },
    {
-    "title": "Monaco, Rennes et l’OL restent les plus lésés par l’arbitrage en Ligue 1",
-    "publisher": "Morning Foot",
-    "time": "2026-12-05T12:30:42Z",
-    "url": "https://onefootball.com/fr/news/monaco-rennes-et-lol-restent-les-plus-leses-par-larbitrage-en-ligue-1-43902523"
+    "title": "Stade Rennais - Trois retours et quatre absents dans le groupe rennais pour le derby face au Stade Brestois",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T10:59:00Z",
+    "url": "https://onefootball.com/fr/news/stade-rennais-trois-retours-et-quatre-absents-dans-le-groupe-rennais-pour-le-derby-face-au-stade-brestois-43907894"
    },
    {
-    "title": "Charlie Cresswell : « On ne peut pas continuer à encaisser autant de buts »",
+    "title": "Stade Brestois - Un retour confirmé dans le groupe brestois pour le derby face au Stade Rennais",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T10:23:00Z",
+    "url": "https://onefootball.com/fr/news/stade-brestois-un-retour-confirme-dans-le-groupe-brestois-pour-le-derby-face-au-stade-rennais-43907693"
+   },
+   {
+    "title": "Stade Rennais - Les supporters rennais tapent du poing sur la table et lancent un sérieux avertissement à la direction",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T08:22:00Z",
+    "url": "https://onefootball.com/fr/news/stade-rennais-les-supporters-rennais-tapent-du-poing-sur-la-table-et-lancent-un-serieux-avertissement-a-la-direction-43907162"
+   },
+   {
+    "title": "Ligue 1 - Stade Rennais - Stade Brestois : les compos probables du derby",
+    "publisher": "MadeInFOOT",
+    "time": "2026-12-06T08:00:00Z",
+    "url": "https://onefootball.com/fr/news/ligue-1-stade-rennais-stade-brestois-les-compos-probables-du-derby-43907073"
+   },
+   {
+    "title": "Stade rennais - Brest : quelle place pour les jeunes avec Sébastien Tambouret ?",
     "publisher": "Stade Rennais Online",
-    "time": "2026-12-05T12:10:06Z",
-    "url": "https://onefootball.com/fr/news/charlie-cresswell-on-ne-peut-pas-continuer-a-encaisser-autant-de-buts-43902392"
+    "time": "2026-12-06T07:45:05Z",
+    "url": "https://onefootball.com/fr/news/stade-rennais-brest-quelle-place-pour-les-jeunes-avec-sebastien-tambouret-43906980"
    }
   ],
   "Toulouse FC": [
+   {
+    "title": "Pierre Ménès : « Ce club est insubmersible, quasiment imbattable »",
+    "publisher": "ConsultantsFoot",
+    "time": "2026-12-06T12:30:13Z",
+    "url": "https://onefootball.com/fr/news/pierre-menes-ce-club-est-insubmersible-quasiment-imbattable-43908249"
+   },
+   {
+    "title": "Ludovic Obraniak : « Tu ne peux pas jouer le PSG de cette manière, tu es sûr de te faire laminer »",
+    "publisher": "ConsultantsFoot",
+    "time": "2026-12-06T10:00:06Z",
+    "url": "https://onefootball.com/fr/news/ludovic-obraniak-tu-ne-peux-pas-jouer-le-psg-de-cette-maniere-tu-es-sur-de-te-faire-laminer-43907624"
+   },
+   {
+    "title": "Margot Dumont pas du tout convaincue de l’attaque du PSG contre Toulouse",
+    "publisher": "ConsultantsFoot",
+    "time": "2026-12-06T09:00:52Z",
+    "url": "https://onefootball.com/fr/news/margot-dumont-pas-du-tout-convaincue-de-lattaque-du-psg-contre-toulouse-43907337"
+   },
    {
     "title": "Toulouse - Berthel Akou : “Je n’ai jamais vu le PSG de Luis Enrique lever le pied”",
     "publisher": "Stats Perform",
@@ -12209,29 +12280,11 @@
     "publisher": "BeFootball",
     "time": "2026-12-05T06:36:00Z",
     "url": "https://onefootball.com/fr/news/psg-la-soiree-particuliere-de-ferran-torres-a-toulouse-43900779"
-   },
-   {
-    "title": "Toulouse – PSG : Paris prolonge sa série folle malgré un coup dur",
-    "publisher": "BeFootball",
-    "time": "2026-12-05T06:06:00Z",
-    "url": "https://onefootball.com/fr/news/toulouse-psg-paris-prolonge-sa-serie-folle-malgre-un-coup-dur-43900698"
-   },
-   {
-    "title": "PSG - La grande satisfaction de Ferran Torres après sa prestation aboutie face au TFC",
-    "publisher": "MadeInFOOT",
-    "time": "2026-12-04T21:52:00Z",
-    "url": "https://onefootball.com/fr/news/psg-la-grande-satisfaction-de-ferran-torres-apres-sa-prestation-aboutie-face-au-tfc-43899700"
-   },
-   {
-    "title": "TFC – PSG : la statistique impressionnante qui confirme la suprématie parisienne",
-    "publisher": "Morning Foot",
-    "time": "2026-12-04T21:43:30Z",
-    "url": "https://onefootball.com/fr/news/tfc-psg-la-statistique-impressionnante-qui-confirme-la-suprematie-parisienne-43899666"
    }
   ]
  },
  "backfilled": true,
- "fetchedAt": "2026-12-06T02:28+00:00",
+ "fetchedAt": "2026-12-06T15:42+00:00",
  "schedule": {
   "AJ Auxerre": [
    {
@@ -12640,13 +12693,6 @@
   ],
   "ESTAC Troyes": [
    {
-    "kickoff": "2026-09-13T13:00:00Z",
-    "competition": "Ligue 1",
-    "home": "LOSC",
-    "away": "ESTAC Troyes",
-    "link": "/fr/match/2688675"
-   },
-   {
     "kickoff": "2026-09-19T18:45:00Z",
     "competition": "Ligue 1",
     "home": "Angers SCO",
@@ -12771,6 +12817,13 @@
     "home": "RC Lens",
     "away": "ESTAC Troyes",
     "link": "/fr/match/2688826"
+   },
+   {
+    "kickoff": "2027-02-27T12:00:00Z",
+    "competition": "Ligue 1",
+    "home": "ESTAC Troyes",
+    "away": "OGC Nice",
+    "link": "/fr/match/2688840"
    }
   ],
   "FC Lorient": [
@@ -13450,13 +13503,6 @@
   ],
   "Olympique Lyonnais": [
    {
-    "kickoff": "2026-10-15T16:45:00Z",
-    "competition": "UEFA Europa League",
-    "home": "Olympique Lyonnais",
-    "away": "Crystal Palace",
-    "link": "/fr/match/2732229"
-   },
-   {
     "kickoff": "2026-10-18T18:45:00Z",
     "competition": "Ligue 1",
     "home": "Olympique Lyonnais",
@@ -13581,6 +13627,13 @@
     "home": "Olympique Lyonnais",
     "away": "LOSC",
     "link": "/fr/match/2688800"
+   },
+   {
+    "kickoff": "2027-02-06T12:00:00Z",
+    "competition": "Ligue 1",
+    "home": "Stade Rennais",
+    "away": "Olympique Lyonnais",
+    "link": "/fr/match/2688811"
    }
   ],
   "Olympique de Marseille": [

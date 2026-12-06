@@ -6,8 +6,8 @@
   "lastResult": "2026-12-05",
   "lastMatchday": 13,
   "nextMatchday": 14,
-  "fetchedAt": "2026-12-06T02:28+00:00",
-  "generatedAt": "2026-12-06T02:28+00:00",
+  "fetchedAt": "2026-12-06T15:42+00:00",
+  "generatedAt": "2026-12-06T15:45+00:00",
   "checks": {
    "compared": 114,
    "agree": 114,
@@ -19,11 +19,11 @@
     "id": "onefootball",
     "label": "OneFootball (matchs, compos, presse)",
     "status": "ok",
-    "lastOk": "2026-12-05T23:15+00:00",
-    "lastAttempt": "2026-12-05T23:15+00:00",
+    "lastOk": "2026-12-06T15:42+00:00",
+    "lastAttempt": "2026-12-06T15:42+00:00",
     "error": null,
     "failures": 0,
-    "count": 182
+    "count": 183
    },
    {
     "id": "onefootball_quick",
@@ -39,8 +39,8 @@
     "id": "espn",
     "label": "ESPN (scores à la pause)",
     "status": "ok",
-    "lastOk": "2026-12-06T02:28+00:00",
-    "lastAttempt": "2026-12-06T02:28+00:00",
+    "lastOk": "2026-12-06T15:43+00:00",
+    "lastAttempt": "2026-12-06T15:43+00:00",
     "error": null,
     "failures": 0,
     "count": 114
@@ -49,18 +49,18 @@
     "id": "weather",
     "label": "Prévisions météo (Open-Meteo)",
     "status": "ok",
-    "lastOk": "2026-12-05T23:17+00:00",
-    "lastAttempt": "2026-12-05T23:17+00:00",
+    "lastOk": "2026-12-06T15:44+00:00",
+    "lastAttempt": "2026-12-06T15:44+00:00",
     "error": null,
     "failures": 0,
-    "count": 15
+    "count": 18
    },
    {
     "id": "footballdata",
     "label": "football-data.co.uk (cotes)",
     "status": "ok",
-    "lastOk": "2026-12-05T23:18+00:00",
-    "lastAttempt": "2026-12-05T23:18+00:00",
+    "lastOk": "2026-12-06T15:44+00:00",
+    "lastAttempt": "2026-12-06T15:44+00:00",
     "error": null,
     "failures": 0,
     "count": 108
@@ -69,8 +69,8 @@
     "id": "history",
     "label": "Historique (ESPN, archives météo)",
     "status": "ok",
-    "lastOk": "2026-12-05T23:18+00:00",
-    "lastAttempt": "2026-12-05T23:18+00:00",
+    "lastOk": "2026-12-06T15:44+00:00",
+    "lastAttempt": "2026-12-06T15:44+00:00",
     "error": null,
     "failures": 0,
     "count": 1252
@@ -811,7 +811,7 @@
    "notInCommon": 0
   },
   "linked": 1032,
-  "generatedAt": "2026-12-05T23:18+00:00",
+  "generatedAt": "2026-12-06T15:44+00:00",
   "levers": {
    "buteur": {
     "n": 341,
@@ -11805,22 +11805,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Ligue 1 - ESTAC Troyes - OL : déplacement encadré et jauge limitée pour les supporters lyonnais",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ligue-1-estac-troyes-ol-deplacement-encadre-et-jauge-limitee-pour-les-supporters-lyonnais-43885400",
-        "time": "2026-12-02T20:25:00Z"
+        "title": "Troyes - OL : Vicens tente un énorme pari en attaque, les compositions officielles !",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/troyes-ol-vicens-tente-un-enorme-pari-en-attaque-les-compositions-officielles-43908509",
+        "time": "2026-12-06T13:12:00Z"
        },
        {
-        "title": "ESTAC Troyes - Stéphane Dumont privé de trois éléments importants pour la réception de l'OL",
+        "title": "Ligue 1 - ESTAC Troyes - OL : les compos officielles",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/estac-troyes-stephane-dumont-prive-de-trois-elements-importants-pour-la-reception-de-lol-43883326",
-        "time": "2026-12-02T14:16:00Z"
+        "url": "https://onefootball.com/fr/news/ligue-1-estac-troyes-ol-les-compos-officielles-43908474",
+        "time": "2026-12-06T13:00:00Z"
        },
        {
-        "title": "Coupe de France : quand l'ESTAC frôlait le camouflet contre un club de Régional 3",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/coupe-de-france-quand-lestac-frolait-le-camouflet-contre-un-club-de-regional-3-43879785",
-        "time": "2026-12-01T22:03:00Z"
+        "title": "Troyes – Lyon : compos probables, chaîne TV et heure",
+        "publisher": "BeFootball",
+        "url": "https://onefootball.com/fr/news/troyes-lyon-compos-probables-chaine-tv-et-heure-43907653",
+        "time": "2026-12-06T10:07:59Z"
        }
       ],
       "scorer": {
@@ -11830,38 +11830,25 @@
       "scorerOut": null
      },
      "A": {
-      "absences": [
-       {
-        "title": "Ligue 1 J13 / ESTAC – OL : Le point médical et le groupe de Carlos Vicens avec Openda, Bidstrup et Mata absents",
-        "publisher": "FerveurLyonnaise",
-        "url": "https://onefootball.com/fr/news/ligue-1-j13-estac-ol-le-point-medical-et-le-groupe-de-carlos-vicens-avec-openda-bidstrup-et-mata-absents-43904726",
-        "time": "2026-12-05T18:20:43Z"
-       },
-       {
-        "title": "L'OL sans sept blessés et un nouveau 3e gardien à Troyes",
-        "publisher": "Olympique-et-Lyonnais",
-        "url": "https://onefootball.com/fr/news/lol-sans-sept-blesses-et-un-nouveau-3e-gardien-a-troyes-43904619",
-        "time": "2026-12-05T18:03:59Z"
-       }
-      ],
+      "absences": [],
       "other": [
        {
-        "title": "OL - Le groupe décimé de l'OL pour le match face à l'ESTAC Troyes",
+        "title": "OL - Le magnifique tifo des supporters lyonnais pour la Fête des Lumières (photo)",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ol-le-groupe-decime-de-lol-pour-le-match-face-a-lestac-troyes-43904819",
-        "time": "2026-12-05T18:30:00Z"
+        "url": "https://onefootball.com/fr/news/ol-le-magnifique-tifo-des-supporters-lyonnais-pour-la-fete-des-lumieres-photo-43909133",
+        "time": "2026-12-06T14:55:00Z"
        },
        {
-        "title": "OL Académie : un Gone avec l'équipe de France U15 mi-décembre",
-        "publisher": "Olympique-et-Lyonnais",
-        "url": "https://onefootball.com/fr/news/ol-academie-un-gone-avec-lequipe-de-france-u15-mi-decembre-43904017",
-        "time": "2026-12-05T16:30:00Z"
+        "title": "OL - Le chef d'oeuvre d'Alejandro Gomes Rodriguez pour sa toute première titularisation en Ligue 1 face à l'ESTAC Troyes (vidéo)",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ol-le-chef-doeuvre-dalejandro-gomes-rodriguez-pour-sa-toute-premiere-titularisation-en-ligue-1-face-a-lestac-troyes-video-43909003",
+        "time": "2026-12-06T14:40:00Z"
        },
        {
-        "title": "OL : Moussa Niakhaté face à la surcharge du calendrier",
-        "publisher": "Olympique-et-Lyonnais",
-        "url": "https://onefootball.com/fr/news/ol-moussa-niakhate-face-a-la-surcharge-du-calendrier-43903434",
-        "time": "2026-12-05T15:00:00Z"
+        "title": "La Totale : un crack de l'OL brille, Dortmund domine son derby",
+        "publisher": "OneFootball",
+        "url": "https://onefootball.com/fr/news/la-totale-un-crack-de-lol-brille-dortmund-domine-son-derby-43908697",
+        "time": "2026-12-06T13:50:31Z"
        }
       ],
       "scorer": {
@@ -11875,12 +11862,12 @@
      "kind": "beau",
      "stadium": "Stade de l'Aube",
      "roof": false,
-     "daysBefore": 1,
+     "daysBefore": 0,
      "temp": 4,
-     "desc": "ciel dégagé",
-     "code": 0,
+     "desc": "couvert",
+     "code": 3,
      "rain": 0,
-     "rainMax": 0.1,
+     "rainMax": 0,
      "gust": 16,
      "pRain": 0.0,
      "pWind": 0.0,
@@ -11891,7 +11878,7 @@
       "ECMWF (51 scénarios)",
       "Météo-France"
      ],
-     "updated": "2026-12-05T15:41+00:00",
+     "updated": "2026-12-06T15:44+00:00",
      "history": [
       {
        "day": "2026-11-29",
@@ -11936,6 +11923,14 @@
       {
        "day": "2026-12-05",
        "daysBefore": 1,
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 3,
+       "conf": 99
+      },
+      {
+       "day": "2026-12-06",
+       "daysBefore": 0,
        "pRain": 0.0,
        "pWind": 0.0,
        "temp": 3,
@@ -12068,7 +12063,6 @@
      0.266,
      0.417
     ],
-    "over25": 0.463,
     "levers": [],
     "at": "2026-12-06T02:28+00:00",
     "firstAt": "2026-11-27T01:05+00:00",
@@ -12078,7 +12072,8 @@
      "version": "7b4700c",
      "mu": 0.245,
      "home": 0.18
-    }
+    },
+    "frozen": true
    }
   },
   {
@@ -12102,25 +12097,32 @@
     "weather": "beau",
     "press": {
      "H": {
-      "absences": [],
+      "absences": [
+       {
+        "title": "Stade Rennais - Trois retours et quatre absents dans le groupe rennais pour le derby face au Stade Brestois",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/stade-rennais-trois-retours-et-quatre-absents-dans-le-groupe-rennais-pour-le-derby-face-au-stade-brestois-43907894",
+        "time": "2026-12-06T10:59:00Z"
+       }
+      ],
       "other": [
        {
-        "title": "Rennes : pourquoi Regragui a tout d'une bonne idée pour redresser les Bretons ?",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/rennes-pourquoi-regragui-a-tout-dune-bonne-idee-pour-redresser-les-bretons-43905305",
-        "time": "2026-12-05T20:02:00Z"
+        "title": "Ligue 1 - Stade Rennais - Stade Brestois : les compos officielles du derby breton",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ligue-1-stade-rennais-stade-brestois-les-compos-officielles-du-derby-breton-43909200",
+        "time": "2026-12-06T15:15:00Z"
        },
        {
-        "title": "Stade rennais - Brest : quels enseignements tactiques tirer du match à Toulouse ?",
+        "title": "Florian Maurice revient sur son départ de Rennes et le choix de Julien Stéphan",
         "publisher": "Stade Rennais Online",
-        "url": "https://onefootball.com/fr/news/stade-rennais-brest-quels-enseignements-tactiques-tirer-du-match-a-toulouse-43904861",
-        "time": "2026-12-05T18:45:07Z"
+        "url": "https://onefootball.com/fr/news/florian-maurice-revient-sur-son-depart-de-rennes-et-le-choix-de-julien-stephan-43908218",
+        "time": "2026-12-06T12:25:05Z"
        },
        {
-        "title": "Rennes : en cas d'arrivée de Walid Regragui, un ancien adjoint ferait son retour au Roazhon Park",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/rennes-en-cas-darrivee-de-walid-regragui-un-ancien-adjoint-ferait-son-retour-au-roazhon-park-43903627",
-        "time": "2026-12-05T15:30:00Z"
+        "title": "Stade rennais - Brest : le groupe rennais, première pour Bopaka",
+        "publisher": "Stade Rennais Online",
+        "url": "https://onefootball.com/fr/news/stade-rennais-brest-le-groupe-rennais-premiere-pour-bopaka-43908193",
+        "time": "2026-12-06T12:15:06Z"
        }
       ],
       "scorer": {
@@ -12133,6 +12135,12 @@
       "absences": [],
       "other": [
        {
+        "title": "Stade Brestois - Un retour confirmé dans le groupe brestois pour le derby face au Stade Rennais",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/stade-brestois-un-retour-confirme-dans-le-groupe-brestois-pour-le-derby-face-au-stade-rennais-43907693",
+        "time": "2026-12-06T10:23:00Z"
+       },
+       {
         "title": "Pierre Ménès : « Ce n’est pas la faute de Brest, c’est la faute des grands clubs »",
         "publisher": "ConsultantsFoot",
         "url": "https://onefootball.com/fr/news/pierre-menes-ce-nest-pas-la-faute-de-brest-cest-la-faute-des-grands-clubs-43904993",
@@ -12143,12 +12151,6 @@
         "publisher": "Morning Foot",
         "url": "https://onefootball.com/fr/news/stade-brestois-christophe-le-roux-devoile-les-secrets-dun-mercato-reussi-43899017",
         "time": "2026-12-04T19:30:50Z"
-       },
-       {
-        "title": "Stade Brestois - Un énorme retour se confirme pour les Ty-Zefs !",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/stade-brestois-un-enorme-retour-se-confirme-pour-les-ty-zefs-43897607",
-        "time": "2026-12-04T15:39:00Z"
        }
       ],
       "scorer": {
@@ -12168,7 +12170,7 @@
      "code": 3,
      "rain": 0,
      "rainMax": 0,
-     "gust": 18,
+     "gust": 17,
      "pRain": 0.0,
      "pWind": 0.0,
      "members": 51,
@@ -12178,7 +12180,7 @@
       "ECMWF (51 scénarios)",
       "Météo-France"
      ],
-     "updated": "2026-12-05T23:17+00:00",
+     "updated": "2026-12-06T15:44+00:00",
      "history": [
       {
        "day": "2026-11-29",
@@ -12357,12 +12359,12 @@
     ],
     "over25": 0.651,
     "levers": [],
-    "at": "2026-12-06T02:28+00:00",
+    "at": "2026-12-06T15:45+00:00",
     "firstAt": "2026-11-27T01:05+00:00",
-    "dataAt": "2026-12-06T02:28+00:00",
+    "dataAt": "2026-12-06T15:42+00:00",
     "changes": 1,
     "model": {
-     "version": "7b4700c",
+     "version": "2b63093",
      "mu": 0.245,
      "home": 0.18
     }
@@ -12392,22 +12394,22 @@
       "absences": [],
       "other": [
        {
-        "title": "OM-Nice : Le programme de Ligue 1+ pour le derby méditerranéen",
-        "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/om-nice-le-programme-de-ligue-1-pour-le-derby-mediterraneen-43905874",
-        "time": "2026-12-05T22:00:44Z"
+        "title": "OM-Nice : \"Je sais à quoi m'attendre\", Elye Wahi se prépare à un accueil hostile au Vélodrome",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/om-nice-je-sais-a-quoi-mattendre-elye-wahi-se-prepare-a-un-accueil-hostile-au-velodrome-43908909",
+        "time": "2026-12-06T14:01:00Z"
        },
        {
-        "title": "OM - Les groupes de supporters marseillais annoncent une grande mobilisation pour lutter contre le racisme",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/om-les-groupes-de-supporters-marseillais-annoncent-une-grande-mobilisation-pour-lutter-contre-le-racisme-43905230",
-        "time": "2026-12-05T19:49:00Z"
+        "title": "OM-Nice : La compo probable de la 13ᵉ journée",
+        "publisher": "CoeurMarseillais",
+        "url": "https://onefootball.com/fr/news/om-nice-la-compo-probable-de-la-13-journee-43908783",
+        "time": "2026-12-06T14:00:19Z"
        },
        {
-        "title": "OM – Un marseillais nommé pour le titre du meilleur joueur du mois de novembre",
-        "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/om-un-marseillais-nomme-pour-le-titre-du-meilleur-joueur-du-mois-de-novembre-43904609",
-        "time": "2026-12-05T18:00:24Z"
+        "title": "OM : Amine Harit dévoile ce que représente Marseille pour lui",
+        "publisher": "BeFootball",
+        "url": "https://onefootball.com/fr/news/om-amine-harit-devoile-ce-que-represente-marseille-pour-lui-43908633",
+        "time": "2026-12-06T13:31:00Z"
        }
       ],
       "scorer": {
@@ -12420,22 +12422,22 @@
       "absences": [],
       "other": [
        {
-        "title": "OGC Nice : les chiffres donnent raison à Jonathan Clauss",
-        "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/ogc-nice-les-chiffres-donnent-raison-a-jonathan-clauss-43903861",
-        "time": "2026-12-05T16:00:23Z"
+        "title": "OGC Nice - Le groupe niçois retenu par Olivier Pantaloni pour le match face à l'OM",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ogc-nice-le-groupe-nicois-retenu-par-olivier-pantaloni-pour-le-match-face-a-lom-43908974",
+        "time": "2026-12-06T14:38:00Z"
        },
        {
-        "title": "OGC Nice Mercato : le Gym travaille sur un retour inattendu (INFO MF)",
-        "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/ogc-nice-mercato-le-gym-travaille-sur-un-retour-inattendu-info-mf-43902062",
-        "time": "2026-12-05T11:00:07Z"
+        "title": "OM-Nice : \"Je sais à quoi m'attendre\", Elye Wahi se prépare à un accueil hostile au Vélodrome",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/om-nice-je-sais-a-quoi-mattendre-elye-wahi-se-prepare-a-un-accueil-hostile-au-velodrome-43908909",
+        "time": "2026-12-06T14:01:00Z"
        },
        {
-        "title": "Nice : les mots forts de Jonathan Clauss avant son retour au Vélodrome",
+        "title": "Elye Wahi se livre avant ses retrouvailles avec l’OM au Vélodrome",
         "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/nice-les-mots-forts-de-jonathan-clauss-avant-son-retour-au-velodrome-43900801",
-        "time": "2026-12-05T06:51:00Z"
+        "url": "https://onefootball.com/fr/news/elye-wahi-se-livre-avant-ses-retrouvailles-avec-lom-au-velodrome-43908539",
+        "time": "2026-12-06T13:16:00Z"
        }
       ],
       "scorer": {
@@ -12450,22 +12452,22 @@
      "stadium": "Orange Vélodrome",
      "roof": false,
      "daysBefore": 0,
-     "temp": 11,
+     "temp": 10,
      "desc": "ciel dégagé",
      "code": 0,
      "rain": 0,
      "rainMax": 0,
-     "gust": 10,
+     "gust": 9,
      "pRain": 0.0,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 98,
+     "confidence": 99,
      "confidenceLabel": "forte",
      "sources": [
       "ECMWF (51 scénarios)",
       "Météo-France"
      ],
-     "updated": "2026-12-05T23:17+00:00",
+     "updated": "2026-12-06T15:44+00:00",
      "history": [
       {
        "day": "2026-11-29",
@@ -12521,7 +12523,7 @@
        "pRain": 0.0,
        "pWind": 0.0,
        "temp": 9,
-       "conf": 98
+       "conf": 99
       }
      ]
     }
@@ -12652,12 +12654,12 @@
     ],
     "over25": 0.643,
     "levers": [],
-    "at": "2026-12-06T02:28+00:00",
+    "at": "2026-12-06T15:45+00:00",
     "firstAt": "2026-11-27T01:05+00:00",
-    "dataAt": "2026-12-06T02:28+00:00",
+    "dataAt": "2026-12-06T15:42+00:00",
     "changes": 3,
     "model": {
-     "version": "7b4700c",
+     "version": "2b63093",
      "mu": 0.245,
      "home": 0.18
     }
@@ -12682,6 +12684,12 @@
      "H": {
       "absences": [],
       "other": [
+       {
+        "title": "AJ Auxerre : Will Still tente de relancer Arthur Piedfort",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/aj-auxerre-will-still-tente-de-relancer-arthur-piedfort-43907102",
+        "time": "2026-12-06T08:00:49Z"
+       },
        {
         "title": "AJ Auxerre - La réaction satisfaite de Will Still après le nul de l'AJA face au LOSC",
         "publisher": "MadeInFOOT",
@@ -12709,12 +12717,6 @@
         "publisher": "Foot National",
         "url": "https://onefootball.com/fr/news/toulouse-psg-jens-berthel-askou-reconnait-la-superiorite-parisienne-luis-enrique-salue-la-mentalite-de-son-equipe-43901501",
         "time": "2026-12-05T09:30:00Z"
-       },
-       {
-        "title": "Toulouse – PSG : Paris prolonge sa série folle malgré un coup dur",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/toulouse-psg-paris-prolonge-sa-serie-folle-malgre-un-coup-dur-43900698",
-        "time": "2026-12-05T06:06:00Z"
        }
       ],
       "scorer": {
@@ -12733,18 +12735,18 @@
      "desc": "plutôt dégagé",
      "code": 1,
      "rain": 0,
-     "rainMax": 2.3,
+     "rainMax": 0.5,
      "gust": 32,
-     "pRain": 0.04,
+     "pRain": 0.0,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 60,
+     "confidence": 69,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-05T23:17+00:00",
+     "updated": "2026-12-06T15:44+00:00",
      "history": [
       {
        "day": "2026-12-04",
@@ -12765,10 +12767,10 @@
       {
        "day": "2026-12-06",
        "daysBefore": 5,
-       "pRain": 0.04,
+       "pRain": 0.0,
        "pWind": 0.0,
        "temp": 4,
-       "conf": 60
+       "conf": 69
       }
      ]
     }
@@ -12899,12 +12901,12 @@
     ],
     "over25": 0.511,
     "levers": [],
-    "at": "2026-12-06T02:28+00:00",
+    "at": "2026-12-06T15:45+00:00",
     "firstAt": "2026-12-02T02:41+00:00",
-    "dataAt": "2026-12-06T02:28+00:00",
+    "dataAt": "2026-12-06T15:42+00:00",
     "changes": 2,
     "model": {
-     "version": "7b4700c",
+     "version": "2b63093",
      "mu": 0.245,
      "home": 0.18
     }
@@ -12927,19 +12929,32 @@
     "weather": "beau",
     "press": {
      "H": {
-      "absences": [],
+      "absences": [
+       {
+        "title": "PSG - Bixente Lizarazu se prononce sur la capacité de Mika Godts à pallier les absences de Désiré Doué et Khvicha Kvaratskhelia",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/psg-bixente-lizarazu-se-prononce-sur-la-capacite-de-mika-godts-a-pallier-les-absences-de-desire-doue-et-khvicha-kvaratskhelia-43907661",
+        "time": "2026-12-06T10:13:00Z"
+       }
+      ],
       "other": [
        {
-        "title": "Toulouse/PSG – Ferran Torres se projette déjà vers la Ligue des Champions",
-        "publisher": "Parisfans.fr",
-        "url": "https://onefootball.com/fr/news/toulousepsg-ferran-torres-se-projette-deja-vers-la-ligue-des-champions-43905579",
-        "time": "2026-12-05T21:00:00Z"
+        "title": "Offre XXL en vue : le PSG sort les millions pour Jules Koundé",
+        "publisher": "Dosis Futbolera",
+        "url": "https://onefootball.com/fr/news/offre-xxl-en-vue-le-psg-sort-les-millions-pour-jules-kounde-43909000",
+        "time": "2026-12-06T14:41:21Z"
        },
        {
-        "title": "PSG : Luis Enrique explique le nouveau rôle d’Ousmane Dembélé",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/psg-luis-enrique-explique-le-nouveau-role-dousmane-dembele-43903191",
-        "time": "2026-12-05T14:24:58Z"
+        "title": "Aston Villa-PSG : un arbitre espagnol désigné par l'UEFA",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/aston-villa-psg-un-arbitre-espagnol-designe-par-luefa-43908643",
+        "time": "2026-12-06T13:37:00Z"
+       },
+       {
+        "title": "PSG/Paris FC – Kebbal est cash « qu’on arrête de se faire des films »",
+        "publisher": "Parisfans.fr",
+        "url": "https://onefootball.com/fr/news/psgparis-fc-kebbal-est-cash-quon-arrete-de-se-faire-des-films-43908599",
+        "time": "2026-12-06T13:30:53Z"
        }
       ],
       "scorer": {
@@ -12977,22 +12992,22 @@
      "stadium": "Parc des Princes",
      "roof": false,
      "daysBefore": 6,
-     "temp": 4,
-     "desc": "plutôt dégagé",
-     "code": 1,
+     "temp": 6,
+     "desc": "partiellement nuageux",
+     "code": 2,
      "rain": 0,
-     "rainMax": 1.2,
-     "gust": 21,
+     "rainMax": 1.0,
+     "gust": 26,
      "pRain": 0.0,
-     "pWind": 0.0,
+     "pWind": 0.04,
      "members": 51,
-     "confidence": 57,
+     "confidence": 61,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-05T23:17+00:00",
+     "updated": "2026-12-06T15:44+00:00",
      "history": [
       {
        "day": "2026-12-05",
@@ -13006,9 +13021,9 @@
        "day": "2026-12-06",
        "daysBefore": 6,
        "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 5,
-       "conf": 57
+       "pWind": 0.04,
+       "temp": 4,
+       "conf": 61
       }
      ]
     }
@@ -13141,12 +13156,12 @@
     "levers": [
      "eurH"
     ],
-    "at": "2026-12-06T02:28+00:00",
+    "at": "2026-12-06T15:45+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-06T02:28+00:00",
+    "dataAt": "2026-12-06T15:42+00:00",
     "changes": 2,
     "model": {
-     "version": "7b4700c",
+     "version": "2b63093",
      "mu": 0.245,
      "home": 0.18
     }
@@ -13179,7 +13194,14 @@
      },
      "A": {
       "absences": [],
-      "other": [],
+      "other": [
+       {
+        "title": "RC Strasbourg : l’effet Vitor Matos se fait toujours attendre",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/rc-strasbourg-leffet-vitor-matos-se-fait-toujours-attendre-43908634",
+        "time": "2026-12-06T13:30:13Z"
+       }
+      ],
       "scorer": {
        "name": "Gessime Yassine",
        "goals": 4
@@ -13192,30 +13214,30 @@
      "stadium": "Stade Raymond-Kopa",
      "roof": false,
      "daysBefore": 6,
-     "temp": 0,
+     "temp": 2,
      "desc": "plutôt dégagé",
      "code": 1,
      "rain": 0,
-     "rainMax": 1.6,
-     "gust": 21,
-     "pRain": 0.04,
+     "rainMax": 0.3,
+     "gust": 26,
+     "pRain": 0.0,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 54,
+     "confidence": 62,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-05T23:17+00:00",
+     "updated": "2026-12-06T15:44+00:00",
      "history": [
       {
        "day": "2026-12-06",
        "daysBefore": 6,
-       "pRain": 0.04,
+       "pRain": 0.0,
        "pWind": 0.0,
        "temp": 4,
-       "conf": 54
+       "conf": 62
       }
      ]
     }
@@ -13346,12 +13368,12 @@
     ],
     "over25": 0.638,
     "levers": [],
-    "at": "2026-12-06T02:28+00:00",
+    "at": "2026-12-06T15:45+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-06T02:28+00:00",
+    "dataAt": "2026-12-06T15:42+00:00",
     "changes": 2,
     "model": {
-     "version": "7b4700c",
+     "version": "2b63093",
      "mu": 0.245,
      "home": 0.18
     }
@@ -13377,6 +13399,12 @@
       "absences": [],
       "other": [
        {
+        "title": "Stade Brestois - Un retour confirmé dans le groupe brestois pour le derby face au Stade Rennais",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/stade-brestois-un-retour-confirme-dans-le-groupe-brestois-pour-le-derby-face-au-stade-rennais-43907693",
+        "time": "2026-12-06T10:23:00Z"
+       },
+       {
         "title": "Pierre Ménès : « Ce n’est pas la faute de Brest, c’est la faute des grands clubs »",
         "publisher": "ConsultantsFoot",
         "url": "https://onefootball.com/fr/news/pierre-menes-ce-nest-pas-la-faute-de-brest-cest-la-faute-des-grands-clubs-43904993",
@@ -13387,12 +13415,6 @@
         "publisher": "Morning Foot",
         "url": "https://onefootball.com/fr/news/stade-brestois-christophe-le-roux-devoile-les-secrets-dun-mercato-reussi-43899017",
         "time": "2026-12-04T19:30:50Z"
-       },
-       {
-        "title": "Stade Brestois - Un énorme retour se confirme pour les Ty-Zefs !",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/stade-brestois-un-enorme-retour-se-confirme-pour-les-ty-zefs-43897607",
-        "time": "2026-12-04T15:39:00Z"
        }
       ],
       "scorer": {
@@ -13405,22 +13427,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Ligue 1 - ESTAC Troyes - OL : déplacement encadré et jauge limitée pour les supporters lyonnais",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ligue-1-estac-troyes-ol-deplacement-encadre-et-jauge-limitee-pour-les-supporters-lyonnais-43885400",
-        "time": "2026-12-02T20:25:00Z"
+        "title": "Troyes - OL : Vicens tente un énorme pari en attaque, les compositions officielles !",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/troyes-ol-vicens-tente-un-enorme-pari-en-attaque-les-compositions-officielles-43908509",
+        "time": "2026-12-06T13:12:00Z"
        },
        {
-        "title": "ESTAC Troyes - Stéphane Dumont privé de trois éléments importants pour la réception de l'OL",
+        "title": "Ligue 1 - ESTAC Troyes - OL : les compos officielles",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/estac-troyes-stephane-dumont-prive-de-trois-elements-importants-pour-la-reception-de-lol-43883326",
-        "time": "2026-12-02T14:16:00Z"
+        "url": "https://onefootball.com/fr/news/ligue-1-estac-troyes-ol-les-compos-officielles-43908474",
+        "time": "2026-12-06T13:00:00Z"
        },
        {
-        "title": "Coupe de France : quand l'ESTAC frôlait le camouflet contre un club de Régional 3",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/coupe-de-france-quand-lestac-frolait-le-camouflet-contre-un-club-de-regional-3-43879785",
-        "time": "2026-12-01T22:03:00Z"
+        "title": "Troyes – Lyon : compos probables, chaîne TV et heure",
+        "publisher": "BeFootball",
+        "url": "https://onefootball.com/fr/news/troyes-lyon-compos-probables-chaine-tv-et-heure-43907653",
+        "time": "2026-12-06T10:07:59Z"
        }
       ],
       "scorer": {
@@ -13435,22 +13457,22 @@
      "stadium": "Stade Francis-Le Blé",
      "roof": false,
      "daysBefore": 6,
-     "temp": 12,
-     "desc": "couvert",
-     "code": 3,
+     "temp": 7,
+     "desc": "partiellement nuageux",
+     "code": 2,
      "rain": 0,
-     "rainMax": 5.5,
-     "gust": 22,
-     "pRain": 0.1,
-     "pWind": 0.04,
+     "rainMax": 0.5,
+     "gust": 20,
+     "pRain": 0.0,
+     "pWind": 0.0,
      "members": 51,
-     "confidence": 51,
+     "confidence": 62,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-05T23:17+00:00",
+     "updated": "2026-12-06T15:44+00:00",
      "history": [
       {
        "day": "2026-12-05",
@@ -13463,10 +13485,10 @@
       {
        "day": "2026-12-06",
        "daysBefore": 6,
-       "pRain": 0.1,
-       "pWind": 0.04,
-       "temp": 7,
-       "conf": 51
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 6,
+       "conf": 62
       }
      ]
     }
@@ -13597,12 +13619,12 @@
     ],
     "over25": 0.499,
     "levers": [],
-    "at": "2026-12-06T02:28+00:00",
+    "at": "2026-12-06T15:45+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-06T02:28+00:00",
+    "dataAt": "2026-12-06T15:42+00:00",
     "changes": 1,
     "model": {
-     "version": "7b4700c",
+     "version": "2b63093",
      "mu": 0.245,
      "home": 0.18
     }
@@ -13627,6 +13649,12 @@
      "H": {
       "absences": [],
       "other": [
+       {
+        "title": "Le paradoxe statistique du HAC !",
+        "publisher": "Doyens",
+        "url": "https://onefootball.com/fr/news/le-paradoxe-statistique-du-hac-43908108",
+        "time": "2026-12-06T11:58:49Z"
+       },
        {
         "title": "Lens – Le Havre : Vincent Sasso offre au HAC sa première victoire",
         "publisher": "BeFootball",
@@ -13661,22 +13689,22 @@
      "stadium": "Stade Océane",
      "roof": false,
      "daysBefore": 6,
-     "temp": 5,
+     "temp": 8,
      "desc": "couvert",
      "code": 3,
      "rain": 0,
-     "rainMax": 5.0,
+     "rainMax": 5.4,
      "gust": 24,
      "pRain": 0.06,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 53,
+     "confidence": 59,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-05T23:17+00:00",
+     "updated": "2026-12-06T15:44+00:00",
      "history": [
       {
        "day": "2026-12-05",
@@ -13692,7 +13720,7 @@
        "pRain": 0.06,
        "pWind": 0.0,
        "temp": 5,
-       "conf": 53
+       "conf": 59
       }
      ]
     }
@@ -13823,12 +13851,12 @@
     ],
     "over25": 0.555,
     "levers": [],
-    "at": "2026-12-06T02:28+00:00",
+    "at": "2026-12-06T15:45+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-06T02:28+00:00",
+    "dataAt": "2026-12-06T15:42+00:00",
     "changes": 2,
     "model": {
-     "version": "7b4700c",
+     "version": "2b63093",
      "mu": 0.245,
      "home": 0.18
     }
@@ -13854,22 +13882,22 @@
       "absences": [],
       "other": [
        {
-        "title": "OGC Nice : les chiffres donnent raison à Jonathan Clauss",
-        "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/ogc-nice-les-chiffres-donnent-raison-a-jonathan-clauss-43903861",
-        "time": "2026-12-05T16:00:23Z"
+        "title": "OGC Nice - Le groupe niçois retenu par Olivier Pantaloni pour le match face à l'OM",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ogc-nice-le-groupe-nicois-retenu-par-olivier-pantaloni-pour-le-match-face-a-lom-43908974",
+        "time": "2026-12-06T14:38:00Z"
        },
        {
-        "title": "OGC Nice Mercato : le Gym travaille sur un retour inattendu (INFO MF)",
-        "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/ogc-nice-mercato-le-gym-travaille-sur-un-retour-inattendu-info-mf-43902062",
-        "time": "2026-12-05T11:00:07Z"
+        "title": "OM-Nice : \"Je sais à quoi m'attendre\", Elye Wahi se prépare à un accueil hostile au Vélodrome",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/om-nice-je-sais-a-quoi-mattendre-elye-wahi-se-prepare-a-un-accueil-hostile-au-velodrome-43908909",
+        "time": "2026-12-06T14:01:00Z"
        },
        {
-        "title": "Nice : les mots forts de Jonathan Clauss avant son retour au Vélodrome",
+        "title": "Elye Wahi se livre avant ses retrouvailles avec l’OM au Vélodrome",
         "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/nice-les-mots-forts-de-jonathan-clauss-avant-son-retour-au-velodrome-43900801",
-        "time": "2026-12-05T06:51:00Z"
+        "url": "https://onefootball.com/fr/news/elye-wahi-se-livre-avant-ses-retrouvailles-avec-lom-au-velodrome-43908539",
+        "time": "2026-12-06T13:16:00Z"
        }
       ],
       "scorer": {
@@ -13879,32 +13907,25 @@
       "scorerOut": null
      },
      "A": {
-      "absences": [
-       {
-        "title": "Averti pour la 5e fois cette saison, Florian Thauvin sera suspendu en Coupe de France",
-        "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/averti-pour-la-5e-fois-cette-saison-florian-thauvin-sera-suspendu-en-coupe-de-france-43905820",
-        "time": "2026-12-05T21:57:07Z"
-       }
-      ],
+      "absences": [],
       "other": [
        {
-        "title": "Robin Risser : « On a complètement failli à nos devoirs »",
+        "title": "Après RC Lens – Le Havre et les retrouvailles, Didier Digard s’explique avec le président du Havre",
         "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/robin-risser-on-a-completement-failli-a-nos-devoirs-43906087",
-        "time": "2026-12-05T22:46:07Z"
+        "url": "https://onefootball.com/fr/news/apres-rc-lens-le-havre-et-les-retrouvailles-didier-digard-sexplique-avec-le-president-du-havre-43909077",
+        "time": "2026-12-06T14:57:48Z"
        },
        {
-        "title": "Lens – Le Havre : Vincent Sasso offre au HAC sa première victoire",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/lens-le-havre-vincent-sasso-offre-au-hac-sa-premiere-victoire-43906062",
-        "time": "2026-12-05T22:37:27Z"
+        "title": "Bixente Lizarazu fait le bilan de la journée de Ligue 1 : Paris, Godts, Lens, Lille",
+        "publisher": "ConsultantsFoot",
+        "url": "https://onefootball.com/fr/news/bixente-lizarazu-fait-le-bilan-de-la-journee-de-ligue-1-paris-godts-lens-lille-43908420",
+        "time": "2026-12-06T13:00:42Z"
        },
        {
-        "title": "RC Lens - Didier Digard donne les raisons de la défaite lensoise face au Havre AC",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/rc-lens-didier-digard-donne-les-raisons-de-la-defaite-lensoise-face-au-havre-ac-43905958",
-        "time": "2026-12-05T22:19:00Z"
+        "title": "Florian Thauvin : « C’est un match important pour les supporters, et on n’a pas fait ce qu’il fallait »",
+        "publisher": "Lensois.com",
+        "url": "https://onefootball.com/fr/news/florian-thauvin-cest-un-match-important-pour-les-supporters-et-on-na-pas-fait-ce-quil-fallait-43908411",
+        "time": "2026-12-06T12:55:31Z"
        }
       ],
       "scorer": {
@@ -13930,18 +13951,18 @@
      "desc": "ciel dégagé",
      "code": 0,
      "rain": 0,
-     "rainMax": 0.5,
-     "gust": 21,
-     "pRain": 0.0,
+     "rainMax": 3.6,
+     "gust": 24,
+     "pRain": 0.02,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 58,
+     "confidence": 62,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-05T23:17+00:00",
+     "updated": "2026-12-06T15:44+00:00",
      "history": [
       {
        "day": "2026-12-05",
@@ -13954,10 +13975,10 @@
       {
        "day": "2026-12-06",
        "daysBefore": 6,
-       "pRain": 0.0,
+       "pRain": 0.02,
        "pWind": 0.0,
-       "temp": 6,
-       "conf": 58
+       "temp": 5,
+       "conf": 62
       }
      ]
     }
@@ -14090,12 +14111,12 @@
     "levers": [
      "eurA"
     ],
-    "at": "2026-12-06T02:28+00:00",
+    "at": "2026-12-06T15:45+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-06T02:28+00:00",
+    "dataAt": "2026-12-06T15:42+00:00",
     "changes": 2,
     "model": {
-     "version": "7b4700c",
+     "version": "2b63093",
      "mu": 0.245,
      "home": 0.18
     }
@@ -14115,7 +14136,7 @@
     "absA": [],
     "europeH": false,
     "europeA": true,
-    "weather": "inconnu",
+    "weather": "beau",
     "press": {
      "H": {
       "absences": [],
@@ -14174,6 +14195,38 @@
      "day": "mercredi",
      "home": false,
      "hoursBefore": 90
+    },
+    "meteo": {
+     "kind": "beau",
+     "stadium": "Stade du Moustoir",
+     "roof": false,
+     "daysBefore": 7,
+     "temp": 8,
+     "desc": "couvert",
+     "code": 3,
+     "rain": 0,
+     "rainMax": 1.7,
+     "gust": 22,
+     "pRain": 0.02,
+     "pWind": 0.02,
+     "members": 51,
+     "confidence": 55,
+     "confidenceLabel": "moyenne",
+     "sources": [
+      "ECMWF (51 scénarios)",
+      "modèle mondial"
+     ],
+     "updated": "2026-12-06T15:44+00:00",
+     "history": [
+      {
+       "day": "2026-12-06",
+       "daysBefore": 7,
+       "pRain": 0.02,
+       "pWind": 0.02,
+       "temp": 8,
+       "conf": 55
+      }
+     ]
     }
    },
    "lh": 0.965,
@@ -14304,12 +14357,12 @@
     "levers": [
      "eurA"
     ],
-    "at": "2026-12-06T02:28+00:00",
+    "at": "2026-12-06T15:45+00:00",
     "firstAt": "2026-12-04T09:14+00:00",
-    "dataAt": "2026-12-06T02:28+00:00",
+    "dataAt": "2026-12-06T15:42+00:00",
     "changes": 2,
     "model": {
-     "version": "7b4700c",
+     "version": "2b63093",
      "mu": 0.245,
      "home": 0.18
     }
@@ -14329,28 +14382,35 @@
     "absA": [],
     "europeH": true,
     "europeA": true,
-    "weather": "inconnu",
+    "weather": "beau",
     "press": {
      "H": {
-      "absences": [],
+      "absences": [
+       {
+        "title": "Stade Rennais - Trois retours et quatre absents dans le groupe rennais pour le derby face au Stade Brestois",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/stade-rennais-trois-retours-et-quatre-absents-dans-le-groupe-rennais-pour-le-derby-face-au-stade-brestois-43907894",
+        "time": "2026-12-06T10:59:00Z"
+       }
+      ],
       "other": [
        {
-        "title": "Rennes : pourquoi Regragui a tout d'une bonne idée pour redresser les Bretons ?",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/rennes-pourquoi-regragui-a-tout-dune-bonne-idee-pour-redresser-les-bretons-43905305",
-        "time": "2026-12-05T20:02:00Z"
+        "title": "Ligue 1 - Stade Rennais - Stade Brestois : les compos officielles du derby breton",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ligue-1-stade-rennais-stade-brestois-les-compos-officielles-du-derby-breton-43909200",
+        "time": "2026-12-06T15:15:00Z"
        },
        {
-        "title": "Stade rennais - Brest : quels enseignements tactiques tirer du match à Toulouse ?",
+        "title": "Florian Maurice revient sur son départ de Rennes et le choix de Julien Stéphan",
         "publisher": "Stade Rennais Online",
-        "url": "https://onefootball.com/fr/news/stade-rennais-brest-quels-enseignements-tactiques-tirer-du-match-a-toulouse-43904861",
-        "time": "2026-12-05T18:45:07Z"
+        "url": "https://onefootball.com/fr/news/florian-maurice-revient-sur-son-depart-de-rennes-et-le-choix-de-julien-stephan-43908218",
+        "time": "2026-12-06T12:25:05Z"
        },
        {
-        "title": "Rennes : en cas d'arrivée de Walid Regragui, un ancien adjoint ferait son retour au Roazhon Park",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/rennes-en-cas-darrivee-de-walid-regragui-un-ancien-adjoint-ferait-son-retour-au-roazhon-park-43903627",
-        "time": "2026-12-05T15:30:00Z"
+        "title": "Stade rennais - Brest : le groupe rennais, première pour Bopaka",
+        "publisher": "Stade Rennais Online",
+        "url": "https://onefootball.com/fr/news/stade-rennais-brest-le-groupe-rennais-premiere-pour-bopaka-43908193",
+        "time": "2026-12-06T12:15:06Z"
        }
       ],
       "scorer": {
@@ -14363,16 +14423,22 @@
       "absences": [],
       "other": [
        {
-        "title": "AS Monaco - Filipe Luis analyse le succès renversant de l'ASM face à Angers SCO",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/as-monaco-filipe-luis-analyse-le-succes-renversant-de-lasm-face-a-angers-sco-43905983",
-        "time": "2026-12-05T22:24:00Z"
+        "title": "ASM-SCO : les tops, les flops",
+        "publisher": "ASM-SUPPORTERS.FR",
+        "url": "https://onefootball.com/fr/news/asm-sco-les-tops-les-flops-43908381",
+        "time": "2026-12-06T12:53:46Z"
        },
        {
-        "title": "Monaco crucifie Angers sur le fil et grimpe sur le podium de Ligue 1",
+        "title": "ASM-SCO : Les réactions",
+        "publisher": "ASM-SUPPORTERS.FR",
+        "url": "https://onefootball.com/fr/news/asm-sco-les-reactions-43907686",
+        "time": "2026-12-06T10:24:27Z"
+       },
+       {
+        "title": "Matthis Abline révèle le match qui l’a relancé à Monaco",
         "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/monaco-crucifie-angers-sur-le-fil-et-grimpe-sur-le-podium-de-ligue-1-43905794",
-        "time": "2026-12-05T21:51:03Z"
+        "url": "https://onefootball.com/fr/news/matthis-abline-revele-le-match-qui-la-relance-a-monaco-43907625",
+        "time": "2026-12-06T10:01:06Z"
        }
       ],
       "scorer": {
@@ -14395,6 +14461,38 @@
      "day": "jeudi",
      "home": false,
      "hoursBefore": 68
+    },
+    "meteo": {
+     "kind": "beau",
+     "stadium": "Roazhon Park",
+     "roof": false,
+     "daysBefore": 7,
+     "temp": 4,
+     "desc": "couvert",
+     "code": 3,
+     "rain": 0,
+     "rainMax": 1.7,
+     "gust": 20,
+     "pRain": 0.02,
+     "pWind": 0.02,
+     "members": 51,
+     "confidence": 53,
+     "confidenceLabel": "moyenne",
+     "sources": [
+      "ECMWF (51 scénarios)",
+      "modèle mondial"
+     ],
+     "updated": "2026-12-06T15:44+00:00",
+     "history": [
+      {
+       "day": "2026-12-06",
+       "daysBefore": 7,
+       "pRain": 0.02,
+       "pWind": 0.02,
+       "temp": 5,
+       "conf": 53
+      }
+     ]
     }
    },
    "lh": 1.822,
@@ -14526,12 +14624,12 @@
      "eurH",
      "eurA"
     ],
-    "at": "2026-12-06T02:28+00:00",
+    "at": "2026-12-06T15:45+00:00",
     "firstAt": "2026-12-04T09:14+00:00",
-    "dataAt": "2026-12-06T02:28+00:00",
+    "dataAt": "2026-12-06T15:42+00:00",
     "changes": 1,
     "model": {
-     "version": "7b4700c",
+     "version": "2b63093",
      "mu": 0.245,
      "home": 0.18
     }
@@ -14551,41 +14649,28 @@
     "absA": [],
     "europeH": true,
     "europeA": true,
-    "weather": "inconnu",
+    "weather": "beau",
     "press": {
      "H": {
-      "absences": [
-       {
-        "title": "Ligue 1 J13 / ESTAC – OL : Le point médical et le groupe de Carlos Vicens avec Openda, Bidstrup et Mata absents",
-        "publisher": "FerveurLyonnaise",
-        "url": "https://onefootball.com/fr/news/ligue-1-j13-estac-ol-le-point-medical-et-le-groupe-de-carlos-vicens-avec-openda-bidstrup-et-mata-absents-43904726",
-        "time": "2026-12-05T18:20:43Z"
-       },
-       {
-        "title": "L'OL sans sept blessés et un nouveau 3e gardien à Troyes",
-        "publisher": "Olympique-et-Lyonnais",
-        "url": "https://onefootball.com/fr/news/lol-sans-sept-blesses-et-un-nouveau-3e-gardien-a-troyes-43904619",
-        "time": "2026-12-05T18:03:59Z"
-       }
-      ],
+      "absences": [],
       "other": [
        {
-        "title": "OL - Le groupe décimé de l'OL pour le match face à l'ESTAC Troyes",
+        "title": "OL - Le magnifique tifo des supporters lyonnais pour la Fête des Lumières (photo)",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ol-le-groupe-decime-de-lol-pour-le-match-face-a-lestac-troyes-43904819",
-        "time": "2026-12-05T18:30:00Z"
+        "url": "https://onefootball.com/fr/news/ol-le-magnifique-tifo-des-supporters-lyonnais-pour-la-fete-des-lumieres-photo-43909133",
+        "time": "2026-12-06T14:55:00Z"
        },
        {
-        "title": "OL Académie : un Gone avec l'équipe de France U15 mi-décembre",
-        "publisher": "Olympique-et-Lyonnais",
-        "url": "https://onefootball.com/fr/news/ol-academie-un-gone-avec-lequipe-de-france-u15-mi-decembre-43904017",
-        "time": "2026-12-05T16:30:00Z"
+        "title": "OL - Le chef d'oeuvre d'Alejandro Gomes Rodriguez pour sa toute première titularisation en Ligue 1 face à l'ESTAC Troyes (vidéo)",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ol-le-chef-doeuvre-dalejandro-gomes-rodriguez-pour-sa-toute-premiere-titularisation-en-ligue-1-face-a-lestac-troyes-video-43909003",
+        "time": "2026-12-06T14:40:00Z"
        },
        {
-        "title": "OL : Moussa Niakhaté face à la surcharge du calendrier",
-        "publisher": "Olympique-et-Lyonnais",
-        "url": "https://onefootball.com/fr/news/ol-moussa-niakhate-face-a-la-surcharge-du-calendrier-43903434",
-        "time": "2026-12-05T15:00:00Z"
+        "title": "La Totale : un crack de l'OL brille, Dortmund domine son derby",
+        "publisher": "OneFootball",
+        "url": "https://onefootball.com/fr/news/la-totale-un-crack-de-lol-brille-dortmund-domine-son-derby-43908697",
+        "time": "2026-12-06T13:50:31Z"
        }
       ],
       "scorer": {
@@ -14598,22 +14683,22 @@
       "absences": [],
       "other": [
        {
-        "title": "OM-Nice : Le programme de Ligue 1+ pour le derby méditerranéen",
-        "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/om-nice-le-programme-de-ligue-1-pour-le-derby-mediterraneen-43905874",
-        "time": "2026-12-05T22:00:44Z"
+        "title": "OM-Nice : \"Je sais à quoi m'attendre\", Elye Wahi se prépare à un accueil hostile au Vélodrome",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/om-nice-je-sais-a-quoi-mattendre-elye-wahi-se-prepare-a-un-accueil-hostile-au-velodrome-43908909",
+        "time": "2026-12-06T14:01:00Z"
        },
        {
-        "title": "OM - Les groupes de supporters marseillais annoncent une grande mobilisation pour lutter contre le racisme",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/om-les-groupes-de-supporters-marseillais-annoncent-une-grande-mobilisation-pour-lutter-contre-le-racisme-43905230",
-        "time": "2026-12-05T19:49:00Z"
+        "title": "OM-Nice : La compo probable de la 13ᵉ journée",
+        "publisher": "CoeurMarseillais",
+        "url": "https://onefootball.com/fr/news/om-nice-la-compo-probable-de-la-13-journee-43908783",
+        "time": "2026-12-06T14:00:19Z"
        },
        {
-        "title": "OM – Un marseillais nommé pour le titre du meilleur joueur du mois de novembre",
-        "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/om-un-marseillais-nomme-pour-le-titre-du-meilleur-joueur-du-mois-de-novembre-43904609",
-        "time": "2026-12-05T18:00:24Z"
+        "title": "OM : Amine Harit dévoile ce que représente Marseille pour lui",
+        "publisher": "BeFootball",
+        "url": "https://onefootball.com/fr/news/om-amine-harit-devoile-ce-que-represente-marseille-pour-lui-43908633",
+        "time": "2026-12-06T13:31:00Z"
        }
       ],
       "scorer": {
@@ -14636,6 +14721,38 @@
      "day": "jeudi",
      "home": true,
      "hoursBefore": 74
+    },
+    "meteo": {
+     "kind": "beau",
+     "stadium": "Groupama Stadium",
+     "roof": false,
+     "daysBefore": 7,
+     "temp": -1,
+     "desc": "plutôt dégagé",
+     "code": 1,
+     "rain": 0,
+     "rainMax": 2.3,
+     "gust": 36,
+     "pRain": 0.02,
+     "pWind": 0.0,
+     "members": 51,
+     "confidence": 54,
+     "confidenceLabel": "moyenne",
+     "sources": [
+      "ECMWF (51 scénarios)",
+      "modèle mondial"
+     ],
+     "updated": "2026-12-06T15:44+00:00",
+     "history": [
+      {
+       "day": "2026-12-06",
+       "daysBefore": 7,
+       "pRain": 0.02,
+       "pWind": 0.0,
+       "temp": -1,
+       "conf": 54
+      }
+     ]
     }
    },
    "lh": 1.6,
@@ -14767,12 +14884,12 @@
      "eurH",
      "eurA"
     ],
-    "at": "2026-12-06T02:28+00:00",
+    "at": "2026-12-06T15:45+00:00",
     "firstAt": "2026-12-04T09:14+00:00",
-    "dataAt": "2026-12-06T02:28+00:00",
+    "dataAt": "2026-12-06T15:42+00:00",
     "changes": 1,
     "model": {
-     "version": "7b4700c",
+     "version": "2b63093",
      "mu": 0.245,
      "home": 0.18
     }
