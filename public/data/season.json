@@ -6,14 +6,12 @@
   "lastResult": "2026-12-06",
   "lastMatchday": 13,
   "nextMatchday": 14,
-  "fetchedAt": "2026-12-06T19:08+00:00",
-  "generatedAt": "2026-12-06T19:09+00:00",
+  "fetchedAt": "2026-12-06T23:24+00:00",
+  "generatedAt": "2026-12-06T23:27+00:00",
   "checks": {
-   "compared": 115,
-   "agree": 115,
-   "issues": [
-    "TRO-OL terminé selon ESPN, absent de OneFootball"
-   ],
+   "compared": 117,
+   "agree": 117,
+   "issues": [],
    "fixed": []
   },
   "health": [
@@ -21,11 +19,11 @@
     "id": "onefootball",
     "label": "OneFootball (matchs, compos, presse)",
     "status": "ok",
-    "lastOk": "2026-12-06T15:42+00:00",
-    "lastAttempt": "2026-12-06T15:42+00:00",
+    "lastOk": "2026-12-06T23:24+00:00",
+    "lastAttempt": "2026-12-06T23:24+00:00",
     "error": null,
     "failures": 0,
-    "count": 183
+    "count": 184
    },
    {
     "id": "onefootball_quick",
@@ -41,18 +39,18 @@
     "id": "espn",
     "label": "ESPN (scores à la pause)",
     "status": "ok",
-    "lastOk": "2026-12-06T19:08+00:00",
-    "lastAttempt": "2026-12-06T19:08+00:00",
+    "lastOk": "2026-12-06T23:25+00:00",
+    "lastAttempt": "2026-12-06T23:25+00:00",
     "error": null,
     "failures": 0,
-    "count": 116
+    "count": 117
    },
    {
     "id": "weather",
     "label": "Prévisions météo (Open-Meteo)",
     "status": "ok",
-    "lastOk": "2026-12-06T15:44+00:00",
-    "lastAttempt": "2026-12-06T15:44+00:00",
+    "lastOk": "2026-12-06T23:25+00:00",
+    "lastAttempt": "2026-12-06T23:25+00:00",
     "error": null,
     "failures": 0,
     "count": 18
@@ -61,8 +59,8 @@
     "id": "footballdata",
     "label": "football-data.co.uk (cotes)",
     "status": "ok",
-    "lastOk": "2026-12-06T15:44+00:00",
-    "lastAttempt": "2026-12-06T15:44+00:00",
+    "lastOk": "2026-12-06T23:26+00:00",
+    "lastAttempt": "2026-12-06T23:26+00:00",
     "error": null,
     "failures": 0,
     "count": 108
@@ -71,17 +69,17 @@
     "id": "history",
     "label": "Historique (ESPN, archives météo)",
     "status": "ok",
-    "lastOk": "2026-12-06T15:44+00:00",
-    "lastAttempt": "2026-12-06T15:44+00:00",
+    "lastOk": "2026-12-06T23:26+00:00",
+    "lastAttempt": "2026-12-06T23:26+00:00",
     "error": null,
     "failures": 0,
-    "count": 1252
+    "count": 1255
    }
   ]
  },
  "model": {
-  "mu": 0.248,
-  "home": 0.185,
+  "mu": 0.245,
+  "home": 0.186,
   "levers": {
    "buteur": {
     "kept": false,
@@ -114,7 +112,7 @@
   "live": {
    "params": {
     "alpha": 0.0,
-    "gamma": 0.182,
+    "gamma": 0.1841,
     "trail": 0.0,
     "lead": 0.0,
     "redOwn": -0.3285,
@@ -522,39 +520,39 @@
      }
     },
     "2627": {
-     "n": 115,
+     "n": 117,
      "models": {
       "ia": {
-       "brier": 0.6039,
-       "logloss": 1.0099,
-       "acc": 0.539
+       "brier": 0.6014,
+       "logloss": 1.0063,
+       "acc": 0.547
       },
       "mk": {
-       "brier": 0.5806,
-       "logloss": 0.9755,
-       "acc": 0.539
+       "brier": 0.5776,
+       "logloss": 0.9714,
+       "acc": 0.547
       },
       "ref": {
-       "brier": 0.6427,
-       "logloss": 1.0618,
-       "acc": 0.443
+       "brier": 0.6418,
+       "logloss": 1.0602,
+       "acc": 0.444
       }
      },
      "diffMk_brier": [
-      0.0053,
-      0.0417
+      0.0056,
+      0.0415
      ],
      "diffRef_brier": [
-      -0.0678,
-      -0.0111
+      -0.0676,
+      -0.0132
      ],
      "diffMk_logloss": [
-      0.0084,
-      0.0606
+      0.0098,
+      0.0603
      ],
      "diffRef_logloss": [
-      -0.0918,
-      -0.013
+      -0.0913,
+      -0.0163
      ],
      "calib": {
       "ia": [
@@ -568,23 +566,23 @@
        {
         "lo": 0.2,
         "hi": 0.3,
-        "n": 156,
-        "pred": 0.247,
-        "obs": 0.244
+        "n": 159,
+        "pred": 0.248,
+        "obs": 0.239
        },
        {
         "lo": 0.3,
         "hi": 0.4,
-        "n": 69,
+        "n": 70,
         "pred": 0.342,
-        "obs": 0.275
+        "obs": 0.271
        },
        {
         "lo": 0.4,
         "hi": 0.5,
-        "n": 63,
+        "n": 65,
         "pred": 0.446,
-        "obs": 0.54
+        "obs": 0.554
        },
        {
         "lo": 0.5,
@@ -612,9 +610,9 @@
        {
         "lo": 0.2,
         "hi": 0.3,
-        "n": 139,
+        "n": 143,
         "pred": 0.256,
-        "obs": 0.252
+        "obs": 0.245
        },
        {
         "lo": 0.3,
@@ -626,9 +624,9 @@
        {
         "lo": 0.4,
         "hi": 0.5,
-        "n": 43,
-        "pred": 0.445,
-        "obs": 0.558
+        "n": 45,
+        "pred": 0.447,
+        "obs": 0.578
        },
        {
         "lo": 0.5,
@@ -656,39 +654,39 @@
     }
    },
    "all": {
-    "n": 727,
+    "n": 729,
     "models": {
      "ia": {
-      "brier": 0.5915,
-      "logloss": 0.9917,
-      "acc": 0.527
+      "brier": 0.5911,
+      "logloss": 0.9912,
+      "acc": 0.528
      },
      "mk": {
-      "brier": 0.5747,
-      "logloss": 0.9673,
-      "acc": 0.541
+      "brier": 0.5742,
+      "logloss": 0.9667,
+      "acc": 0.542
      },
      "ref": {
-      "brier": 0.6411,
-      "logloss": 1.0603,
+      "brier": 0.641,
+      "logloss": 1.0601,
       "acc": 0.461
      }
     },
     "diffMk_brier": [
-     0.0094,
-     0.0236
+     0.0096,
+     0.0238
     ],
     "diffRef_brier": [
-     -0.0622,
-     -0.0371
+     -0.0626,
+     -0.0379
     ],
     "diffMk_logloss": [
-     0.0135,
-     0.0345
+     0.0138,
+     0.0347
     ],
     "diffRef_logloss": [
-     -0.0858,
-     -0.0514
+     -0.086,
+     -0.0523
     ],
     "calib": {
      "ia": [
@@ -709,23 +707,23 @@
       {
        "lo": 0.2,
        "hi": 0.3,
-       "n": 950,
+       "n": 953,
        "pred": 0.246,
-       "obs": 0.232
+       "obs": 0.231
       },
       {
        "lo": 0.3,
        "hi": 0.4,
-       "n": 390,
+       "n": 391,
        "pred": 0.347,
-       "obs": 0.333
+       "obs": 0.332
       },
       {
        "lo": 0.4,
        "hi": 0.5,
-       "n": 313,
+       "n": 315,
        "pred": 0.444,
-       "obs": 0.492
+       "obs": 0.495
       },
       {
        "lo": 0.5,
@@ -767,9 +765,9 @@
       {
        "lo": 0.2,
        "hi": 0.3,
-       "n": 888,
+       "n": 892,
        "pred": 0.255,
-       "obs": 0.25
+       "obs": 0.249
       },
       {
        "lo": 0.3,
@@ -781,9 +779,9 @@
       {
        "lo": 0.4,
        "hi": 0.5,
-       "n": 248,
-       "pred": 0.449,
-       "obs": 0.472
+       "n": 250,
+       "pred": 0.45,
+       "obs": 0.476
       },
       {
        "lo": 0.5,
@@ -812,12 +810,12 @@
    "current": "2627",
    "notInCommon": 0
   },
-  "linked": 1032,
-  "generatedAt": "2026-12-06T19:08+00:00",
+  "linked": 1035,
+  "generatedAt": "2026-12-06T23:26+00:00",
   "levers": {
    "buteur": {
     "n": 341,
-    "nKnown": 723,
+    "nKnown": 726,
     "nTest": 326,
     "own": 1.007,
     "other": 1.0,
@@ -842,7 +840,7 @@
    },
    "coupe": {
     "n": 233,
-    "nKnown": 1032,
+    "nKnown": 1035,
     "nTest": 218,
     "own": 1.066,
     "other": 0.951,
@@ -894,7 +892,7 @@
   "live": {
    "params": {
     "alpha": 0.0,
-    "gamma": 0.182,
+    "gamma": 0.1841,
     "trail": 0.0,
     "lead": 0.0,
     "redOwn": -0.3285,
@@ -903,12 +901,12 @@
    },
    "fitted": {
     "alpha": 0.0,
-    "gamma": 0.1751,
-    "trail": 0.0399,
-    "lead": -0.0191,
-    "redOwn": -0.4386,
-    "redOpp": 0.445,
-    "sot": 0.107
+    "gamma": 0.1769,
+    "trail": 0.0415,
+    "lead": -0.0185,
+    "redOwn": -0.4406,
+    "redOpp": 0.4438,
+    "sot": 0.1048
    },
    "used": "mesuré",
    "blocks": {
@@ -918,15 +916,15 @@
     },
     "rythme": {
      "kept": true,
-     "gain": 0.0138
+     "gain": 0.0141
     },
     "score": {
      "kept": false,
-     "gain": -0.0012
+     "gain": -0.0013
     },
     "tirs": {
      "kept": false,
-     "gain": -0.0127
+     "gain": -0.0128
     }
    },
    "chosen": [
@@ -936,7 +934,7 @@
     {
      "block": "rythme",
      "with": [],
-     "gain": 0.0138
+     "gain": 0.0141
     },
     {
      "block": "cartons",
@@ -946,37 +944,37 @@
     {
      "block": "score",
      "with": [],
-     "gain": -0.0012
+     "gain": -0.0013
     },
     {
      "block": "tirs",
      "with": [],
-     "gain": -0.0127
-    },
-    {
-     "block": "score",
-     "with": [
-      "rythme"
-     ],
-     "gain": 0.011
+     "gain": -0.0128
     },
     {
      "block": "cartons",
      "with": [
       "rythme"
      ],
-     "gain": 0.011
+     "gain": 0.0113
+    },
+    {
+     "block": "score",
+     "with": [
+      "rythme"
+     ],
+     "gain": 0.0113
     },
     {
      "block": "tirs",
      "with": [
       "rythme"
      ],
-     "gain": 0.003
+     "gain": 0.0032
     }
    ],
-   "n": 1032,
-   "nShots": 1030,
+   "n": 1035,
+   "nShots": 1033,
    "nReds": 249,
    "tested": [
     "2425",
@@ -986,14 +984,14 @@
    "table": [
     {
      "min": 15,
-     "n": 726,
+     "n": 729,
      "old": {
-      "logloss": 0.948,
-      "brier": 0.5609
+      "logloss": 0.9476,
+      "brier": 0.5606
      },
      "new": {
-      "logloss": 0.9474,
-      "brier": 0.5605
+      "logloss": 0.947,
+      "brier": 0.5602
      },
      "gainCi": [
       0.0001,
@@ -1002,14 +1000,14 @@
     },
     {
      "min": 30,
-     "n": 726,
+     "n": 729,
      "old": {
-      "logloss": 0.8769,
-      "brier": 0.5151
+      "logloss": 0.8774,
+      "brier": 0.5154
      },
      "new": {
-      "logloss": 0.8757,
-      "brier": 0.5144
+      "logloss": 0.8761,
+      "brier": 0.5146
      },
      "gainCi": [
       0.0002,
@@ -1018,30 +1016,30 @@
     },
     {
      "min": 45,
-     "n": 726,
+     "n": 729,
      "old": {
-      "logloss": 0.7851,
-      "brier": 0.4554
+      "logloss": 0.784,
+      "brier": 0.4547
      },
      "new": {
-      "logloss": 0.7834,
-      "brier": 0.4545
+      "logloss": 0.7824,
+      "brier": 0.4537
      },
      "gainCi": [
-      0.0001,
+      0.0,
       0.0034
      ]
     },
     {
      "min": 60,
-     "n": 726,
+     "n": 729,
      "old": {
-      "logloss": 0.7144,
-      "brier": 0.4055
+      "logloss": 0.7134,
+      "brier": 0.4049
      },
      "new": {
-      "logloss": 0.7105,
-      "brier": 0.4042
+      "logloss": 0.7095,
+      "brier": 0.4036
      },
      "gainCi": [
       0.0014,
@@ -1050,14 +1048,14 @@
     },
     {
      "min": 75,
-     "n": 726,
+     "n": 729,
      "old": {
-      "logloss": 0.5524,
+      "logloss": 0.5523,
       "brier": 0.3153
      },
      "new": {
-      "logloss": 0.5491,
-      "brier": 0.3136
+      "logloss": 0.5489,
+      "brier": 0.3135
      },
      "gainCi": [
       0.0008,
@@ -1066,18 +1064,18 @@
     },
     {
      "min": 85,
-     "n": 726,
+     "n": 729,
      "old": {
-      "logloss": 0.3937,
-      "brier": 0.2166
+      "logloss": 0.3949,
+      "brier": 0.2175
      },
      "new": {
-      "logloss": 0.3906,
-      "brier": 0.2153
+      "logloss": 0.3917,
+      "brier": 0.2161
      },
      "gainCi": [
-      0.0006,
-      0.0056
+      0.0007,
+      0.0057
      ]
     }
    ],
@@ -1181,8 +1179,8 @@
    "name": "Paris Saint-Germain",
    "short": "PSG",
    "color": "#1B3A8C",
-   "att": 0.397,
-   "def": -0.29,
+   "att": 0.4,
+   "def": -0.287,
    "played": 13,
    "w": 10,
    "d": 2,
@@ -1279,7 +1277,7 @@
     },
     {
      "md": 13,
-     "index": 198.8,
+     "index": 198.6,
      "pts": 32,
      "rank": 1
     }
@@ -1289,7 +1287,7 @@
    "name": "Monaco",
    "short": "MON",
    "color": "#D62828",
-   "att": 0.052,
+   "att": 0.055,
    "def": -0.076,
    "played": 13,
    "w": 6,
@@ -1305,7 +1303,7 @@
     "V",
     "V"
    ],
-   "rank": 3,
+   "rank": 5,
    "history": [
     {
      "md": 0,
@@ -1387,9 +1385,9 @@
     },
     {
      "md": 13,
-     "index": 113.7,
+     "index": 113.9,
      "pts": 23,
-     "rank": 3
+     "rank": 5
     }
    ]
   },
@@ -1397,23 +1395,23 @@
    "name": "Marseille",
    "short": "OM",
    "color": "#2A9FD6",
-   "att": 0.171,
-   "def": 0.043,
-   "played": 12,
-   "w": 7,
+   "att": 0.149,
+   "def": 0.007,
+   "played": 13,
+   "w": 8,
    "d": 0,
    "l": 5,
-   "gf": 26,
+   "gf": 27,
    "ga": 17,
-   "pts": 21,
+   "pts": 24,
    "form": [
     "V",
     "V",
-    "V",
     "D",
+    "V",
     "V"
    ],
-   "rank": 5,
+   "rank": 2,
    "history": [
     {
      "md": 0,
@@ -1495,9 +1493,9 @@
     },
     {
      "md": 13,
-     "index": 113.6,
-     "pts": 21,
-     "rank": 5
+     "index": 115.2,
+     "pts": 24,
+     "rank": 2
     }
    ]
   },
@@ -1505,23 +1503,23 @@
    "name": "Lyon",
    "short": "OL",
    "color": "#C8102E",
-   "att": -0.01,
-   "def": -0.097,
-   "played": 12,
-   "w": 6,
+   "att": 0.005,
+   "def": -0.092,
+   "played": 13,
+   "w": 7,
    "d": 2,
    "l": 4,
-   "gf": 17,
-   "ga": 12,
-   "pts": 20,
+   "gf": 19,
+   "ga": 13,
+   "pts": 23,
    "form": [
-    "D",
     "V",
     "D",
     "V",
-    "D"
+    "D",
+    "V"
    ],
-   "rank": 8,
+   "rank": 4,
    "history": [
     {
      "md": 0,
@@ -1603,9 +1601,9 @@
     },
     {
      "md": 13,
-     "index": 109.1,
-     "pts": 20,
-     "rank": 8
+     "index": 110.2,
+     "pts": 23,
+     "rank": 4
     }
    ]
   },
@@ -1613,8 +1611,8 @@
    "name": "Lille",
    "short": "LIL",
    "color": "#B5121B",
-   "att": -0.094,
-   "def": -0.253,
+   "att": -0.093,
+   "def": -0.252,
    "played": 13,
    "w": 6,
    "d": 4,
@@ -1629,7 +1627,7 @@
     "D",
     "N"
    ],
-   "rank": 4,
+   "rank": 6,
    "history": [
     {
      "md": 0,
@@ -1713,7 +1711,7 @@
      "md": 13,
      "index": 117.3,
      "pts": 22,
-     "rank": 4
+     "rank": 6
     }
    ]
   },
@@ -1721,8 +1719,8 @@
    "name": "Lens",
    "short": "LEN",
    "color": "#E8A317",
-   "att": 0.174,
-   "def": 0.004,
+   "att": 0.176,
+   "def": 0.005,
    "played": 13,
    "w": 5,
    "d": 2,
@@ -1819,7 +1817,7 @@
     },
     {
      "md": 13,
-     "index": 118.5,
+     "index": 118.6,
      "pts": 17,
      "rank": 11
     }
@@ -1829,8 +1827,8 @@
    "name": "Rennes",
    "short": "REN",
    "color": "#A3161B",
-   "att": 0.303,
-   "def": 0.204,
+   "att": 0.307,
+   "def": 0.208,
    "played": 13,
    "w": 6,
    "d": 2,
@@ -1937,23 +1935,23 @@
    "name": "Nice",
    "short": "NIC",
    "color": "#B01E23",
-   "att": 0.066,
-   "def": 0.023,
-   "played": 12,
+   "att": 0.029,
+   "def": -0.003,
+   "played": 13,
    "w": 6,
    "d": 2,
-   "l": 4,
+   "l": 5,
    "gf": 21,
-   "ga": 16,
+   "ga": 17,
    "pts": 20,
    "form": [
     "V",
     "V",
-    "V",
     "D",
-    "V"
+    "V",
+    "D"
    ],
-   "rank": 7,
+   "rank": 8,
    "history": [
     {
      "md": 0,
@@ -2035,9 +2033,9 @@
     },
     {
      "md": 13,
-     "index": 104.4,
+     "index": 103.2,
      "pts": 20,
-     "rank": 7
+     "rank": 8
     }
    ]
   },
@@ -2045,8 +2043,8 @@
    "name": "Strasbourg",
    "short": "STR",
    "color": "#1C5DA8",
-   "att": 0.144,
-   "def": 0.112,
+   "att": 0.146,
+   "def": 0.115,
    "played": 13,
    "w": 4,
    "d": 1,
@@ -2143,7 +2141,7 @@
     },
     {
      "md": 13,
-     "index": 103.2,
+     "index": 103.1,
      "pts": 13,
      "rank": 14
     }
@@ -2153,8 +2151,8 @@
    "name": "Brest",
    "short": "BRE",
    "color": "#D7263D",
-   "att": 0.071,
-   "def": -0.055,
+   "att": 0.073,
+   "def": -0.053,
    "played": 13,
    "w": 6,
    "d": 3,
@@ -2169,7 +2167,7 @@
     "V",
     "D"
    ],
-   "rank": 6,
+   "rank": 7,
    "history": [
     {
      "md": 0,
@@ -2251,9 +2249,9 @@
     },
     {
      "md": 13,
-     "index": 113.4,
+     "index": 113.5,
      "pts": 21,
-     "rank": 6
+     "rank": 7
     }
    ]
   },
@@ -2261,8 +2259,8 @@
    "name": "Toulouse",
    "short": "TOU",
    "color": "#5B2C83",
-   "att": -0.008,
-   "def": -0.044,
+   "att": -0.007,
+   "def": -0.043,
    "played": 13,
    "w": 4,
    "d": 5,
@@ -2369,8 +2367,8 @@
    "name": "Paris FC",
    "short": "PFC",
    "color": "#1D2A4D",
-   "att": 0.08,
-   "def": -0.286,
+   "att": 0.082,
+   "def": -0.284,
    "played": 13,
    "w": 7,
    "d": 3,
@@ -2385,7 +2383,7 @@
     "D",
     "N"
    ],
-   "rank": 2,
+   "rank": 3,
    "history": [
     {
      "md": 0,
@@ -2467,9 +2465,9 @@
     },
     {
      "md": 13,
-     "index": 144.1,
+     "index": 144.2,
      "pts": 24,
-     "rank": 2
+     "rank": 3
     }
    ]
   },
@@ -2477,8 +2475,8 @@
    "name": "Lorient",
    "short": "LOR",
    "color": "#F07F1A",
-   "att": -0.22,
-   "def": -0.183,
+   "att": -0.219,
+   "def": -0.181,
    "played": 13,
    "w": 5,
    "d": 4,
@@ -2575,7 +2573,7 @@
     },
     {
      "md": 13,
-     "index": 96.3,
+     "index": 96.2,
      "pts": 19,
      "rank": 10
     }
@@ -2585,8 +2583,8 @@
    "name": "Angers",
    "short": "ANG",
    "color": "#2B2B2B",
-   "att": -0.29,
-   "def": 0.288,
+   "att": -0.287,
+   "def": 0.291,
    "played": 13,
    "w": 2,
    "d": 2,
@@ -2693,8 +2691,8 @@
    "name": "Auxerre",
    "short": "AUX",
    "color": "#2563A6",
-   "att": -0.138,
-   "def": 0.108,
+   "att": -0.133,
+   "def": 0.111,
    "played": 13,
    "w": 3,
    "d": 3,
@@ -2791,7 +2789,7 @@
     },
     {
      "md": 13,
-     "index": 78.2,
+     "index": 78.3,
      "pts": 12,
      "rank": 15
     }
@@ -2801,8 +2799,8 @@
    "name": "Le Havre",
    "short": "HAV",
    "color": "#3F7CC0",
-   "att": -0.17,
-   "def": 0.22,
+   "att": -0.169,
+   "def": 0.222,
    "played": 13,
    "w": 1,
    "d": 2,
@@ -2899,7 +2897,7 @@
     },
     {
      "md": 13,
-     "index": 67.7,
+     "index": 67.6,
      "pts": 5,
      "rank": 18
     }
@@ -2909,8 +2907,8 @@
    "name": "Le Mans",
    "short": "LMA",
    "color": "#C8102E",
-   "att": -0.04,
-   "def": 0.047,
+   "att": -0.037,
+   "def": 0.05,
    "played": 13,
    "w": 3,
    "d": 6,
@@ -3007,7 +3005,7 @@
     },
     {
      "md": 13,
-     "index": 91.7,
+     "index": 91.6,
      "pts": 15,
      "rank": 13
     }
@@ -3017,20 +3015,20 @@
    "name": "Troyes",
    "short": "TRO",
    "color": "#1F5FA8",
-   "att": -0.189,
-   "def": 0.074,
-   "played": 12,
+   "att": -0.181,
+   "def": 0.094,
+   "played": 13,
    "w": 3,
    "d": 2,
-   "l": 7,
-   "gf": 11,
-   "ga": 22,
+   "l": 8,
+   "gf": 12,
+   "ga": 24,
    "pts": 11,
    "form": [
-    "N",
     "V",
     "D",
     "V",
+    "D",
     "D"
    ],
    "rank": 16,
@@ -3115,7 +3113,7 @@
     },
     {
      "md": 13,
-     "index": 76.9,
+     "index": 76.0,
      "pts": 11,
      "rank": 16
     }
@@ -11508,6 +11506,67 @@
   },
   {
    "md": 13,
+   "date": "2026-12-06",
+   "time": "20:45",
+   "home": "OM",
+   "away": "NIC",
+   "odds": [
+    1.96,
+    3.78,
+    3.39
+   ],
+   "src": "https://onefootball.com/fr/match/2688754",
+   "hg": 1,
+   "ag": 0,
+   "htH": 0,
+   "htA": 0,
+   "sotH": 5,
+   "sotA": 4,
+   "xgH": 1.55,
+   "xgA": 1.24,
+   "redH": null,
+   "redA": null,
+   "goals": [
+    [
+     "H",
+     94
+    ]
+   ],
+   "htSource": "espn",
+   "scorers": [
+    {
+     "side": "home",
+     "player": "Pierre-Emile Højbjerg",
+     "kind": "but",
+     "min": 94,
+     "half": 2
+    }
+   ],
+   "pred": {
+    "lh": 1.888,
+    "la": 1.4,
+    "p": [
+     0.49,
+     0.224,
+     0.286
+    ],
+    "over25": 0.638,
+    "btts": 0.639
+   },
+   "published": {
+    "p": [
+     0.48,
+     0.225,
+     0.295
+    ],
+    "at": "2026-12-06T19:09+00:00",
+    "levers": [],
+    "lh": 1.872,
+    "la": 1.429
+   }
+  },
+  {
+   "md": 13,
    "date": "2026-12-05",
    "time": "20:45",
    "home": "MON",
@@ -11907,9 +11966,7 @@
     "lh": 1.26,
     "la": 1.799
    }
-  }
- ],
- "upcoming": [
+  },
   {
    "md": 13,
    "date": "2026-12-06",
@@ -11922,584 +11979,79 @@
     1.94
    ],
    "src": "https://onefootball.com/fr/match/2688760",
-   "ctx": {
-    "known": true,
-    "absH": [],
-    "absA": [],
-    "europeH": false,
-    "europeA": false,
-    "weather": "beau",
-    "press": {
-     "H": {
-      "absences": [],
-      "other": [
-       {
-        "title": "Troyes - OL : Vicens tente un énorme pari en attaque, les compositions officielles !",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/troyes-ol-vicens-tente-un-enorme-pari-en-attaque-les-compositions-officielles-43908509",
-        "time": "2026-12-06T13:12:00Z"
-       },
-       {
-        "title": "Ligue 1 - ESTAC Troyes - OL : les compos officielles",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ligue-1-estac-troyes-ol-les-compos-officielles-43908474",
-        "time": "2026-12-06T13:00:00Z"
-       },
-       {
-        "title": "Troyes – Lyon : compos probables, chaîne TV et heure",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/troyes-lyon-compos-probables-chaine-tv-et-heure-43907653",
-        "time": "2026-12-06T10:07:59Z"
-       }
-      ],
-      "scorer": {
-       "name": "Antoine Mille",
-       "goals": 3
-      },
-      "scorerOut": null
-     },
-     "A": {
-      "absences": [],
-      "other": [
-       {
-        "title": "OL - Le magnifique tifo des supporters lyonnais pour la Fête des Lumières (photo)",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ol-le-magnifique-tifo-des-supporters-lyonnais-pour-la-fete-des-lumieres-photo-43909133",
-        "time": "2026-12-06T14:55:00Z"
-       },
-       {
-        "title": "OL - Le chef d'oeuvre d'Alejandro Gomes Rodriguez pour sa toute première titularisation en Ligue 1 face à l'ESTAC Troyes (vidéo)",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ol-le-chef-doeuvre-dalejandro-gomes-rodriguez-pour-sa-toute-premiere-titularisation-en-ligue-1-face-a-lestac-troyes-video-43909003",
-        "time": "2026-12-06T14:40:00Z"
-       },
-       {
-        "title": "La Totale : un crack de l'OL brille, Dortmund domine son derby",
-        "publisher": "OneFootball",
-        "url": "https://onefootball.com/fr/news/la-totale-un-crack-de-lol-brille-dortmund-domine-son-derby-43908697",
-        "time": "2026-12-06T13:50:31Z"
-       }
-      ],
-      "scorer": {
-       "name": "Ernest Nuamah",
-       "goals": 4
-      },
-      "scorerOut": null
-     }
-    },
-    "meteo": {
-     "kind": "beau",
-     "stadium": "Stade de l'Aube",
-     "roof": false,
-     "daysBefore": 0,
-     "temp": 4,
-     "desc": "couvert",
-     "code": 3,
-     "rain": 0,
-     "rainMax": 0,
-     "gust": 16,
-     "pRain": 0.0,
-     "pWind": 0.0,
-     "members": 51,
-     "confidence": 99,
-     "confidenceLabel": "forte",
-     "sources": [
-      "ECMWF (51 scénarios)",
-      "Météo-France"
-     ],
-     "updated": "2026-12-06T15:44+00:00",
-     "history": [
-      {
-       "day": "2026-11-29",
-       "daysBefore": 7,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 2,
-       "conf": 59
-      },
-      {
-       "day": "2026-11-30",
-       "daysBefore": 6,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 3,
-       "conf": 60
-      },
-      {
-       "day": "2026-12-02",
-       "daysBefore": 4,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 3,
-       "conf": 75
-      },
-      {
-       "day": "2026-12-03",
-       "daysBefore": 3,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 3,
-       "conf": 83
-      },
-      {
-       "day": "2026-12-04",
-       "daysBefore": 2,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 3,
-       "conf": 90
-      },
-      {
-       "day": "2026-12-05",
-       "daysBefore": 1,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 3,
-       "conf": 99
-      },
-      {
-       "day": "2026-12-06",
-       "daysBefore": 0,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 3,
-       "conf": 99
-      }
-     ]
-    }
-   },
-   "lh": 1.159,
-   "la": 1.366,
-   "trend": [
+   "hg": 1,
+   "ag": 2,
+   "htH": 0,
+   "htA": 1,
+   "sotH": 5,
+   "sotA": 4,
+   "xgH": 1.55,
+   "xgA": 1.24,
+   "redH": null,
+   "redA": null,
+   "goals": [
+    [
+     "A",
+     23
+    ],
+    [
+     "A",
+     49
+    ],
+    [
+     "H",
+     71
+    ]
+   ],
+   "htSource": "espn",
+   "scorers": [
     {
-     "md": 0,
-     "p": [
-      0.4,
-      0.251,
-      0.349
-     ]
+     "side": "away",
+     "player": "Alejandro Gomes Rodríguez",
+     "kind": "but",
+     "min": 23,
+     "half": 1
     },
     {
-     "md": 1,
-     "p": [
-      0.36,
-      0.28,
-      0.359
-     ]
+     "side": "away",
+     "player": "Rémi Himbert",
+     "kind": "but",
+     "min": 49,
+     "half": 2
     },
     {
-     "md": 2,
-     "p": [
-      0.392,
-      0.273,
-      0.335
-     ]
-    },
-    {
-     "md": 3,
-     "p": [
-      0.286,
-      0.233,
-      0.481
-     ]
-    },
-    {
-     "md": 4,
-     "p": [
-      0.266,
-      0.244,
-      0.49
-     ]
-    },
-    {
-     "md": 5,
-     "p": [
-      0.225,
-      0.234,
-      0.541
-     ]
-    },
-    {
-     "md": 6,
-     "p": [
-      0.227,
-      0.241,
-      0.533
-     ]
-    },
-    {
-     "md": 7,
-     "p": [
-      0.223,
-      0.239,
-      0.538
-     ]
-    },
-    {
-     "md": 8,
-     "p": [
-      0.244,
-      0.258,
-      0.498
-     ]
-    },
-    {
-     "md": 9,
-     "p": [
-      0.284,
-      0.271,
-      0.445
-     ]
-    },
-    {
-     "md": 10,
-     "p": [
-      0.309,
-      0.282,
-      0.409
-     ]
-    },
-    {
-     "md": 11,
-     "p": [
-      0.32,
-      0.278,
-      0.402
-     ]
-    },
-    {
-     "md": 12,
-     "p": [
-      0.321,
-      0.27,
-      0.409
-     ]
-    },
-    {
-     "md": 13,
-     "p": [
-      0.318,
-      0.267,
-      0.416
-     ]
+     "side": "home",
+     "player": "Lucas Maronnier",
+     "kind": "but",
+     "min": 71,
+     "half": 2
     }
    ],
+   "pred": {
+    "lh": 1.147,
+    "la": 1.332,
+    "p": [
+     0.321,
+     0.27,
+     0.409
+    ],
+    "over25": 0.451,
+    "btts": 0.502
+   },
    "published": {
-    "lh": 1.157,
-    "la": 1.371,
     "p": [
      0.316,
      0.266,
      0.417
     ],
-    "levers": [],
     "at": "2026-12-06T02:28+00:00",
-    "firstAt": "2026-11-27T01:05+00:00",
-    "dataAt": "2026-12-06T02:28+00:00",
-    "changes": 3,
-    "model": {
-     "version": "7b4700c",
-     "mu": 0.245,
-     "home": 0.18
-    },
-    "frozen": true
-   }
-  },
-  {
-   "md": 13,
-   "date": "2026-12-06",
-   "time": "20:45",
-   "home": "OM",
-   "away": "NIC",
-   "odds": [
-    1.96,
-    3.78,
-    3.39
-   ],
-   "src": "https://onefootball.com/fr/match/2688754",
-   "ctx": {
-    "known": true,
-    "absH": [],
-    "absA": [],
-    "europeH": false,
-    "europeA": false,
-    "weather": "beau",
-    "press": {
-     "H": {
-      "absences": [],
-      "other": [
-       {
-        "title": "OM-Nice : \"Je sais à quoi m'attendre\", Elye Wahi se prépare à un accueil hostile au Vélodrome",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/om-nice-je-sais-a-quoi-mattendre-elye-wahi-se-prepare-a-un-accueil-hostile-au-velodrome-43908909",
-        "time": "2026-12-06T14:01:00Z"
-       },
-       {
-        "title": "OM-Nice : La compo probable de la 13ᵉ journée",
-        "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/om-nice-la-compo-probable-de-la-13-journee-43908783",
-        "time": "2026-12-06T14:00:19Z"
-       },
-       {
-        "title": "OM : Amine Harit dévoile ce que représente Marseille pour lui",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/om-amine-harit-devoile-ce-que-represente-marseille-pour-lui-43908633",
-        "time": "2026-12-06T13:31:00Z"
-       }
-      ],
-      "scorer": {
-       "name": "Amine Gouiri",
-       "goals": 9
-      },
-      "scorerOut": null
-     },
-     "A": {
-      "absences": [],
-      "other": [
-       {
-        "title": "OGC Nice - Le groupe niçois retenu par Olivier Pantaloni pour le match face à l'OM",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ogc-nice-le-groupe-nicois-retenu-par-olivier-pantaloni-pour-le-match-face-a-lom-43908974",
-        "time": "2026-12-06T14:38:00Z"
-       },
-       {
-        "title": "OM-Nice : \"Je sais à quoi m'attendre\", Elye Wahi se prépare à un accueil hostile au Vélodrome",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/om-nice-je-sais-a-quoi-mattendre-elye-wahi-se-prepare-a-un-accueil-hostile-au-velodrome-43908909",
-        "time": "2026-12-06T14:01:00Z"
-       },
-       {
-        "title": "Elye Wahi se livre avant ses retrouvailles avec l’OM au Vélodrome",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/elye-wahi-se-livre-avant-ses-retrouvailles-avec-lom-au-velodrome-43908539",
-        "time": "2026-12-06T13:16:00Z"
-       }
-      ],
-      "scorer": {
-       "name": "Elye Wahi",
-       "goals": 9
-      },
-      "scorerOut": null
-     }
-    },
-    "meteo": {
-     "kind": "beau",
-     "stadium": "Orange Vélodrome",
-     "roof": false,
-     "daysBefore": 0,
-     "temp": 10,
-     "desc": "ciel dégagé",
-     "code": 0,
-     "rain": 0,
-     "rainMax": 0,
-     "gust": 9,
-     "pRain": 0.0,
-     "pWind": 0.0,
-     "members": 51,
-     "confidence": 99,
-     "confidenceLabel": "forte",
-     "sources": [
-      "ECMWF (51 scénarios)",
-      "Météo-France"
-     ],
-     "updated": "2026-12-06T15:44+00:00",
-     "history": [
-      {
-       "day": "2026-11-29",
-       "daysBefore": 7,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 8,
-       "conf": 57
-      },
-      {
-       "day": "2026-11-30",
-       "daysBefore": 6,
-       "pRain": 0.0,
-       "pWind": 0.02,
-       "temp": 8,
-       "conf": 64
-      },
-      {
-       "day": "2026-12-02",
-       "daysBefore": 4,
-       "pRain": 0.0,
-       "pWind": 0.02,
-       "temp": 8,
-       "conf": 73
-      },
-      {
-       "day": "2026-12-03",
-       "daysBefore": 3,
-       "pRain": 0.0,
-       "pWind": 0.02,
-       "temp": 8,
-       "conf": 81
-      },
-      {
-       "day": "2026-12-04",
-       "daysBefore": 2,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 9,
-       "conf": 89
-      },
-      {
-       "day": "2026-12-05",
-       "daysBefore": 1,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 9,
-       "conf": 97
-      },
-      {
-       "day": "2026-12-06",
-       "daysBefore": 0,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 9,
-       "conf": 99
-      }
-     ]
-    }
-   },
-   "lh": 1.872,
-   "la": 1.429,
-   "trend": [
-    {
-     "md": 0,
-     "p": [
-      0.545,
-      0.232,
-      0.223
-     ]
-    },
-    {
-     "md": 1,
-     "p": [
-      0.584,
-      0.229,
-      0.187
-     ]
-    },
-    {
-     "md": 2,
-     "p": [
-      0.581,
-      0.232,
-      0.187
-     ]
-    },
-    {
-     "md": 3,
-     "p": [
-      0.551,
-      0.238,
-      0.211
-     ]
-    },
-    {
-     "md": 4,
-     "p": [
-      0.553,
-      0.242,
-      0.205
-     ]
-    },
-    {
-     "md": 5,
-     "p": [
-      0.538,
-      0.241,
-      0.221
-     ]
-    },
-    {
-     "md": 6,
-     "p": [
-      0.54,
-      0.243,
-      0.217
-     ]
-    },
-    {
-     "md": 7,
-     "p": [
-      0.554,
-      0.232,
-      0.215
-     ]
-    },
-    {
-     "md": 8,
-     "p": [
-      0.557,
-      0.222,
-      0.221
-     ]
-    },
-    {
-     "md": 9,
-     "p": [
-      0.545,
-      0.219,
-      0.235
-     ]
-    },
-    {
-     "md": 10,
-     "p": [
-      0.53,
-      0.222,
-      0.248
-     ]
-    },
-    {
-     "md": 11,
-     "p": [
-      0.506,
-      0.221,
-      0.273
-     ]
-    },
-    {
-     "md": 12,
-     "p": [
-      0.49,
-      0.224,
-      0.286
-     ]
-    },
-    {
-     "md": 13,
-     "p": [
-      0.48,
-      0.225,
-      0.295
-     ]
-    }
-   ],
-   "published": {
-    "lh": 1.872,
-    "la": 1.429,
-    "p": [
-     0.48,
-     0.225,
-     0.295
-    ],
-    "over25": 0.641,
     "levers": [],
-    "at": "2026-12-06T19:09+00:00",
-    "firstAt": "2026-11-27T01:05+00:00",
-    "dataAt": "2026-12-06T19:08+00:00",
-    "changes": 3,
-    "model": {
-     "version": "7cd934f",
-     "mu": 0.248,
-     "home": 0.185
-    }
+    "lh": 1.157,
+    "la": 1.371
    }
-  },
+  }
+ ],
+ "upcoming": [
   {
    "md": 14,
    "date": "2026-12-11",
@@ -12565,23 +12117,23 @@
      "kind": "beau",
      "stadium": "Stade de l'Abbé-Deschamps",
      "roof": false,
-     "daysBefore": 5,
-     "temp": 2,
-     "desc": "plutôt dégagé",
-     "code": 1,
+     "daysBefore": 4,
+     "temp": 3,
+     "desc": "partiellement nuageux",
+     "code": 2,
      "rain": 0,
-     "rainMax": 0.5,
+     "rainMax": 2.4,
      "gust": 32,
-     "pRain": 0.0,
+     "pRain": 0.08,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 69,
+     "confidence": 66,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-06T15:44+00:00",
+     "updated": "2026-12-06T23:25+00:00",
      "history": [
       {
        "day": "2026-12-04",
@@ -12606,12 +12158,20 @@
        "pWind": 0.0,
        "temp": 4,
        "conf": 69
+      },
+      {
+       "day": "2026-12-07",
+       "daysBefore": 4,
+       "pRain": 0.08,
+       "pWind": 0.0,
+       "temp": 6,
+       "conf": 66
       }
      ]
     }
    },
-   "lh": 1.285,
-   "la": 1.416,
+   "lh": 1.29,
+   "la": 1.418,
    "trend": [
     {
      "md": 0,
@@ -12720,30 +12280,30 @@
     {
      "md": 13,
      "p": [
-      0.341,
-      0.258,
+      0.342,
+      0.257,
       0.401
      ]
     }
    ],
    "published": {
-    "lh": 1.285,
-    "la": 1.416,
+    "lh": 1.29,
+    "la": 1.418,
     "p": [
-     0.341,
+     0.342,
      0.257,
      0.401
     ],
-    "over25": 0.507,
+    "over25": 0.508,
     "levers": [],
-    "at": "2026-12-06T19:09+00:00",
+    "at": "2026-12-06T23:27+00:00",
     "firstAt": "2026-12-02T02:41+00:00",
-    "dataAt": "2026-12-06T19:08+00:00",
+    "dataAt": "2026-12-06T23:24+00:00",
     "changes": 2,
     "model": {
-     "version": "7cd934f",
-     "mu": 0.248,
-     "home": 0.185
+     "version": "94e7ec5",
+     "mu": 0.245,
+     "home": 0.186
     }
    }
   },
@@ -12766,30 +12326,36 @@
      "H": {
       "absences": [
        {
-        "title": "PSG - Bixente Lizarazu se prononce sur la capacité de Mika Godts à pallier les absences de Désiré Doué et Khvicha Kvaratskhelia",
+        "title": "PSG - Fabian Ruiz pourrait être de nouveau forfait face à Aston Villa en Ligue des Champions",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/psg-bixente-lizarazu-se-prononce-sur-la-capacite-de-mika-godts-a-pallier-les-absences-de-desire-doue-et-khvicha-kvaratskhelia-43907661",
-        "time": "2026-12-06T10:13:00Z"
+        "url": "https://onefootball.com/fr/news/psg-fabian-ruiz-pourrait-etre-de-nouveau-forfait-face-a-aston-villa-en-ligue-des-champions-43911018",
+        "time": "2026-12-06T20:30:00Z"
+       },
+       {
+        "title": "PSG : outre Doué et KVara, encore un gros forfait pour Luis Enrique à Aston Villa ?",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/psg-outre-doue-et-kvara-encore-un-gros-forfait-pour-luis-enrique-a-aston-villa-43911028",
+        "time": "2026-12-06T20:30:00Z"
        }
       ],
       "other": [
        {
-        "title": "Offre XXL en vue : le PSG sort les millions pour Jules Koundé",
-        "publisher": "Dosis Futbolera",
-        "url": "https://onefootball.com/fr/news/offre-xxl-en-vue-le-psg-sort-les-millions-pour-jules-kounde-43909000",
-        "time": "2026-12-06T14:41:21Z"
-       },
-       {
-        "title": "Aston Villa-PSG : un arbitre espagnol désigné par l'UEFA",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/aston-villa-psg-un-arbitre-espagnol-designe-par-luefa-43908643",
-        "time": "2026-12-06T13:37:00Z"
-       },
-       {
-        "title": "PSG/Paris FC – Kebbal est cash « qu’on arrête de se faire des films »",
+        "title": "Le programme du PSG cette semaine : Aston Villa et Paris FC pour la dernière au Parc",
         "publisher": "Parisfans.fr",
-        "url": "https://onefootball.com/fr/news/psgparis-fc-kebbal-est-cash-quon-arrete-de-se-faire-des-films-43908599",
-        "time": "2026-12-06T13:30:53Z"
+        "url": "https://onefootball.com/fr/news/le-programme-du-psg-cette-semaine-aston-villa-et-paris-fc-pour-la-derniere-au-parc-43911065",
+        "time": "2026-12-06T20:30:40Z"
+       },
+       {
+        "title": "Billet d’humeur – PSG : Godts, Mayulu, Zabarnyi, a-t-on douté trop vite ?",
+        "publisher": "Parisfans.fr",
+        "url": "https://onefootball.com/fr/news/billet-dhumeur-psg-godts-mayulu-zabarnyi-a-t-on-doute-trop-vite-43910527",
+        "time": "2026-12-06T19:00:56Z"
+       },
+       {
+        "title": "Aston Villa/PSG – Un retour annoncé dans le groupe parisien !",
+        "publisher": "Parisfans.fr",
+        "url": "https://onefootball.com/fr/news/aston-villapsg-un-retour-annonce-dans-le-groupe-parisien-43910131",
+        "time": "2026-12-06T17:59:08Z"
        }
       ],
       "scorer": {
@@ -12826,23 +12392,23 @@
      "kind": "beau",
      "stadium": "Parc des Princes",
      "roof": false,
-     "daysBefore": 6,
+     "daysBefore": 5,
      "temp": 6,
-     "desc": "partiellement nuageux",
-     "code": 2,
+     "desc": "couvert",
+     "code": 3,
      "rain": 0,
      "rainMax": 1.0,
-     "gust": 26,
+     "gust": 27,
      "pRain": 0.0,
-     "pWind": 0.04,
+     "pWind": 0.0,
      "members": 51,
-     "confidence": 61,
+     "confidence": 64,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-06T15:44+00:00",
+     "updated": "2026-12-06T23:25+00:00",
      "history": [
       {
        "day": "2026-12-05",
@@ -12859,12 +12425,20 @@
        "pWind": 0.04,
        "temp": 4,
        "conf": 61
+      },
+      {
+       "day": "2026-12-07",
+       "daysBefore": 5,
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 6,
+       "conf": 64
       }
      ]
     }
    },
-   "lh": 1.723,
-   "la": 1.038,
+   "lh": 1.726,
+   "la": 1.041,
    "trend": [
     {
      "md": 0,
@@ -12980,25 +12554,25 @@
     }
    ],
    "published": {
-    "lh": 1.837,
-    "la": 0.987,
+    "lh": 1.84,
+    "la": 0.99,
     "p": [
      0.573,
      0.227,
      0.2
     ],
-    "over25": 0.536,
+    "over25": 0.538,
     "levers": [
      "eurH"
     ],
-    "at": "2026-12-06T19:09+00:00",
+    "at": "2026-12-06T23:27+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-06T19:08+00:00",
+    "dataAt": "2026-12-06T23:24+00:00",
     "changes": 2,
     "model": {
-     "version": "7cd934f",
-     "mu": 0.248,
-     "home": 0.185
+     "version": "94e7ec5",
+     "mu": 0.245,
+     "home": 0.186
     }
    }
   },
@@ -13048,13 +12622,13 @@
      "kind": "beau",
      "stadium": "Stade Raymond-Kopa",
      "roof": false,
-     "daysBefore": 6,
-     "temp": 2,
-     "desc": "plutôt dégagé",
-     "code": 1,
+     "daysBefore": 5,
+     "temp": 7,
+     "desc": "couvert",
+     "code": 3,
      "rain": 0,
-     "rainMax": 0.3,
-     "gust": 26,
+     "rainMax": 1.2,
+     "gust": 24,
      "pRain": 0.0,
      "pWind": 0.0,
      "members": 51,
@@ -13064,7 +12638,7 @@
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-06T15:44+00:00",
+     "updated": "2026-12-06T23:25+00:00",
      "history": [
       {
        "day": "2026-12-06",
@@ -13073,12 +12647,20 @@
        "pWind": 0.0,
        "temp": 4,
        "conf": 62
+      },
+      {
+       "day": "2026-12-07",
+       "daysBefore": 5,
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 6,
+       "conf": 62
       }
      ]
     }
    },
-   "lh": 1.29,
-   "la": 1.973,
+   "lh": 1.295,
+   "la": 1.978,
    "trend": [
     {
      "md": 0,
@@ -13194,23 +12776,23 @@
     }
    ],
    "published": {
-    "lh": 1.29,
-    "la": 1.973,
+    "lh": 1.295,
+    "la": 1.978,
     "p": [
      0.249,
      0.218,
      0.533
     ],
-    "over25": 0.633,
+    "over25": 0.635,
     "levers": [],
-    "at": "2026-12-06T19:09+00:00",
+    "at": "2026-12-06T23:27+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-06T19:08+00:00",
+    "dataAt": "2026-12-06T23:24+00:00",
     "changes": 2,
     "model": {
-     "version": "7cd934f",
-     "mu": 0.248,
-     "home": 0.185
+     "version": "94e7ec5",
+     "mu": 0.245,
+     "home": 0.186
     }
    }
   },
@@ -13243,22 +12825,16 @@
       "absences": [],
       "other": [
        {
-        "title": "Troyes - OL : Vicens tente un énorme pari en attaque, les compositions officielles !",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/troyes-ol-vicens-tente-un-enorme-pari-en-attaque-les-compositions-officielles-43908509",
-        "time": "2026-12-06T13:12:00Z"
-       },
-       {
-        "title": "Ligue 1 - ESTAC Troyes - OL : les compos officielles",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ligue-1-estac-troyes-ol-les-compos-officielles-43908474",
-        "time": "2026-12-06T13:00:00Z"
-       },
-       {
-        "title": "Troyes – Lyon : compos probables, chaîne TV et heure",
+        "title": "ESTAC – OL : Lyon fait la différence, le résumé et les 3 hommes du match",
         "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/troyes-lyon-compos-probables-chaine-tv-et-heure-43907653",
-        "time": "2026-12-06T10:07:59Z"
+        "url": "https://onefootball.com/fr/news/estac-ol-lyon-fait-la-difference-le-resume-et-les-3-hommes-du-match-43909457",
+        "time": "2026-12-06T16:01:12Z"
+       },
+       {
+        "title": "ESTAC – OL (1-2) : les tops et flops du match",
+        "publisher": "BeFootball",
+        "url": "https://onefootball.com/fr/news/estac-ol-1-2-les-tops-et-flops-du-match-43909456",
+        "time": "2026-12-06T16:01:09Z"
        }
       ],
       "scorer": {
@@ -13272,14 +12848,14 @@
      "kind": "beau",
      "stadium": "Stade Francis-Le Blé",
      "roof": false,
-     "daysBefore": 6,
-     "temp": 7,
-     "desc": "partiellement nuageux",
-     "code": 2,
+     "daysBefore": 5,
+     "temp": 9,
+     "desc": "couvert",
+     "code": 3,
      "rain": 0,
-     "rainMax": 0.5,
+     "rainMax": 3.6,
      "gust": 20,
-     "pRain": 0.0,
+     "pRain": 0.02,
      "pWind": 0.0,
      "members": 51,
      "confidence": 62,
@@ -13288,7 +12864,7 @@
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-06T15:44+00:00",
+     "updated": "2026-12-06T23:25+00:00",
      "history": [
       {
        "day": "2026-12-05",
@@ -13305,12 +12881,20 @@
        "pWind": 0.0,
        "temp": 6,
        "conf": 62
+      },
+      {
+       "day": "2026-12-07",
+       "daysBefore": 5,
+       "pRain": 0.02,
+       "pWind": 0.0,
+       "temp": 9,
+       "conf": 62
       }
      ]
     }
    },
-   "lh": 1.783,
-   "la": 1.004,
+   "lh": 1.816,
+   "la": 1.01,
    "trend": [
     {
      "md": 0,
@@ -13419,30 +13003,30 @@
     {
      "md": 13,
      "p": [
-      0.556,
-      0.232,
-      0.211
+      0.563,
+      0.229,
+      0.208
      ]
     }
    ],
    "published": {
-    "lh": 1.783,
-    "la": 1.004,
+    "lh": 1.816,
+    "la": 1.01,
     "p": [
-     0.557,
-     0.232,
-     0.211
+     0.563,
+     0.229,
+     0.208
     ],
-    "over25": 0.527,
+    "over25": 0.537,
     "levers": [],
-    "at": "2026-12-06T19:09+00:00",
+    "at": "2026-12-06T23:27+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-06T19:08+00:00",
+    "dataAt": "2026-12-06T23:24+00:00",
     "changes": 1,
     "model": {
-     "version": "7cd934f",
-     "mu": 0.248,
-     "home": 0.185
+     "version": "94e7ec5",
+     "mu": 0.245,
+     "home": 0.186
     }
    }
   },
@@ -13476,12 +13060,6 @@
         "publisher": "BeFootball",
         "url": "https://onefootball.com/fr/news/lens-le-havre-vincent-sasso-offre-au-hac-sa-premiere-victoire-43906062",
         "time": "2026-12-05T22:37:27Z"
-       },
-       {
-        "title": "Le Havre gagne enfin, Abline porte Monaco et Le Mans toujours épatant : les résultats du multiplex de Ligue 1",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/le-havre-gagne-enfin-abline-porte-monaco-et-le-mans-toujours-epatant-les-resultats-du-multiplex-de-ligue-1-43905732",
-        "time": "2026-12-05T21:46:00Z"
        }
       ],
       "scorer": {
@@ -13504,23 +13082,23 @@
      "kind": "beau",
      "stadium": "Stade Océane",
      "roof": false,
-     "daysBefore": 6,
+     "daysBefore": 5,
      "temp": 8,
      "desc": "couvert",
      "code": 3,
      "rain": 0,
-     "rainMax": 5.4,
-     "gust": 24,
-     "pRain": 0.06,
+     "rainMax": 1.2,
+     "gust": 27,
+     "pRain": 0.0,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 59,
+     "confidence": 63,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-06T15:44+00:00",
+     "updated": "2026-12-06T23:25+00:00",
      "history": [
       {
        "day": "2026-12-05",
@@ -13537,12 +13115,20 @@
        "pWind": 0.0,
        "temp": 5,
        "conf": 59
+      },
+      {
+       "day": "2026-12-07",
+       "daysBefore": 5,
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 7,
+       "conf": 63
       }
      ]
     }
    },
-   "lh": 1.363,
-   "la": 1.534,
+   "lh": 1.366,
+   "la": 1.537,
    "trend": [
     {
      "md": 0,
@@ -13651,30 +13237,30 @@
     {
      "md": 13,
      "p": [
-      0.338,
+      0.339,
       0.247,
       0.415
      ]
     }
    ],
    "published": {
-    "lh": 1.363,
-    "la": 1.534,
+    "lh": 1.366,
+    "la": 1.537,
     "p": [
-     0.338,
+     0.339,
      0.247,
      0.415
     ],
-    "over25": 0.553,
+    "over25": 0.555,
     "levers": [],
-    "at": "2026-12-06T19:09+00:00",
+    "at": "2026-12-06T23:27+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-06T19:08+00:00",
+    "dataAt": "2026-12-06T23:24+00:00",
     "changes": 2,
     "model": {
-     "version": "7cd934f",
-     "mu": 0.248,
-     "home": 0.185
+     "version": "94e7ec5",
+     "mu": 0.245,
+     "home": 0.186
     }
    }
   },
@@ -13698,22 +13284,22 @@
       "absences": [],
       "other": [
        {
-        "title": "OGC Nice - Le groupe niçois retenu par Olivier Pantaloni pour le match face à l'OM",
+        "title": "OGC Nice - L'OGC Nice sort du silence et \"condamne fermement les propos à caractère raciste\"",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ogc-nice-le-groupe-nicois-retenu-par-olivier-pantaloni-pour-le-match-face-a-lom-43908974",
-        "time": "2026-12-06T14:38:00Z"
+        "url": "https://onefootball.com/fr/news/ogc-nice-logc-nice-sort-du-silence-et-condamne-fermement-les-propos-a-caractere-raciste-43911758",
+        "time": "2026-12-06T23:07:00Z"
        },
        {
-        "title": "OM-Nice : \"Je sais à quoi m'attendre\", Elye Wahi se prépare à un accueil hostile au Vélodrome",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/om-nice-je-sais-a-quoi-mattendre-elye-wahi-se-prepare-a-un-accueil-hostile-au-velodrome-43908909",
-        "time": "2026-12-06T14:01:00Z"
+        "title": "OGC Nice - Très frustré, Olivier Pantaloni regrette la \"naïveté\" de ses hommes après la défaite face à l'OM",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ogc-nice-tres-frustre-olivier-pantaloni-regrette-la-naivete-de-ses-hommes-apres-la-defaite-face-a-lom-43911662",
+        "time": "2026-12-06T22:50:00Z"
        },
        {
-        "title": "Elye Wahi se livre avant ses retrouvailles avec l’OM au Vélodrome",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/elye-wahi-se-livre-avant-ses-retrouvailles-avec-lom-au-velodrome-43908539",
-        "time": "2026-12-06T13:16:00Z"
+        "title": "OGC Nice - Niels Nkounkou crie au scandale arbitral après la fin de match étrange entre l'OM et l'OGC Nice",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ogc-nice-niels-nkounkou-crie-au-scandale-arbitral-apres-la-fin-de-match-etrange-entre-lom-et-logc-nice-43911479",
+        "time": "2026-12-06T22:10:00Z"
        }
       ],
       "scorer": {
@@ -13726,22 +13312,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Après RC Lens – Le Havre et les retrouvailles, Didier Digard s’explique avec le président du Havre",
-        "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/apres-rc-lens-le-havre-et-les-retrouvailles-didier-digard-sexplique-avec-le-president-du-havre-43909077",
-        "time": "2026-12-06T14:57:48Z"
+        "title": "Lens : \"On a une équipe qui est malade, qui souffre\", le constat glacial de Thauvin",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/lens-on-a-une-equipe-qui-est-malade-qui-souffre-le-constat-glacial-de-thauvin-43911222",
+        "time": "2026-12-06T21:13:00Z"
        },
        {
-        "title": "Bixente Lizarazu fait le bilan de la journée de Ligue 1 : Paris, Godts, Lens, Lille",
+        "title": "[U19-J14] Le RC Lens battu au Havre avant la Youth League",
+        "publisher": "Lensois.com",
+        "url": "https://onefootball.com/fr/news/u19-j14-le-rc-lens-battu-au-havre-avant-la-youth-league-43909856",
+        "time": "2026-12-06T17:01:35Z"
+       },
+       {
+        "title": "Maxime Chanot : « Lorsqu’il n’y a aucun joueur qui sort du lot, Lens galère… »",
         "publisher": "ConsultantsFoot",
-        "url": "https://onefootball.com/fr/news/bixente-lizarazu-fait-le-bilan-de-la-journee-de-ligue-1-paris-godts-lens-lille-43908420",
-        "time": "2026-12-06T13:00:42Z"
-       },
-       {
-        "title": "Florian Thauvin : « C’est un match important pour les supporters, et on n’a pas fait ce qu’il fallait »",
-        "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/florian-thauvin-cest-un-match-important-pour-les-supporters-et-on-na-pas-fait-ce-quil-fallait-43908411",
-        "time": "2026-12-06T12:55:31Z"
+        "url": "https://onefootball.com/fr/news/maxime-chanot-lorsquil-ny-a-aucun-joueur-qui-sort-du-lot-lens-galere-43909454",
+        "time": "2026-12-06T16:00:51Z"
        }
       ],
       "scorer": {
@@ -13799,8 +13385,8 @@
      ]
     }
    },
-   "lh": 1.652,
-   "la": 1.559,
+   "lh": 1.591,
+   "la": 1.519,
    "trend": [
     {
      "md": 0,
@@ -13909,32 +13495,32 @@
     {
      "md": 13,
      "p": [
-      0.403,
-      0.234,
-      0.363
+      0.397,
+      0.238,
+      0.365
      ]
     }
    ],
    "published": {
-    "lh": 1.571,
-    "la": 1.662,
+    "lh": 1.513,
+    "la": 1.619,
     "p": [
-     0.364,
-     0.233,
-     0.403
+     0.359,
+     0.237,
+     0.404
     ],
-    "over25": 0.627,
+    "over25": 0.606,
     "levers": [
      "eurA"
     ],
-    "at": "2026-12-06T19:09+00:00",
+    "at": "2026-12-06T23:27+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-06T19:08+00:00",
+    "dataAt": "2026-12-06T23:24+00:00",
     "changes": 2,
     "model": {
-     "version": "7cd934f",
-     "mu": 0.248,
-     "home": 0.185
+     "version": "94e7ec5",
+     "mu": 0.245,
+     "home": 0.186
     }
    }
   },
@@ -14016,23 +13602,23 @@
      "kind": "beau",
      "stadium": "Stade du Moustoir",
      "roof": false,
-     "daysBefore": 7,
-     "temp": 8,
-     "desc": "couvert",
-     "code": 3,
+     "daysBefore": 6,
+     "temp": 13,
+     "desc": "partiellement nuageux",
+     "code": 2,
      "rain": 0,
-     "rainMax": 1.7,
-     "gust": 22,
-     "pRain": 0.02,
+     "rainMax": 7.8,
+     "gust": 31,
+     "pRain": 0.04,
      "pWind": 0.02,
      "members": 51,
-     "confidence": 55,
+     "confidence": 57,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-06T15:44+00:00",
+     "updated": "2026-12-06T23:25+00:00",
      "history": [
       {
        "day": "2026-12-06",
@@ -14041,6 +13627,14 @@
        "pWind": 0.02,
        "temp": 8,
        "conf": 55
+      },
+      {
+       "day": "2026-12-07",
+       "daysBefore": 6,
+       "pRain": 0.04,
+       "pWind": 0.02,
+       "temp": 11,
+       "conf": 57
       }
      ]
     }
@@ -14173,14 +13767,14 @@
     "levers": [
      "eurA"
     ],
-    "at": "2026-12-06T19:09+00:00",
+    "at": "2026-12-06T23:27+00:00",
     "firstAt": "2026-12-04T09:14+00:00",
-    "dataAt": "2026-12-06T19:08+00:00",
+    "dataAt": "2026-12-06T23:24+00:00",
     "changes": 2,
     "model": {
-     "version": "7cd934f",
-     "mu": 0.248,
-     "home": 0.185
+     "version": "94e7ec5",
+     "mu": 0.245,
+     "home": 0.186
     }
    }
   },
@@ -14202,7 +13796,26 @@
     "press": {
      "H": {
       "absences": [],
-      "other": [],
+      "other": [
+       {
+        "title": "Stade rennais - Brest : Rennes retrouve le goût de la victoire",
+        "publisher": "Stade Rennais Online",
+        "url": "https://onefootball.com/fr/news/stade-rennais-brest-rennes-retrouve-le-gout-de-la-victoire-43910552",
+        "time": "2026-12-06T19:05:05Z"
+       },
+       {
+        "title": "Stade Rennais : Sébastien Tambouret jusqu’à la fin de saison ?",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/stade-rennais-sebastien-tambouret-jusqua-la-fin-de-saison-43910574",
+        "time": "2026-12-06T19:03:39Z"
+       },
+       {
+        "title": "Ligue 1 : la reprise de volée magnifique d’Estéban Lepaul avec Rennes face à Brest",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/ligue-1-la-reprise-de-volee-magnifique-desteban-lepaul-avec-rennes-face-a-brest-43910517",
+        "time": "2026-12-06T18:58:00Z"
+       }
+      ],
       "scorer": {
        "name": "Estéban Lepaul",
        "goals": 11
@@ -14256,23 +13869,23 @@
      "kind": "beau",
      "stadium": "Roazhon Park",
      "roof": false,
-     "daysBefore": 7,
-     "temp": 4,
+     "daysBefore": 6,
+     "temp": 10,
      "desc": "couvert",
      "code": 3,
      "rain": 0,
-     "rainMax": 1.7,
-     "gust": 20,
-     "pRain": 0.02,
-     "pWind": 0.02,
+     "rainMax": 3.0,
+     "gust": 29,
+     "pRain": 0.06,
+     "pWind": 0.0,
      "members": 51,
-     "confidence": 53,
+     "confidence": 54,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-06T15:44+00:00",
+     "updated": "2026-12-06T23:25+00:00",
      "history": [
       {
        "day": "2026-12-06",
@@ -14281,12 +13894,20 @@
        "pWind": 0.02,
        "temp": 5,
        "conf": 53
+      },
+      {
+       "day": "2026-12-07",
+       "daysBefore": 6,
+       "pRain": 0.06,
+       "pWind": 0.0,
+       "temp": 9,
+       "conf": 54
       }
      ]
     }
    },
-   "lh": 1.935,
-   "la": 1.656,
+   "lh": 1.939,
+   "la": 1.66,
    "trend": [
     {
      "md": 0,
@@ -14396,32 +14017,32 @@
      "md": 13,
      "p": [
       0.448,
-      0.218,
+      0.217,
       0.335
      ]
     }
    ],
    "published": {
-    "lh": 1.962,
-    "la": 1.679,
+    "lh": 1.966,
+    "la": 1.683,
     "p": [
      0.449,
      0.216,
      0.335
     ],
-    "over25": 0.704,
+    "over25": 0.706,
     "levers": [
      "eurH",
      "eurA"
     ],
-    "at": "2026-12-06T19:09+00:00",
+    "at": "2026-12-06T23:27+00:00",
     "firstAt": "2026-12-04T09:14+00:00",
-    "dataAt": "2026-12-06T19:08+00:00",
+    "dataAt": "2026-12-06T23:24+00:00",
     "changes": 2,
     "model": {
-     "version": "7cd934f",
-     "mu": 0.248,
-     "home": 0.185
+     "version": "94e7ec5",
+     "mu": 0.245,
+     "home": 0.186
     }
    }
   },
@@ -14442,25 +14063,32 @@
     "weather": "beau",
     "press": {
      "H": {
-      "absences": [],
+      "absences": [
+       {
+        "title": "OL - Alejandro Gomes Rodriguez rassure après sa sortie sur blessure face à l'ESTAC Troyes",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ol-alejandro-gomes-rodriguez-rassure-apres-sa-sortie-sur-blessure-face-a-lestac-troyes-43910262",
+        "time": "2026-12-06T18:20:00Z"
+       }
+      ],
       "other": [
        {
-        "title": "OL - Le magnifique tifo des supporters lyonnais pour la Fête des Lumières (photo)",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ol-le-magnifique-tifo-des-supporters-lyonnais-pour-la-fete-des-lumieres-photo-43909133",
-        "time": "2026-12-06T14:55:00Z"
+        "title": "Ligue 1 J13 / ESTAC – OL 1-2 : Vicens, Niakhaté, Himbert… Les réactions après la victoire",
+        "publisher": "FerveurLyonnaise",
+        "url": "https://onefootball.com/fr/news/ligue-1-j13-estac-ol-1-2-vicens-niakhate-himbert-les-reactions-apres-la-victoire-43910557",
+        "time": "2026-12-06T19:00:09Z"
        },
        {
-        "title": "OL - Le chef d'oeuvre d'Alejandro Gomes Rodriguez pour sa toute première titularisation en Ligue 1 face à l'ESTAC Troyes (vidéo)",
+        "title": "OL - Alejandro Gomes Rodriguez raconte sa première titularisation rêvée et son bijou face à l'ESTAC Troyes (vidéo)",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ol-le-chef-doeuvre-dalejandro-gomes-rodriguez-pour-sa-toute-premiere-titularisation-en-ligue-1-face-a-lestac-troyes-video-43909003",
-        "time": "2026-12-06T14:40:00Z"
+        "url": "https://onefootball.com/fr/news/ol-alejandro-gomes-rodriguez-raconte-sa-premiere-titularisation-revee-et-son-bijou-face-a-lestac-troyes-video-43910413",
+        "time": "2026-12-06T18:40:00Z"
        },
        {
-        "title": "La Totale : un crack de l'OL brille, Dortmund domine son derby",
-        "publisher": "OneFootball",
-        "url": "https://onefootball.com/fr/news/la-totale-un-crack-de-lol-brille-dortmund-domine-son-derby-43908697",
-        "time": "2026-12-06T13:50:31Z"
+        "title": "L'OL encore sérieusement bougé à Troyes (1-2)",
+        "publisher": "Olympique-et-Lyonnais",
+        "url": "https://onefootball.com/fr/news/lol-encore-serieusement-bouge-a-troyes-1-2-43910122",
+        "time": "2026-12-06T18:00:00Z"
        }
       ],
       "scorer": {
@@ -14473,22 +14101,22 @@
       "absences": [],
       "other": [
        {
-        "title": "OM-Nice : \"Je sais à quoi m'attendre\", Elye Wahi se prépare à un accueil hostile au Vélodrome",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/om-nice-je-sais-a-quoi-mattendre-elye-wahi-se-prepare-a-un-accueil-hostile-au-velodrome-43908909",
-        "time": "2026-12-06T14:01:00Z"
-       },
-       {
-        "title": "OM-Nice : La compo probable de la 13ᵉ journée",
+        "title": "OM-Nice (1-0) Niels Nkounkou crie au scandale",
         "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/om-nice-la-compo-probable-de-la-13-journee-43908783",
-        "time": "2026-12-06T14:00:19Z"
+        "url": "https://onefootball.com/fr/news/om-nice-1-0-niels-nkounkou-crie-au-scandale-43911733",
+        "time": "2026-12-06T23:00:45Z"
        },
        {
-        "title": "OM : Amine Harit dévoile ce que représente Marseille pour lui",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/om-amine-harit-devoile-ce-que-represente-marseille-pour-lui-43908633",
-        "time": "2026-12-06T13:31:00Z"
+        "title": "OM - Le communiqué fort du club marseillais après les propos racistes d'un salarié de l'OGC Nice",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/om-le-communique-fort-du-club-marseillais-apres-les-propos-racistes-dun-salarie-de-logc-nice-43911633",
+        "time": "2026-12-06T22:43:00Z"
+       },
+       {
+        "title": "OM-Nice : \"Ça sent le sarrasin\", l'incroyable dérapage raciste d'un salarié niçois, l'OM va porter plainte",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/om-nice-ca-sent-le-sarrasin-lincroyable-derapage-raciste-dun-salarie-nicois-lom-va-porter-plainte-43911602",
+        "time": "2026-12-06T22:37:00Z"
        }
       ],
       "scorer": {
@@ -14516,14 +14144,14 @@
      "kind": "beau",
      "stadium": "Groupama Stadium",
      "roof": false,
-     "daysBefore": 7,
+     "daysBefore": 6,
      "temp": -1,
-     "desc": "plutôt dégagé",
-     "code": 1,
+     "desc": "brouillard",
+     "code": 45,
      "rain": 0,
-     "rainMax": 2.3,
-     "gust": 36,
-     "pRain": 0.02,
+     "rainMax": 3.0,
+     "gust": 22,
+     "pRain": 0.04,
      "pWind": 0.0,
      "members": 51,
      "confidence": 54,
@@ -14532,7 +14160,7 @@
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-06T15:44+00:00",
+     "updated": "2026-12-06T23:25+00:00",
      "history": [
       {
        "day": "2026-12-06",
@@ -14541,12 +14169,20 @@
        "pWind": 0.0,
        "temp": -1,
        "conf": 54
+      },
+      {
+       "day": "2026-12-07",
+       "daysBefore": 6,
+       "pRain": 0.04,
+       "pWind": 0.0,
+       "temp": 2,
+       "conf": 54
       }
      ]
     }
    },
-   "lh": 1.594,
-   "la": 1.379,
+   "lh": 1.557,
+   "la": 1.351,
    "trend": [
     {
      "md": 0,
@@ -14655,33 +14291,33 @@
     {
      "md": 13,
      "p": [
-      0.426,
-      0.243,
+      0.423,
+      0.246,
       0.331
      ]
     }
    ],
    "published": {
-    "lh": 1.616,
-    "la": 1.398,
+    "lh": 1.578,
+    "la": 1.37,
     "p": [
-     0.427,
-     0.241,
+     0.424,
+     0.244,
      0.332
     ],
-    "over25": 0.58,
+    "over25": 0.565,
     "levers": [
      "eurH",
      "eurA"
     ],
-    "at": "2026-12-06T19:09+00:00",
+    "at": "2026-12-06T23:27+00:00",
     "firstAt": "2026-12-04T09:14+00:00",
-    "dataAt": "2026-12-06T19:08+00:00",
+    "dataAt": "2026-12-06T23:24+00:00",
     "changes": 1,
     "model": {
-     "version": "7cd934f",
-     "mu": 0.248,
-     "home": 0.185
+     "version": "94e7ec5",
+     "mu": 0.245,
+     "home": 0.186
     }
    }
   }
