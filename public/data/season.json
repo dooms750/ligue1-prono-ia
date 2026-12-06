@@ -3,15 +3,17 @@
   "mode": "onefootball",
   "season": "2026-27",
   "source": "OneFootball et la presse spécialisée",
-  "lastResult": "2026-12-05",
+  "lastResult": "2026-12-06",
   "lastMatchday": 13,
   "nextMatchday": 14,
-  "fetchedAt": "2026-12-06T15:42+00:00",
-  "generatedAt": "2026-12-06T15:45+00:00",
+  "fetchedAt": "2026-12-06T19:08+00:00",
+  "generatedAt": "2026-12-06T19:09+00:00",
   "checks": {
-   "compared": 114,
-   "agree": 114,
-   "issues": [],
+   "compared": 115,
+   "agree": 115,
+   "issues": [
+    "TRO-OL terminé selon ESPN, absent de OneFootball"
+   ],
    "fixed": []
   },
   "health": [
@@ -29,8 +31,8 @@
     "id": "onefootball_quick",
     "label": "OneFootball, collecte rapide en match",
     "status": "ok",
-    "lastOk": "2026-12-06T02:28+00:00",
-    "lastAttempt": "2026-12-06T02:28+00:00",
+    "lastOk": "2026-12-06T19:08+00:00",
+    "lastAttempt": "2026-12-06T19:08+00:00",
     "error": null,
     "failures": 0,
     "count": null
@@ -39,11 +41,11 @@
     "id": "espn",
     "label": "ESPN (scores à la pause)",
     "status": "ok",
-    "lastOk": "2026-12-06T15:43+00:00",
-    "lastAttempt": "2026-12-06T15:43+00:00",
+    "lastOk": "2026-12-06T19:08+00:00",
+    "lastAttempt": "2026-12-06T19:08+00:00",
     "error": null,
     "failures": 0,
-    "count": 114
+    "count": 116
    },
    {
     "id": "weather",
@@ -78,8 +80,8 @@
   ]
  },
  "model": {
-  "mu": 0.245,
-  "home": 0.18,
+  "mu": 0.248,
+  "home": 0.185,
   "levers": {
    "buteur": {
     "kept": false,
@@ -520,39 +522,39 @@
      }
     },
     "2627": {
-     "n": 114,
+     "n": 115,
      "models": {
       "ia": {
-       "brier": 0.6047,
-       "logloss": 1.0111,
-       "acc": 0.535
+       "brier": 0.6039,
+       "logloss": 1.0099,
+       "acc": 0.539
       },
       "mk": {
-       "brier": 0.582,
-       "logloss": 0.9774,
-       "acc": 0.535
+       "brier": 0.5806,
+       "logloss": 0.9755,
+       "acc": 0.539
       },
       "ref": {
-       "brier": 0.6441,
-       "logloss": 1.0639,
-       "acc": 0.439
+       "brier": 0.6427,
+       "logloss": 1.0618,
+       "acc": 0.443
       }
      },
      "diffMk_brier": [
-      0.0035,
-      0.0413
+      0.0053,
+      0.0417
      ],
      "diffRef_brier": [
-      -0.0677,
-      -0.0119
+      -0.0678,
+      -0.0111
      ],
      "diffMk_logloss": [
-      0.0067,
-      0.0605
+      0.0084,
+      0.0606
      ],
      "diffRef_logloss": [
-      -0.0917,
-      -0.0144
+      -0.0918,
+      -0.013
      ],
      "calib": {
       "ia": [
@@ -566,23 +568,23 @@
        {
         "lo": 0.2,
         "hi": 0.3,
-        "n": 155,
+        "n": 156,
         "pred": 0.247,
-        "obs": 0.245
+        "obs": 0.244
        },
        {
         "lo": 0.3,
         "hi": 0.4,
-        "n": 68,
+        "n": 69,
         "pred": 0.342,
-        "obs": 0.279
+        "obs": 0.275
        },
        {
         "lo": 0.4,
         "hi": 0.5,
-        "n": 62,
+        "n": 63,
         "pred": 0.446,
-        "obs": 0.532
+        "obs": 0.54
        },
        {
         "lo": 0.5,
@@ -610,9 +612,9 @@
        {
         "lo": 0.2,
         "hi": 0.3,
-        "n": 137,
+        "n": 139,
         "pred": 0.256,
-        "obs": 0.255
+        "obs": 0.252
        },
        {
         "lo": 0.3,
@@ -624,9 +626,9 @@
        {
         "lo": 0.4,
         "hi": 0.5,
-        "n": 42,
+        "n": 43,
         "pred": 0.445,
-        "obs": 0.548
+        "obs": 0.558
        },
        {
         "lo": 0.5,
@@ -654,39 +656,39 @@
     }
    },
    "all": {
-    "n": 726,
+    "n": 727,
     "models": {
      "ia": {
-      "brier": 0.5916,
-      "logloss": 0.9919,
-      "acc": 0.526
+      "brier": 0.5915,
+      "logloss": 0.9917,
+      "acc": 0.527
      },
      "mk": {
-      "brier": 0.5749,
-      "logloss": 0.9676,
-      "acc": 0.54
+      "brier": 0.5747,
+      "logloss": 0.9673,
+      "acc": 0.541
      },
      "ref": {
-      "brier": 0.6413,
-      "logloss": 1.0606,
-      "acc": 0.46
+      "brier": 0.6411,
+      "logloss": 1.0603,
+      "acc": 0.461
      }
     },
     "diffMk_brier": [
-     0.0095,
-     0.0238
+     0.0094,
+     0.0236
     ],
     "diffRef_brier": [
-     -0.0624,
-     -0.0376
+     -0.0622,
+     -0.0371
     ],
     "diffMk_logloss": [
-     0.0137,
-     0.0346
+     0.0135,
+     0.0345
     ],
     "diffRef_logloss": [
-     -0.0862,
-     -0.0522
+     -0.0858,
+     -0.0514
     ],
     "calib": {
      "ia": [
@@ -707,23 +709,23 @@
       {
        "lo": 0.2,
        "hi": 0.3,
-       "n": 949,
+       "n": 950,
        "pred": 0.246,
        "obs": 0.232
       },
       {
        "lo": 0.3,
        "hi": 0.4,
-       "n": 389,
+       "n": 390,
        "pred": 0.347,
-       "obs": 0.334
+       "obs": 0.333
       },
       {
        "lo": 0.4,
        "hi": 0.5,
-       "n": 312,
+       "n": 313,
        "pred": 0.444,
-       "obs": 0.49
+       "obs": 0.492
       },
       {
        "lo": 0.5,
@@ -765,9 +767,9 @@
       {
        "lo": 0.2,
        "hi": 0.3,
-       "n": 886,
+       "n": 888,
        "pred": 0.255,
-       "obs": 0.251
+       "obs": 0.25
       },
       {
        "lo": 0.3,
@@ -779,9 +781,9 @@
       {
        "lo": 0.4,
        "hi": 0.5,
-       "n": 247,
+       "n": 248,
        "pred": 0.449,
-       "obs": 0.47
+       "obs": 0.472
       },
       {
        "lo": 0.5,
@@ -811,7 +813,7 @@
    "notInCommon": 0
   },
   "linked": 1032,
-  "generatedAt": "2026-12-06T15:44+00:00",
+  "generatedAt": "2026-12-06T19:08+00:00",
   "levers": {
    "buteur": {
     "n": 341,
@@ -1179,8 +1181,8 @@
    "name": "Paris Saint-Germain",
    "short": "PSG",
    "color": "#1B3A8C",
-   "att": 0.401,
-   "def": -0.285,
+   "att": 0.397,
+   "def": -0.29,
    "played": 13,
    "w": 10,
    "d": 2,
@@ -1277,7 +1279,7 @@
     },
     {
      "md": 13,
-     "index": 198.7,
+     "index": 198.8,
      "pts": 32,
      "rank": 1
     }
@@ -1287,8 +1289,8 @@
    "name": "Monaco",
    "short": "MON",
    "color": "#D62828",
-   "att": 0.054,
-   "def": -0.075,
+   "att": 0.052,
+   "def": -0.076,
    "played": 13,
    "w": 6,
    "d": 5,
@@ -1395,8 +1397,8 @@
    "name": "Marseille",
    "short": "OM",
    "color": "#2A9FD6",
-   "att": 0.174,
-   "def": 0.049,
+   "att": 0.171,
+   "def": 0.043,
    "played": 12,
    "w": 7,
    "d": 0,
@@ -1493,7 +1495,7 @@
     },
     {
      "md": 13,
-     "index": 113.3,
+     "index": 113.6,
      "pts": 21,
      "rank": 5
     }
@@ -1503,8 +1505,8 @@
    "name": "Lyon",
    "short": "OL",
    "color": "#C8102E",
-   "att": -0.004,
-   "def": -0.091,
+   "att": -0.01,
+   "def": -0.097,
    "played": 12,
    "w": 6,
    "d": 2,
@@ -1611,8 +1613,8 @@
    "name": "Lille",
    "short": "LIL",
    "color": "#B5121B",
-   "att": -0.088,
-   "def": -0.247,
+   "att": -0.094,
+   "def": -0.253,
    "played": 13,
    "w": 6,
    "d": 4,
@@ -1709,7 +1711,7 @@
     },
     {
      "md": 13,
-     "index": 117.2,
+     "index": 117.3,
      "pts": 22,
      "rank": 4
     }
@@ -1719,8 +1721,8 @@
    "name": "Lens",
    "short": "LEN",
    "color": "#E8A317",
-   "att": 0.175,
-   "def": 0.005,
+   "att": 0.174,
+   "def": 0.004,
    "played": 13,
    "w": 5,
    "d": 2,
@@ -1735,7 +1737,7 @@
     "V",
     "D"
    ],
-   "rank": 10,
+   "rank": 11,
    "history": [
     {
      "md": 0,
@@ -1819,7 +1821,7 @@
      "md": 13,
      "index": 118.5,
      "pts": 17,
-     "rank": 10
+     "rank": 11
     }
    ]
   },
@@ -1827,23 +1829,23 @@
    "name": "Rennes",
    "short": "REN",
    "color": "#A3161B",
-   "att": 0.25,
-   "def": 0.186,
-   "played": 12,
-   "w": 5,
+   "att": 0.303,
+   "def": 0.204,
+   "played": 13,
+   "w": 6,
    "d": 2,
    "l": 5,
-   "gf": 24,
-   "ga": 25,
-   "pts": 17,
+   "gf": 28,
+   "ga": 28,
+   "pts": 20,
    "form": [
-    "V",
     "D",
     "D",
     "N",
-    "D"
+    "D",
+    "V"
    ],
-   "rank": 12,
+   "rank": 9,
    "history": [
     {
      "md": 0,
@@ -1925,9 +1927,9 @@
     },
     {
      "md": 13,
-     "index": 106.6,
-     "pts": 17,
-     "rank": 12
+     "index": 110.5,
+     "pts": 20,
+     "rank": 9
     }
    ]
   },
@@ -1935,8 +1937,8 @@
    "name": "Nice",
    "short": "NIC",
    "color": "#B01E23",
-   "att": 0.071,
-   "def": 0.029,
+   "att": 0.066,
+   "def": 0.023,
    "played": 12,
    "w": 6,
    "d": 2,
@@ -2043,8 +2045,8 @@
    "name": "Strasbourg",
    "short": "STR",
    "color": "#1C5DA8",
-   "att": 0.151,
-   "def": 0.119,
+   "att": 0.144,
+   "def": 0.112,
    "played": 13,
    "w": 4,
    "d": 1,
@@ -2151,21 +2153,21 @@
    "name": "Brest",
    "short": "BRE",
    "color": "#D7263D",
-   "att": 0.05,
-   "def": -0.123,
-   "played": 12,
+   "att": 0.071,
+   "def": -0.055,
+   "played": 13,
    "w": 6,
    "d": 3,
-   "l": 3,
-   "gf": 20,
-   "ga": 12,
+   "l": 4,
+   "gf": 23,
+   "ga": 16,
    "pts": 21,
    "form": [
-    "D",
     "V",
     "V",
     "V",
-    "V"
+    "V",
+    "D"
    ],
    "rank": 6,
    "history": [
@@ -2249,7 +2251,7 @@
     },
     {
      "md": 13,
-     "index": 118.8,
+     "index": 113.4,
      "pts": 21,
      "rank": 6
     }
@@ -2259,8 +2261,8 @@
    "name": "Toulouse",
    "short": "TOU",
    "color": "#5B2C83",
-   "att": -0.003,
-   "def": -0.038,
+   "att": -0.008,
+   "def": -0.044,
    "played": 13,
    "w": 4,
    "d": 5,
@@ -2275,7 +2277,7 @@
     "V",
     "D"
    ],
-   "rank": 11,
+   "rank": 12,
    "history": [
     {
      "md": 0,
@@ -2357,9 +2359,9 @@
     },
     {
      "md": 13,
-     "index": 103.5,
+     "index": 103.7,
      "pts": 17,
-     "rank": 11
+     "rank": 12
     }
    ]
   },
@@ -2367,8 +2369,8 @@
    "name": "Paris FC",
    "short": "PFC",
    "color": "#1D2A4D",
-   "att": 0.086,
-   "def": -0.28,
+   "att": 0.08,
+   "def": -0.286,
    "played": 13,
    "w": 7,
    "d": 3,
@@ -2465,7 +2467,7 @@
     },
     {
      "md": 13,
-     "index": 144.2,
+     "index": 144.1,
      "pts": 24,
      "rank": 2
     }
@@ -2475,8 +2477,8 @@
    "name": "Lorient",
    "short": "LOR",
    "color": "#F07F1A",
-   "att": -0.214,
-   "def": -0.177,
+   "att": -0.22,
+   "def": -0.183,
    "played": 13,
    "w": 5,
    "d": 4,
@@ -2491,7 +2493,7 @@
     "D",
     "V"
    ],
-   "rank": 9,
+   "rank": 10,
    "history": [
     {
      "md": 0,
@@ -2575,7 +2577,7 @@
      "md": 13,
      "index": 96.3,
      "pts": 19,
-     "rank": 9
+     "rank": 10
     }
    ]
   },
@@ -2583,8 +2585,8 @@
    "name": "Angers",
    "short": "ANG",
    "color": "#2B2B2B",
-   "att": -0.285,
-   "def": 0.294,
+   "att": -0.29,
+   "def": 0.288,
    "played": 13,
    "w": 2,
    "d": 2,
@@ -2681,7 +2683,7 @@
     },
     {
      "md": 13,
-     "index": 56.0,
+     "index": 56.1,
      "pts": 8,
      "rank": 17
     }
@@ -2691,8 +2693,8 @@
    "name": "Auxerre",
    "short": "AUX",
    "color": "#2563A6",
-   "att": -0.133,
-   "def": 0.114,
+   "att": -0.138,
+   "def": 0.108,
    "played": 13,
    "w": 3,
    "d": 3,
@@ -2789,7 +2791,7 @@
     },
     {
      "md": 13,
-     "index": 78.1,
+     "index": 78.2,
      "pts": 12,
      "rank": 15
     }
@@ -2799,8 +2801,8 @@
    "name": "Le Havre",
    "short": "HAV",
    "color": "#3F7CC0",
-   "att": -0.167,
-   "def": 0.223,
+   "att": -0.17,
+   "def": 0.22,
    "played": 13,
    "w": 1,
    "d": 2,
@@ -2907,8 +2909,8 @@
    "name": "Le Mans",
    "short": "LMA",
    "color": "#C8102E",
-   "att": -0.036,
-   "def": 0.052,
+   "att": -0.04,
+   "def": 0.047,
    "played": 13,
    "w": 3,
    "d": 6,
@@ -3005,7 +3007,7 @@
     },
     {
      "md": 13,
-     "index": 91.6,
+     "index": 91.7,
      "pts": 15,
      "rank": 13
     }
@@ -3015,8 +3017,8 @@
    "name": "Troyes",
    "short": "TRO",
    "color": "#1F5FA8",
-   "att": -0.188,
-   "def": 0.075,
+   "att": -0.189,
+   "def": 0.074,
    "played": 12,
    "w": 3,
    "d": 2,
@@ -11637,6 +11639,133 @@
   },
   {
    "md": 13,
+   "date": "2026-12-06",
+   "time": "17:15",
+   "home": "REN",
+   "away": "BRE",
+   "odds": [
+    2.0,
+    3.61,
+    3.41
+   ],
+   "src": "https://onefootball.com/fr/match/2688757",
+   "hg": 4,
+   "ag": 3,
+   "htH": 2,
+   "htA": 1,
+   "sotH": 8,
+   "sotA": 3,
+   "xgH": 2.48,
+   "xgA": 0.93,
+   "redH": null,
+   "redA": null,
+   "goals": [
+    [
+     "A",
+     23
+    ],
+    [
+     "H",
+     34
+    ],
+    [
+     "H",
+     37
+    ],
+    [
+     "H",
+     72
+    ],
+    [
+     "A",
+     78
+    ],
+    [
+     "H",
+     93
+    ],
+    [
+     "A",
+     97
+    ]
+   ],
+   "htSource": "espn",
+   "scorers": [
+    {
+     "side": "away",
+     "player": "Giovani Versini",
+     "kind": "but",
+     "min": 23,
+     "half": 1
+    },
+    {
+     "side": "home",
+     "player": "Estéban Lepaul",
+     "kind": "but",
+     "min": 34,
+     "half": 1
+    },
+    {
+     "side": "home",
+     "player": "Eliezer Mayenda",
+     "kind": "but",
+     "min": 37,
+     "half": 1
+    },
+    {
+     "side": "home",
+     "player": "Estéban Lepaul",
+     "kind": "but",
+     "min": 72,
+     "half": 2
+    },
+    {
+     "side": "away",
+     "player": "Ludovic Ajorque",
+     "kind": "but",
+     "min": 78,
+     "half": 2
+    },
+    {
+     "side": "home",
+     "player": "Arnaud Nordin",
+     "kind": "but",
+     "min": 93,
+     "half": 2
+    },
+    {
+     "side": "away",
+     "player": "Gautier Lloris",
+     "kind": "but",
+     "min": 97,
+     "half": 2
+    }
+   ],
+   "pred": {
+    "lh": 1.752,
+    "la": 1.578,
+    "p": [
+     0.422,
+     0.228,
+     0.349
+    ],
+    "over25": 0.647,
+    "btts": 0.656
+   },
+   "published": {
+    "p": [
+     0.411,
+     0.228,
+     0.361
+    ],
+    "at": "2026-12-06T15:45+00:00",
+    "levers": [],
+    "lh": 1.737,
+    "la": 1.617
+   }
+  },
+  {
+   "md": 13,
    "date": "2026-12-05",
    "time": "20:45",
    "home": "STR",
@@ -11939,8 +12068,8 @@
      ]
     }
    },
-   "lh": 1.157,
-   "la": 1.371,
+   "lh": 1.159,
+   "la": 1.366,
    "trend": [
     {
      "md": 0,
@@ -12049,9 +12178,9 @@
     {
      "md": 13,
      "p": [
-      0.316,
-      0.266,
-      0.417
+      0.318,
+      0.267,
+      0.416
      ]
     }
    ],
@@ -12074,300 +12203,6 @@
      "home": 0.18
     },
     "frozen": true
-   }
-  },
-  {
-   "md": 13,
-   "date": "2026-12-06",
-   "time": "17:15",
-   "home": "REN",
-   "away": "BRE",
-   "odds": [
-    2.0,
-    3.61,
-    3.41
-   ],
-   "src": "https://onefootball.com/fr/match/2688757",
-   "ctx": {
-    "known": true,
-    "absH": [],
-    "absA": [],
-    "europeH": false,
-    "europeA": false,
-    "weather": "beau",
-    "press": {
-     "H": {
-      "absences": [
-       {
-        "title": "Stade Rennais - Trois retours et quatre absents dans le groupe rennais pour le derby face au Stade Brestois",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/stade-rennais-trois-retours-et-quatre-absents-dans-le-groupe-rennais-pour-le-derby-face-au-stade-brestois-43907894",
-        "time": "2026-12-06T10:59:00Z"
-       }
-      ],
-      "other": [
-       {
-        "title": "Ligue 1 - Stade Rennais - Stade Brestois : les compos officielles du derby breton",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ligue-1-stade-rennais-stade-brestois-les-compos-officielles-du-derby-breton-43909200",
-        "time": "2026-12-06T15:15:00Z"
-       },
-       {
-        "title": "Florian Maurice revient sur son départ de Rennes et le choix de Julien Stéphan",
-        "publisher": "Stade Rennais Online",
-        "url": "https://onefootball.com/fr/news/florian-maurice-revient-sur-son-depart-de-rennes-et-le-choix-de-julien-stephan-43908218",
-        "time": "2026-12-06T12:25:05Z"
-       },
-       {
-        "title": "Stade rennais - Brest : le groupe rennais, première pour Bopaka",
-        "publisher": "Stade Rennais Online",
-        "url": "https://onefootball.com/fr/news/stade-rennais-brest-le-groupe-rennais-premiere-pour-bopaka-43908193",
-        "time": "2026-12-06T12:15:06Z"
-       }
-      ],
-      "scorer": {
-       "name": "Estéban Lepaul",
-       "goals": 9
-      },
-      "scorerOut": null
-     },
-     "A": {
-      "absences": [],
-      "other": [
-       {
-        "title": "Stade Brestois - Un retour confirmé dans le groupe brestois pour le derby face au Stade Rennais",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/stade-brestois-un-retour-confirme-dans-le-groupe-brestois-pour-le-derby-face-au-stade-rennais-43907693",
-        "time": "2026-12-06T10:23:00Z"
-       },
-       {
-        "title": "Pierre Ménès : « Ce n’est pas la faute de Brest, c’est la faute des grands clubs »",
-        "publisher": "ConsultantsFoot",
-        "url": "https://onefootball.com/fr/news/pierre-menes-ce-nest-pas-la-faute-de-brest-cest-la-faute-des-grands-clubs-43904993",
-        "time": "2026-12-05T19:00:56Z"
-       },
-       {
-        "title": "Stade Brestois : Christophe Le Roux dévoile les secrets d’un mercato réussi",
-        "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/stade-brestois-christophe-le-roux-devoile-les-secrets-dun-mercato-reussi-43899017",
-        "time": "2026-12-04T19:30:50Z"
-       }
-      ],
-      "scorer": {
-       "name": "Ludovic Ajorque",
-       "goals": 5
-      },
-      "scorerOut": null
-     }
-    },
-    "meteo": {
-     "kind": "beau",
-     "stadium": "Roazhon Park",
-     "roof": false,
-     "daysBefore": 0,
-     "temp": 6,
-     "desc": "couvert",
-     "code": 3,
-     "rain": 0,
-     "rainMax": 0,
-     "gust": 17,
-     "pRain": 0.0,
-     "pWind": 0.0,
-     "members": 51,
-     "confidence": 99,
-     "confidenceLabel": "forte",
-     "sources": [
-      "ECMWF (51 scénarios)",
-      "Météo-France"
-     ],
-     "updated": "2026-12-06T15:44+00:00",
-     "history": [
-      {
-       "day": "2026-11-29",
-       "daysBefore": 7,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 4,
-       "conf": 57
-      },
-      {
-       "day": "2026-11-30",
-       "daysBefore": 6,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 6,
-       "conf": 63
-      },
-      {
-       "day": "2026-12-02",
-       "daysBefore": 4,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 6,
-       "conf": 73
-      },
-      {
-       "day": "2026-12-03",
-       "daysBefore": 3,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 6,
-       "conf": 81
-      },
-      {
-       "day": "2026-12-05",
-       "daysBefore": 1,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 6,
-       "conf": 98
-      },
-      {
-       "day": "2026-12-06",
-       "daysBefore": 0,
-       "pRain": 0.0,
-       "pWind": 0.0,
-       "temp": 6,
-       "conf": 99
-      }
-     ]
-    }
-   },
-   "lh": 1.737,
-   "la": 1.617,
-   "trend": [
-    {
-     "md": 0,
-     "p": [
-      0.548,
-      0.218,
-      0.234
-     ]
-    },
-    {
-     "md": 1,
-     "p": [
-      0.538,
-      0.217,
-      0.245
-     ]
-    },
-    {
-     "md": 2,
-     "p": [
-      0.541,
-      0.212,
-      0.248
-     ]
-    },
-    {
-     "md": 3,
-     "p": [
-      0.507,
-      0.216,
-      0.277
-     ]
-    },
-    {
-     "md": 4,
-     "p": [
-      0.52,
-      0.22,
-      0.26
-     ]
-    },
-    {
-     "md": 5,
-     "p": [
-      0.501,
-      0.223,
-      0.275
-     ]
-    },
-    {
-     "md": 6,
-     "p": [
-      0.508,
-      0.213,
-      0.279
-     ]
-    },
-    {
-     "md": 7,
-     "p": [
-      0.486,
-      0.213,
-      0.301
-     ]
-    },
-    {
-     "md": 8,
-     "p": [
-      0.516,
-      0.21,
-      0.274
-     ]
-    },
-    {
-     "md": 9,
-     "p": [
-      0.475,
-      0.213,
-      0.312
-     ]
-    },
-    {
-     "md": 10,
-     "p": [
-      0.432,
-      0.219,
-      0.348
-     ]
-    },
-    {
-     "md": 11,
-     "p": [
-      0.422,
-      0.228,
-      0.35
-     ]
-    },
-    {
-     "md": 12,
-     "p": [
-      0.422,
-      0.228,
-      0.349
-     ]
-    },
-    {
-     "md": 13,
-     "p": [
-      0.411,
-      0.228,
-      0.361
-     ]
-    }
-   ],
-   "published": {
-    "lh": 1.737,
-    "la": 1.617,
-    "p": [
-     0.411,
-     0.228,
-     0.361
-    ],
-    "over25": 0.651,
-    "levers": [],
-    "at": "2026-12-06T15:45+00:00",
-    "firstAt": "2026-11-27T01:05+00:00",
-    "dataAt": "2026-12-06T15:42+00:00",
-    "changes": 1,
-    "model": {
-     "version": "2b63093",
-     "mu": 0.245,
-     "home": 0.18
-    }
    }
   },
   {
@@ -12528,8 +12363,8 @@
      ]
     }
    },
-   "lh": 1.873,
-   "la": 1.441,
+   "lh": 1.872,
+   "la": 1.429,
    "trend": [
     {
      "md": 0,
@@ -12638,30 +12473,30 @@
     {
      "md": 13,
      "p": [
-      0.478,
-      0.224,
-      0.298
+      0.48,
+      0.225,
+      0.295
      ]
     }
    ],
    "published": {
-    "lh": 1.873,
-    "la": 1.441,
+    "lh": 1.872,
+    "la": 1.429,
     "p": [
-     0.478,
-     0.224,
-     0.298
+     0.48,
+     0.225,
+     0.295
     ],
-    "over25": 0.643,
+    "over25": 0.641,
     "levers": [],
-    "at": "2026-12-06T15:45+00:00",
+    "at": "2026-12-06T19:09+00:00",
     "firstAt": "2026-11-27T01:05+00:00",
-    "dataAt": "2026-12-06T15:42+00:00",
+    "dataAt": "2026-12-06T19:08+00:00",
     "changes": 3,
     "model": {
-     "version": "2b63093",
-     "mu": 0.245,
-     "home": 0.18
+     "version": "7cd934f",
+     "mu": 0.248,
+     "home": 0.185
     }
    }
   },
@@ -12775,8 +12610,8 @@
      ]
     }
    },
-   "lh": 1.29,
-   "la": 1.428,
+   "lh": 1.285,
+   "la": 1.416,
    "trend": [
     {
      "md": 0,
@@ -12885,30 +12720,30 @@
     {
      "md": 13,
      "p": [
-      0.34,
-      0.257,
-      0.403
+      0.341,
+      0.258,
+      0.401
      ]
     }
    ],
    "published": {
-    "lh": 1.29,
-    "la": 1.428,
+    "lh": 1.285,
+    "la": 1.416,
     "p": [
-     0.34,
-     0.256,
-     0.403
+     0.341,
+     0.257,
+     0.401
     ],
-    "over25": 0.511,
+    "over25": 0.507,
     "levers": [],
-    "at": "2026-12-06T15:45+00:00",
+    "at": "2026-12-06T19:09+00:00",
     "firstAt": "2026-12-02T02:41+00:00",
-    "dataAt": "2026-12-06T15:42+00:00",
+    "dataAt": "2026-12-06T19:08+00:00",
     "changes": 2,
     "model": {
-     "version": "2b63093",
-     "mu": 0.245,
-     "home": 0.18
+     "version": "7cd934f",
+     "mu": 0.248,
+     "home": 0.185
     }
    }
   },
@@ -13028,8 +12863,8 @@
      ]
     }
    },
-   "lh": 1.728,
-   "la": 1.047,
+   "lh": 1.723,
+   "la": 1.038,
    "trend": [
     {
      "md": 0,
@@ -13138,32 +12973,32 @@
     {
      "md": 13,
      "p": [
-      0.533,
+      0.534,
       0.238,
-      0.229
+      0.228
      ]
     }
    ],
    "published": {
-    "lh": 1.842,
-    "la": 0.996,
+    "lh": 1.837,
+    "la": 0.987,
     "p": [
-     0.572,
+     0.573,
      0.227,
-     0.201
+     0.2
     ],
-    "over25": 0.539,
+    "over25": 0.536,
     "levers": [
      "eurH"
     ],
-    "at": "2026-12-06T15:45+00:00",
+    "at": "2026-12-06T19:09+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-06T15:42+00:00",
+    "dataAt": "2026-12-06T19:08+00:00",
     "changes": 2,
     "model": {
-     "version": "2b63093",
-     "mu": 0.245,
-     "home": 0.18
+     "version": "7cd934f",
+     "mu": 0.248,
+     "home": 0.185
     }
    }
   },
@@ -13242,8 +13077,8 @@
      ]
     }
    },
-   "lh": 1.296,
-   "la": 1.993,
+   "lh": 1.29,
+   "la": 1.973,
    "trend": [
     {
      "md": 0,
@@ -13352,30 +13187,30 @@
     {
      "md": 13,
      "p": [
-      0.247,
-      0.217,
-      0.536
+      0.249,
+      0.218,
+      0.533
      ]
     }
    ],
    "published": {
-    "lh": 1.296,
-    "la": 1.993,
+    "lh": 1.29,
+    "la": 1.973,
     "p": [
-     0.247,
-     0.217,
-     0.536
+     0.249,
+     0.218,
+     0.533
     ],
-    "over25": 0.638,
+    "over25": 0.633,
     "levers": [],
-    "at": "2026-12-06T15:45+00:00",
+    "at": "2026-12-06T19:09+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-06T15:42+00:00",
+    "dataAt": "2026-12-06T19:08+00:00",
     "changes": 2,
     "model": {
-     "version": "2b63093",
-     "mu": 0.245,
-     "home": 0.18
+     "version": "7cd934f",
+     "mu": 0.248,
+     "home": 0.185
     }
    }
   },
@@ -13397,29 +13232,10 @@
     "press": {
      "H": {
       "absences": [],
-      "other": [
-       {
-        "title": "Stade Brestois - Un retour confirmé dans le groupe brestois pour le derby face au Stade Rennais",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/stade-brestois-un-retour-confirme-dans-le-groupe-brestois-pour-le-derby-face-au-stade-rennais-43907693",
-        "time": "2026-12-06T10:23:00Z"
-       },
-       {
-        "title": "Pierre Ménès : « Ce n’est pas la faute de Brest, c’est la faute des grands clubs »",
-        "publisher": "ConsultantsFoot",
-        "url": "https://onefootball.com/fr/news/pierre-menes-ce-nest-pas-la-faute-de-brest-cest-la-faute-des-grands-clubs-43904993",
-        "time": "2026-12-05T19:00:56Z"
-       },
-       {
-        "title": "Stade Brestois : Christophe Le Roux dévoile les secrets d’un mercato réussi",
-        "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/stade-brestois-christophe-le-roux-devoile-les-secrets-dun-mercato-reussi-43899017",
-        "time": "2026-12-04T19:30:50Z"
-       }
-      ],
+      "other": [],
       "scorer": {
        "name": "Ludovic Ajorque",
-       "goals": 5
+       "goals": 6
       },
       "scorerOut": null
      },
@@ -13493,8 +13309,8 @@
      ]
     }
    },
-   "lh": 1.733,
-   "la": 0.936,
+   "lh": 1.783,
+   "la": 1.004,
    "trend": [
     {
      "md": 0,
@@ -13603,30 +13419,30 @@
     {
      "md": 13,
      "p": [
-      0.561,
-      0.237,
-      0.202
+      0.556,
+      0.232,
+      0.211
      ]
     }
    ],
    "published": {
-    "lh": 1.733,
-    "la": 0.936,
+    "lh": 1.783,
+    "la": 1.004,
     "p": [
-     0.561,
-     0.236,
-     0.202
+     0.557,
+     0.232,
+     0.211
     ],
-    "over25": 0.499,
+    "over25": 0.527,
     "levers": [],
-    "at": "2026-12-06T15:45+00:00",
+    "at": "2026-12-06T19:09+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-06T15:42+00:00",
+    "dataAt": "2026-12-06T19:08+00:00",
     "changes": 1,
     "model": {
-     "version": "2b63093",
-     "mu": 0.245,
-     "home": 0.18
+     "version": "7cd934f",
+     "mu": 0.248,
+     "home": 0.185
     }
    }
   },
@@ -13725,8 +13541,8 @@
      ]
     }
    },
-   "lh": 1.364,
-   "la": 1.54,
+   "lh": 1.363,
+   "la": 1.534,
    "trend": [
     {
      "md": 0,
@@ -13835,30 +13651,30 @@
     {
      "md": 13,
      "p": [
-      0.337,
+      0.338,
       0.247,
-      0.416
+      0.415
      ]
     }
    ],
    "published": {
-    "lh": 1.364,
-    "la": 1.54,
+    "lh": 1.363,
+    "la": 1.534,
     "p": [
      0.338,
      0.247,
-     0.416
+     0.415
     ],
-    "over25": 0.555,
+    "over25": 0.553,
     "levers": [],
-    "at": "2026-12-06T15:45+00:00",
+    "at": "2026-12-06T19:09+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-06T15:42+00:00",
+    "dataAt": "2026-12-06T19:08+00:00",
     "changes": 2,
     "model": {
-     "version": "2b63093",
-     "mu": 0.245,
-     "home": 0.18
+     "version": "7cd934f",
+     "mu": 0.248,
+     "home": 0.185
     }
    }
   },
@@ -13983,8 +13799,8 @@
      ]
     }
    },
-   "lh": 1.651,
-   "la": 1.566,
+   "lh": 1.652,
+   "la": 1.559,
    "trend": [
     {
      "md": 0,
@@ -14093,32 +13909,32 @@
     {
      "md": 13,
      "p": [
-      0.401,
-      0.233,
-      0.365
+      0.403,
+      0.234,
+      0.363
      ]
     }
    ],
    "published": {
-    "lh": 1.57,
-    "la": 1.669,
+    "lh": 1.571,
+    "la": 1.662,
     "p": [
-     0.363,
-     0.232,
-     0.405
+     0.364,
+     0.233,
+     0.403
     ],
-    "over25": 0.628,
+    "over25": 0.627,
     "levers": [
      "eurA"
     ],
-    "at": "2026-12-06T15:45+00:00",
+    "at": "2026-12-06T19:09+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-06T15:42+00:00",
+    "dataAt": "2026-12-06T19:08+00:00",
     "changes": 2,
     "model": {
-     "version": "2b63093",
-     "mu": 0.245,
-     "home": 0.18
+     "version": "7cd934f",
+     "mu": 0.248,
+     "home": 0.185
     }
    }
   },
@@ -14229,8 +14045,8 @@
      ]
     }
    },
-   "lh": 0.965,
-   "la": 0.981,
+   "lh": 0.96,
+   "la": 0.972,
    "trend": [
     {
      "md": 0,
@@ -14340,31 +14156,31 @@
      "md": 13,
      "p": [
       0.339,
-      0.314,
-      0.347
+      0.315,
+      0.346
      ]
     }
    ],
    "published": {
-    "lh": 0.918,
-    "la": 1.046,
+    "lh": 0.913,
+    "la": 1.036,
     "p": [
      0.311,
-     0.311,
-     0.378
+     0.313,
+     0.376
     ],
-    "over25": 0.313,
+    "over25": 0.31,
     "levers": [
      "eurA"
     ],
-    "at": "2026-12-06T15:45+00:00",
+    "at": "2026-12-06T19:09+00:00",
     "firstAt": "2026-12-04T09:14+00:00",
-    "dataAt": "2026-12-06T15:42+00:00",
+    "dataAt": "2026-12-06T19:08+00:00",
     "changes": 2,
     "model": {
-     "version": "2b63093",
-     "mu": 0.245,
-     "home": 0.18
+     "version": "7cd934f",
+     "mu": 0.248,
+     "home": 0.185
     }
    }
   },
@@ -14385,37 +14201,11 @@
     "weather": "beau",
     "press": {
      "H": {
-      "absences": [
-       {
-        "title": "Stade Rennais - Trois retours et quatre absents dans le groupe rennais pour le derby face au Stade Brestois",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/stade-rennais-trois-retours-et-quatre-absents-dans-le-groupe-rennais-pour-le-derby-face-au-stade-brestois-43907894",
-        "time": "2026-12-06T10:59:00Z"
-       }
-      ],
-      "other": [
-       {
-        "title": "Ligue 1 - Stade Rennais - Stade Brestois : les compos officielles du derby breton",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ligue-1-stade-rennais-stade-brestois-les-compos-officielles-du-derby-breton-43909200",
-        "time": "2026-12-06T15:15:00Z"
-       },
-       {
-        "title": "Florian Maurice revient sur son départ de Rennes et le choix de Julien Stéphan",
-        "publisher": "Stade Rennais Online",
-        "url": "https://onefootball.com/fr/news/florian-maurice-revient-sur-son-depart-de-rennes-et-le-choix-de-julien-stephan-43908218",
-        "time": "2026-12-06T12:25:05Z"
-       },
-       {
-        "title": "Stade rennais - Brest : le groupe rennais, première pour Bopaka",
-        "publisher": "Stade Rennais Online",
-        "url": "https://onefootball.com/fr/news/stade-rennais-brest-le-groupe-rennais-premiere-pour-bopaka-43908193",
-        "time": "2026-12-06T12:15:06Z"
-       }
-      ],
+      "absences": [],
+      "other": [],
       "scorer": {
        "name": "Estéban Lepaul",
-       "goals": 9
+       "goals": 11
       },
       "scorerOut": null
      },
@@ -14495,8 +14285,8 @@
      ]
     }
    },
-   "lh": 1.822,
-   "la": 1.622,
+   "lh": 1.935,
+   "la": 1.656,
    "trend": [
     {
      "md": 0,
@@ -14605,33 +14395,33 @@
     {
      "md": 13,
      "p": [
-      0.429,
-      0.224,
-      0.347
+      0.448,
+      0.218,
+      0.335
      ]
     }
    ],
    "published": {
-    "lh": 1.847,
-    "la": 1.644,
+    "lh": 1.962,
+    "la": 1.679,
     "p": [
-     0.431,
-     0.222,
-     0.347
+     0.449,
+     0.216,
+     0.335
     ],
-    "over25": 0.678,
+    "over25": 0.704,
     "levers": [
      "eurH",
      "eurA"
     ],
-    "at": "2026-12-06T15:45+00:00",
+    "at": "2026-12-06T19:09+00:00",
     "firstAt": "2026-12-04T09:14+00:00",
-    "dataAt": "2026-12-06T15:42+00:00",
-    "changes": 1,
+    "dataAt": "2026-12-06T19:08+00:00",
+    "changes": 2,
     "model": {
-     "version": "2b63093",
-     "mu": 0.245,
-     "home": 0.18
+     "version": "7cd934f",
+     "mu": 0.248,
+     "home": 0.185
     }
    }
   },
@@ -14755,8 +14545,8 @@
      ]
     }
    },
-   "lh": 1.6,
-   "la": 1.388,
+   "lh": 1.594,
+   "la": 1.379,
    "trend": [
     {
      "md": 0,
@@ -14866,32 +14656,32 @@
      "md": 13,
      "p": [
       0.426,
-      0.242,
-      0.332
+      0.243,
+      0.331
      ]
     }
    ],
    "published": {
-    "lh": 1.622,
-    "la": 1.407,
+    "lh": 1.616,
+    "la": 1.398,
     "p": [
      0.427,
-     0.24,
-     0.333
+     0.241,
+     0.332
     ],
-    "over25": 0.583,
+    "over25": 0.58,
     "levers": [
      "eurH",
      "eurA"
     ],
-    "at": "2026-12-06T15:45+00:00",
+    "at": "2026-12-06T19:09+00:00",
     "firstAt": "2026-12-04T09:14+00:00",
-    "dataAt": "2026-12-06T15:42+00:00",
+    "dataAt": "2026-12-06T19:08+00:00",
     "changes": 1,
     "model": {
-     "version": "2b63093",
-     "mu": 0.245,
-     "home": 0.18
+     "version": "7cd934f",
+     "mu": 0.248,
+     "home": 0.185
     }
    }
   }

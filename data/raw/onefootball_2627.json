@@ -9568,17 +9568,84 @@
    "id": 2688757,
    "competition": "Ligue 1",
    "kickoff": "2026-12-06T16:15:00Z",
-   "status": "",
-   "period": 1,
+   "status": "Fin du match",
+   "period": 11,
    "home": "Stade Rennais",
    "away": "Stade Brestois",
    "homeLink": "/fr/equipe/stade-rennais-264",
    "awayLink": "/fr/equipe/stade-brestois-254",
-   "hg": null,
-   "ag": null,
-   "goals": [],
+   "hg": 4,
+   "ag": 3,
+   "goals": [
+    {
+     "side": "away",
+     "min": 23,
+     "half": 1,
+     "kind": "but",
+     "player": "Giovani Versini"
+    },
+    {
+     "side": "home",
+     "min": 34,
+     "half": 1,
+     "kind": "but",
+     "player": "Estéban Lepaul"
+    },
+    {
+     "side": "home",
+     "min": 37,
+     "half": 1,
+     "kind": "but",
+     "player": "Eliezer Mayenda"
+    },
+    {
+     "side": "home",
+     "min": 72,
+     "half": 2,
+     "kind": "but",
+     "player": "Estéban Lepaul"
+    },
+    {
+     "side": "away",
+     "min": 78,
+     "half": 2,
+     "kind": "but",
+     "player": "Ludovic Ajorque"
+    },
+    {
+     "side": "home",
+     "min": 93,
+     "half": 2,
+     "kind": "but",
+     "player": "Arnaud Nordin"
+    },
+    {
+     "side": "away",
+     "min": 97,
+     "half": 2,
+     "kind": "but",
+     "player": "Gautier Lloris"
+    }
+   ],
    "reds": [],
-   "stats": {},
+   "stats": {
+    "Possession": [
+     66,
+     34
+    ],
+    "Tirs": [
+     18,
+     11
+    ],
+    "Tirs cadrés": [
+     8,
+     3
+    ],
+    "Duels gagnés": [
+     51,
+     49
+    ]
+   },
    "starters": {
     "home": [
      "Boulaye Dia",
@@ -12284,7 +12351,7 @@
   ]
  },
  "backfilled": true,
- "fetchedAt": "2026-12-06T15:42+00:00",
+ "fetchedAt": "2026-12-06T19:08+00:00",
  "schedule": {
   "AJ Auxerre": [
    {
