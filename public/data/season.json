@@ -6,8 +6,8 @@
   "lastResult": "2026-12-06",
   "lastMatchday": 13,
   "nextMatchday": 14,
-  "fetchedAt": "2026-12-08T06:03+00:00",
-  "generatedAt": "2026-12-08T06:03+00:00",
+  "fetchedAt": "2026-12-08T18:31+00:00",
+  "generatedAt": "2026-12-08T18:36+00:00",
   "checks": {
    "compared": 117,
    "agree": 117,
@@ -19,11 +19,11 @@
     "id": "onefootball",
     "label": "OneFootball (matchs, compos, presse)",
     "status": "ok",
-    "lastOk": "2026-12-07T19:38+00:00",
-    "lastAttempt": "2026-12-07T19:38+00:00",
+    "lastOk": "2026-12-08T18:31+00:00",
+    "lastAttempt": "2026-12-08T18:31+00:00",
     "error": null,
     "failures": 0,
-    "count": 185
+    "count": 186
    },
    {
     "id": "onefootball_quick",
@@ -39,8 +39,8 @@
     "id": "espn",
     "label": "ESPN (scores à la pause)",
     "status": "ok",
-    "lastOk": "2026-12-08T06:03+00:00",
-    "lastAttempt": "2026-12-08T06:03+00:00",
+    "lastOk": "2026-12-08T18:33+00:00",
+    "lastAttempt": "2026-12-08T18:33+00:00",
     "error": null,
     "failures": 0,
     "count": 117
@@ -49,8 +49,8 @@
     "id": "weather",
     "label": "Prévisions météo (Open-Meteo)",
     "status": "ok",
-    "lastOk": "2026-12-07T19:40+00:00",
-    "lastAttempt": "2026-12-07T19:40+00:00",
+    "lastOk": "2026-12-08T18:33+00:00",
+    "lastAttempt": "2026-12-08T18:33+00:00",
     "error": null,
     "failures": 0,
     "count": 18
@@ -59,18 +59,18 @@
     "id": "footballdata",
     "label": "football-data.co.uk (cotes)",
     "status": "ok",
-    "lastOk": "2026-12-07T19:41+00:00",
-    "lastAttempt": "2026-12-07T19:41+00:00",
+    "lastOk": "2026-12-08T18:35+00:00",
+    "lastAttempt": "2026-12-08T18:35+00:00",
     "error": null,
     "failures": 0,
-    "count": 108
+    "count": 117
    },
    {
     "id": "history",
     "label": "Historique (ESPN, archives météo)",
     "status": "ok",
-    "lastOk": "2026-12-07T19:41+00:00",
-    "lastAttempt": "2026-12-07T19:41+00:00",
+    "lastOk": "2026-12-08T18:35+00:00",
+    "lastAttempt": "2026-12-08T18:35+00:00",
     "error": null,
     "failures": 0,
     "count": 1255
@@ -811,7 +811,7 @@
    "notInCommon": 0
   },
   "linked": 1035,
-  "generatedAt": "2026-12-07T19:41+00:00",
+  "generatedAt": "2026-12-08T18:35+00:00",
   "levers": {
    "buteur": {
     "n": 341,
@@ -819,10 +819,10 @@
     "nTest": 326,
     "own": 1.007,
     "other": 1.0,
-    "sd": 0.057,
+    "sd": 0.037,
     "ci": [
-     0.916,
-     1.106
+     0.948,
+     1.069
     ],
     "hypothesis": {
      "own": 0.86,
@@ -844,10 +844,10 @@
     "nTest": 218,
     "own": 1.066,
     "other": 0.951,
-    "sd": 0.051,
+    "sd": 0.046,
     "ci": [
-     0.98,
-     1.16
+     0.988,
+     1.15
     ],
     "hypothesis": {
      "own": 0.95,
@@ -11399,7 +11399,7 @@
      10
     ]
    ],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [
     {
      "side": "away",
@@ -11464,7 +11464,7 @@
      67
     ]
    ],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [
     {
      "side": "away",
@@ -11532,7 +11532,7 @@
      94
     ]
    ],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [
     {
      "side": "home",
@@ -11601,7 +11601,7 @@
      89
     ]
    ],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [
     {
      "side": "away",
@@ -11671,7 +11671,7 @@
    "redH": null,
    "redA": null,
    "goals": [],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [],
    "pred": {
     "lh": 1.914,
@@ -11748,7 +11748,7 @@
      97
     ]
    ],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [
     {
      "side": "away",
@@ -11855,7 +11855,7 @@
      58
     ]
    ],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [
     {
      "side": "away",
@@ -11927,7 +11927,7 @@
      30
     ]
    ],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [
     {
      "side": "away",
@@ -12003,7 +12003,7 @@
      71
     ]
    ],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [
     {
      "side": "away",
@@ -12072,16 +12072,22 @@
       "absences": [],
       "other": [
        {
-        "title": "AJ Auxerre : Will Still tente de relancer Arthur Piedfort",
+        "title": "AJ Auxerre : une excellente nouvelle pour Will Still",
         "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/aj-auxerre-will-still-tente-de-relancer-arthur-piedfort-43907102",
-        "time": "2026-12-06T08:00:49Z"
+        "url": "https://onefootball.com/fr/news/aj-auxerre-une-excellente-nouvelle-pour-will-still-43921158",
+        "time": "2026-12-08T13:30:14Z"
        },
        {
-        "title": "AJ Auxerre - La réaction satisfaite de Will Still après le nul de l'AJA face au LOSC",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/aj-auxerre-la-reaction-satisfaite-de-will-still-apres-le-nul-de-laja-face-au-losc-43905117",
-        "time": "2026-12-05T19:28:00Z"
+        "title": "AJ Auxerre : les nouvelles probabilités de maintien de l’AJA",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/aj-auxerre-les-nouvelles-probabilites-de-maintien-de-laja-43919974",
+        "time": "2026-12-08T10:00:42Z"
+       },
+       {
+        "title": "AJ Auxerre : un vrai talent fait parler de lui, l’AJA doit très rapidement le sécuriser",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/aj-auxerre-un-vrai-talent-fait-parler-de-lui-laja-doit-tres-rapidement-le-securiser-43918957",
+        "time": "2026-12-08T06:30:51Z"
        }
       ],
       "scorer": {
@@ -12117,23 +12123,23 @@
      "kind": "beau",
      "stadium": "Stade de l'Abbé-Deschamps",
      "roof": false,
-     "daysBefore": 4,
-     "temp": 8,
-     "desc": "couvert",
-     "code": 3,
+     "daysBefore": 3,
+     "temp": 4,
+     "desc": "partiellement nuageux",
+     "code": 2,
      "rain": 0,
-     "rainMax": 2.4,
-     "gust": 32,
-     "pRain": 0.02,
+     "rainMax": 1.0,
+     "gust": 18,
+     "pRain": 0.0,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 74,
+     "confidence": 82,
      "confidenceLabel": "forte",
      "sources": [
       "ECMWF (51 scénarios)",
-      "modèle mondial"
+      "Météo-France"
      ],
-     "updated": "2026-12-07T19:40+00:00",
+     "updated": "2026-12-08T18:33+00:00",
      "history": [
       {
        "day": "2026-12-04",
@@ -12166,6 +12172,14 @@
        "pWind": 0.0,
        "temp": 7,
        "conf": 74
+      },
+      {
+       "day": "2026-12-08",
+       "daysBefore": 3,
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 7,
+       "conf": 82
       }
      ]
     }
@@ -12296,12 +12310,12 @@
     ],
     "over25": 0.508,
     "levers": [],
-    "at": "2026-12-08T06:03+00:00",
+    "at": "2026-12-08T18:36+00:00",
     "firstAt": "2026-12-02T02:41+00:00",
-    "dataAt": "2026-12-08T06:03+00:00",
+    "dataAt": "2026-12-08T18:31+00:00",
     "changes": 2,
     "model": {
-     "version": "f7f972c",
+     "version": "df48c54",
      "mu": 0.245,
      "home": 0.186
     }
@@ -12327,22 +12341,22 @@
       "absences": [],
       "other": [
        {
-        "title": "PSG – La vidéo des meilleurs moments de Hakimi en 2026",
+        "title": "Streaming Aston Villa/PSG : Où et comment voir le match ?",
         "publisher": "Parisfans.fr",
-        "url": "https://onefootball.com/fr/news/psg-la-video-des-meilleurs-moments-de-hakimi-en-2026-43916957",
-        "time": "2026-12-07T19:00:39Z"
+        "url": "https://onefootball.com/fr/news/streaming-aston-villapsg-ou-et-comment-voir-le-match-43922630",
+        "time": "2026-12-08T17:00:16Z"
        },
        {
-        "title": "PSG - Nuno Mendes est déjà sous le charme de cette recrue estivale !",
+        "title": "Le PSG arrache un nul précieux à Aston Villa en Youth League !",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/le-psg-arrache-un-nul-precieux-a-aston-villa-en-youth-league-43922116",
+        "time": "2026-12-08T16:03:00Z"
+       },
+       {
+        "title": "Mercato PSG - L'entraîneur de l'Athletic Bilbao refroidit le PSG dans le dossier Nico Williams !",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/psg-nuno-mendes-est-deja-sous-le-charme-de-cette-recrue-estivale-43916751",
-        "time": "2026-12-07T18:24:00Z"
-       },
-       {
-        "title": "Nuno Mendes fixe la barre très haut avant le retour du PSG à Villa Park",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/nuno-mendes-fixe-la-barre-tres-haut-avant-le-retour-du-psg-a-villa-park-43916645",
-        "time": "2026-12-07T18:01:06Z"
+        "url": "https://onefootball.com/fr/news/mercato-psg-lentraineur-de-lathletic-bilbao-refroidit-le-psg-dans-le-dossier-nico-williams-43922034",
+        "time": "2026-12-08T15:50:00Z"
        }
       ],
       "scorer": {
@@ -12352,7 +12366,14 @@
       "scorerOut": null
      },
      "A": {
-      "absences": [],
+      "absences": [
+       {
+        "title": "Paris FC - Un cadre du PFC est très incertain pour le derby face au PSG",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/paris-fc-un-cadre-du-pfc-est-tres-incertain-pour-le-derby-face-au-psg-43921876",
+        "time": "2026-12-08T15:25:00Z"
+       }
+      ],
       "other": [
        {
         "title": "Paris FC – Le Mans : les Parisiens calent à Jean-Bouin",
@@ -12379,23 +12400,23 @@
      "kind": "beau",
      "stadium": "Parc des Princes",
      "roof": false,
-     "daysBefore": 5,
-     "temp": 10,
+     "daysBefore": 4,
+     "temp": 5,
      "desc": "couvert",
      "code": 3,
      "rain": 0,
-     "rainMax": 2.9,
+     "rainMax": 2.0,
      "gust": 27,
-     "pRain": 0.02,
+     "pRain": 0.08,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 69,
-     "confidenceLabel": "moyenne",
+     "confidence": 72,
+     "confidenceLabel": "forte",
      "sources": [
       "ECMWF (51 scénarios)",
-      "modèle mondial"
+      "Météo-France"
      ],
-     "updated": "2026-12-07T19:40+00:00",
+     "updated": "2026-12-08T18:33+00:00",
      "history": [
       {
        "day": "2026-12-05",
@@ -12420,6 +12441,14 @@
        "pWind": 0.0,
        "temp": 7,
        "conf": 69
+      },
+      {
+       "day": "2026-12-08",
+       "daysBefore": 4,
+       "pRain": 0.08,
+       "pWind": 0.0,
+       "temp": 8,
+       "conf": 72
       }
      ]
     }
@@ -12552,12 +12581,12 @@
     "levers": [
      "eurH"
     ],
-    "at": "2026-12-08T06:03+00:00",
+    "at": "2026-12-08T18:36+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-08T06:03+00:00",
+    "dataAt": "2026-12-08T18:31+00:00",
     "changes": 2,
     "model": {
-     "version": "f7f972c",
+     "version": "df48c54",
      "mu": 0.245,
      "home": 0.186
     }
@@ -12599,6 +12628,12 @@
       "absences": [],
       "other": [
        {
+        "title": "RC Strasbourg : le Racing peut-il descendre en Ligue 2 ?",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/rc-strasbourg-le-racing-peut-il-descendre-en-ligue-2-43917228",
+        "time": "2026-12-07T19:30:10Z"
+       },
+       {
         "title": "LE PSG LORGNE YASSINE, MAIS TROP TÔT ?",
         "publisher": "MAIK mit AI",
         "url": "https://onefootball.com/fr/news/le-psg-lorgne-yassine-mais-trop-tot-43914822",
@@ -12622,7 +12657,7 @@
      "kind": "beau",
      "stadium": "Stade Raymond-Kopa",
      "roof": false,
-     "daysBefore": 5,
+     "daysBefore": 4,
      "temp": 11,
      "desc": "couvert",
      "code": 3,
@@ -12632,13 +12667,13 @@
      "pRain": 0.0,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 68,
-     "confidenceLabel": "moyenne",
+     "confidence": 75,
+     "confidenceLabel": "forte",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-07T19:40+00:00",
+     "updated": "2026-12-08T18:33+00:00",
      "history": [
       {
        "day": "2026-12-06",
@@ -12655,6 +12690,14 @@
        "pWind": 0.0,
        "temp": 7,
        "conf": 68
+      },
+      {
+       "day": "2026-12-08",
+       "daysBefore": 4,
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 9,
+       "conf": 75
       }
      ]
     }
@@ -12785,12 +12828,12 @@
     ],
     "over25": 0.635,
     "levers": [],
-    "at": "2026-12-08T06:03+00:00",
+    "at": "2026-12-08T18:36+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-08T06:03+00:00",
+    "dataAt": "2026-12-08T18:31+00:00",
     "changes": 2,
     "model": {
-     "version": "f7f972c",
+     "version": "df48c54",
      "mu": 0.245,
      "home": 0.186
     }
@@ -12848,23 +12891,23 @@
      "kind": "beau",
      "stadium": "Stade Francis-Le Blé",
      "roof": false,
-     "daysBefore": 5,
-     "temp": 10,
-     "desc": "bruine légère",
-     "code": 51,
+     "daysBefore": 4,
+     "temp": 11,
+     "desc": "couvert",
+     "code": 3,
      "rain": 0,
-     "rainMax": 2.4,
+     "rainMax": 2.2,
      "gust": 20,
-     "pRain": 0.06,
+     "pRain": 0.08,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 65,
-     "confidenceLabel": "moyenne",
+     "confidence": 73,
+     "confidenceLabel": "forte",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-07T19:40+00:00",
+     "updated": "2026-12-08T18:33+00:00",
      "history": [
       {
        "day": "2026-12-05",
@@ -12889,6 +12932,14 @@
        "pWind": 0.0,
        "temp": 10,
        "conf": 65
+      },
+      {
+       "day": "2026-12-08",
+       "daysBefore": 4,
+       "pRain": 0.08,
+       "pWind": 0.0,
+       "temp": 11,
+       "conf": 73
       }
      ]
     }
@@ -13019,12 +13070,12 @@
     ],
     "over25": 0.537,
     "levers": [],
-    "at": "2026-12-08T06:03+00:00",
+    "at": "2026-12-08T18:36+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-08T06:03+00:00",
+    "dataAt": "2026-12-08T18:31+00:00",
     "changes": 1,
     "model": {
-     "version": "f7f972c",
+     "version": "df48c54",
      "mu": 0.245,
      "home": 0.186
     }
@@ -13050,16 +13101,22 @@
       "absences": [],
       "other": [
        {
+        "title": "DNCG : le Havre AC rétrogradé à titre conservatoire, feu vert pour six autres clubs",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/dncg-le-havre-ac-retrograde-a-titre-conservatoire-feu-vert-pour-six-autres-clubs-43923107",
+        "time": "2026-12-08T18:23:00Z"
+       },
+       {
+        "title": "Le Havre relégué par la DNCG à l'issue de la saison, la décision est tombée !",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/le-havre-relegue-par-la-dncg-a-lissue-de-la-saison-la-decision-est-tombee-43923079",
+        "time": "2026-12-08T18:20:00Z"
+       },
+       {
         "title": "Le paradoxe statistique du HAC !",
         "publisher": "Doyens",
         "url": "https://onefootball.com/fr/news/le-paradoxe-statistique-du-hac-43908108",
         "time": "2026-12-06T11:58:49Z"
-       },
-       {
-        "title": "Lens – Le Havre : Vincent Sasso offre au HAC sa première victoire",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/lens-le-havre-vincent-sasso-offre-au-hac-sa-premiere-victoire-43906062",
-        "time": "2026-12-05T22:37:27Z"
        }
       ],
       "scorer": {
@@ -13082,23 +13139,23 @@
      "kind": "beau",
      "stadium": "Stade Océane",
      "roof": false,
-     "daysBefore": 5,
+     "daysBefore": 4,
      "temp": 11,
      "desc": "couvert",
      "code": 3,
-     "rain": 0,
-     "rainMax": 3.9,
+     "rain": 0.2,
+     "rainMax": 6.3,
      "gust": 27,
-     "pRain": 0.06,
+     "pRain": 0.14,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 65,
+     "confidence": 66,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-07T19:40+00:00",
+     "updated": "2026-12-08T18:33+00:00",
      "history": [
       {
        "day": "2026-12-05",
@@ -13123,6 +13180,14 @@
        "pWind": 0.0,
        "temp": 7,
        "conf": 65
+      },
+      {
+       "day": "2026-12-08",
+       "daysBefore": 4,
+       "pRain": 0.14,
+       "pWind": 0.0,
+       "temp": 9,
+       "conf": 66
       }
      ]
     }
@@ -13253,12 +13318,12 @@
     ],
     "over25": 0.555,
     "levers": [],
-    "at": "2026-12-08T06:03+00:00",
+    "at": "2026-12-08T18:36+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-08T06:03+00:00",
+    "dataAt": "2026-12-08T18:31+00:00",
     "changes": 2,
     "model": {
-     "version": "f7f972c",
+     "version": "df48c54",
      "mu": 0.245,
      "home": 0.186
     }
@@ -13284,22 +13349,22 @@
       "absences": [],
       "other": [
        {
-        "title": "OGC Nice - Éric Ciotti sort du silence et condamne les propos racistes d'un salarié de l'OGC Nice",
+        "title": "OGC Nice - Laurent Abergel franchit une nouvelle étape dans sa rééducation",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ogc-nice-eric-ciotti-sort-du-silence-et-condamne-les-propos-racistes-dun-salarie-de-logc-nice-43913405",
-        "time": "2026-12-07T09:27:00Z"
+        "url": "https://onefootball.com/fr/news/ogc-nice-laurent-abergel-franchit-une-nouvelle-etape-dans-sa-reeducation-43922397",
+        "time": "2026-12-08T16:45:00Z"
        },
        {
-        "title": "OGC Nice - Nouvelles révélations choquantes sur les propos racistes tenus par le salarié de Nice",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ogc-nice-nouvelles-revelations-choquantes-sur-les-propos-racistes-tenus-par-le-salarie-de-nice-43913218",
-        "time": "2026-12-07T08:39:00Z"
+        "title": "Nice : après leur licenciement pour racisme, les deux anciens salariés condamnés à de la prison avec sursis",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/nice-apres-leur-licenciement-pour-racisme-les-deux-anciens-salaries-condamnes-a-de-la-prison-avec-sursis-43921626",
+        "time": "2026-12-08T14:59:00Z"
        },
        {
-        "title": "OGC Nice - Le nouveau craquage du commentateur de l'OGC Nice lors du match face à l'OM",
+        "title": "OGC Nice - Le club se sépare des deux auteurs de la vidéo raciste tournée au Vélodrome (officiel)",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ogc-nice-le-nouveau-craquage-du-commentateur-de-logc-nice-lors-du-match-face-a-lom-43913148",
-        "time": "2026-12-07T08:35:00Z"
+        "url": "https://onefootball.com/fr/news/ogc-nice-le-club-se-separe-des-deux-auteurs-de-la-video-raciste-tournee-au-velodrome-officiel-43920080",
+        "time": "2026-12-08T10:28:00Z"
        }
       ],
       "scorer": {
@@ -13309,25 +13374,32 @@
       "scorerOut": null
      },
      "A": {
-      "absences": [],
+      "absences": [
+       {
+        "title": "RC Lens - Un retour majeur mais trois absences à l'entraînement avant d'affronter le FK Bodø/Glimt",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/rc-lens-un-retour-majeur-mais-trois-absences-a-lentrainement-avant-daffronter-le-fk-bodoglimt-43922192",
+        "time": "2026-12-08T16:11:00Z"
+       }
+      ],
       "other": [
        {
-        "title": "Mardi, journée médias à suivre sur Lensois.com pour RC Lens – Bodø/Glimt, les dernières infos à retenir",
-        "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/mardi-journee-medias-a-suivre-sur-lensoiscom-pour-rc-lens-bodoglimt-les-dernieres-infos-a-retenir-43916237",
-        "time": "2026-12-07T17:00:37Z"
-       },
-       {
-        "title": "Capuano, Koffi, Agbonifo, Bermont … Tour d’horizon du week-end des prêtés du RC Lens",
-        "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/capuano-koffi-agbonifo-bermont-tour-dhorizon-du-week-end-des-pretes-du-rc-lens-43915798",
-        "time": "2026-12-07T15:52:16Z"
-       },
-       {
-        "title": "LDC - Un arbitre très expérimenté au sifflet de RC Lens - FK Bodø/Glimt",
+        "title": "FK Bodø/Glimt - Kjetil Knutsen sous le charme de Florian Thauvin, qu'il considère comme \"le moteur\" du RC Lens",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ldc-un-arbitre-tres-experimente-au-sifflet-de-rc-lens-fk-bodoglimt-43915144",
-        "time": "2026-12-07T14:15:00Z"
+        "url": "https://onefootball.com/fr/news/fk-bodoglimt-kjetil-knutsen-sous-le-charme-de-florian-thauvin-quil-considere-comme-le-moteur-du-rc-lens-43922969",
+        "time": "2026-12-08T18:07:00Z"
+       },
+       {
+        "title": "RC Lens : l’entraîneur de Bodø/Glimt désigne l’homme à museler",
+        "publisher": "BeFootball",
+        "url": "https://onefootball.com/fr/news/rc-lens-lentraineur-de-bodoglimt-designe-lhomme-a-museler-43922859",
+        "time": "2026-12-08T17:51:06Z"
+       },
+       {
+        "title": "Bulatovic, Gradit, Antonio … Didier Digard explique ses choix avant la venue de Bodø/Glimt",
+        "publisher": "Lensois.com",
+        "url": "https://onefootball.com/fr/news/bulatovic-gradit-antonio-didier-digard-explique-ses-choix-avant-la-venue-de-bodoglimt-43922828",
+        "time": "2026-12-08T17:46:51Z"
        }
       ],
       "scorer": {
@@ -13348,23 +13420,23 @@
      "kind": "beau",
      "stadium": "Allianz Riviera",
      "roof": false,
-     "daysBefore": 5,
-     "temp": 10,
+     "daysBefore": 4,
+     "temp": 8,
      "desc": "ciel dégagé",
      "code": 0,
      "rain": 0,
-     "rainMax": 0.2,
+     "rainMax": 0,
      "gust": 24,
      "pRain": 0.0,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 71,
+     "confidence": 78,
      "confidenceLabel": "forte",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-07T19:40+00:00",
+     "updated": "2026-12-08T18:33+00:00",
      "history": [
       {
        "day": "2026-12-05",
@@ -13389,6 +13461,14 @@
        "pWind": 0.0,
        "temp": 7,
        "conf": 71
+      },
+      {
+       "day": "2026-12-08",
+       "daysBefore": 4,
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 7,
+       "conf": 78
       }
      ]
     }
@@ -13521,12 +13601,12 @@
     "levers": [
      "eurA"
     ],
-    "at": "2026-12-08T06:03+00:00",
+    "at": "2026-12-08T18:36+00:00",
     "firstAt": "2026-12-03T07:30+00:00",
-    "dataAt": "2026-12-08T06:03+00:00",
+    "dataAt": "2026-12-08T18:31+00:00",
     "changes": 2,
     "model": {
-     "version": "f7f972c",
+     "version": "df48c54",
      "mu": 0.245,
      "home": 0.186
     }
@@ -13571,32 +13651,25 @@
       "scorerOut": null
      },
      "A": {
-      "absences": [
-       {
-        "title": "Plusieurs incertitudes… Dans quel état sont les infirmeries avant VfB Stuttgart – LOSC ?",
-        "publisher": "Le Petit Lillois",
-        "url": "https://onefootball.com/fr/news/plusieurs-incertitudes-dans-quel-etat-sont-les-infirmeries-avant-vfb-stuttgart-losc-43914345",
-        "time": "2026-12-07T11:22:00Z"
-       }
-      ],
+      "absences": [],
       "other": [
        {
-        "title": "L’arbitre de VfB Stuttgart – LOSC ? Que de mauvais souvenirs pour les deux formations",
-        "publisher": "Le Petit Lillois",
-        "url": "https://onefootball.com/fr/news/larbitre-de-vfb-stuttgart-losc-que-de-mauvais-souvenirs-pour-les-deux-formations-43915729",
-        "time": "2026-12-07T15:45:05Z"
-       },
-       {
-        "title": "LDC - L'arbitre de VfB Stuttgart - LOSC est connu",
+        "title": "LOSC - Davide Ancelotti annonce une mauvaise nouvelle concernant le retour à la compétition de Hamza Igamane",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ldc-larbitre-de-vfb-stuttgart-losc-est-connu-43915036",
-        "time": "2026-12-07T13:59:00Z"
+        "url": "https://onefootball.com/fr/news/losc-davide-ancelotti-annonce-une-mauvaise-nouvelle-concernant-le-retour-a-la-competition-de-hamza-igamane-43922571",
+        "time": "2026-12-08T17:14:00Z"
        },
        {
-        "title": "La réserve du LOSC continue d’impressionner : Les résultats complets du week-end du 06 décembre",
+        "title": "LOSC - Davide Ancelotti fait le point sur son effectif avant le match de LDC face au VfB Stuttgart",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/losc-davide-ancelotti-fait-le-point-sur-son-effectif-avant-le-match-de-ldc-face-au-vfb-stuttgart-43922540",
+        "time": "2026-12-08T17:05:00Z"
+       },
+       {
+        "title": "Alemannia, Dortmund, Wolfsburg… Les souvenirs contrastés du LOSC en Allemagne ces dernières années",
         "publisher": "Le Petit Lillois",
-        "url": "https://onefootball.com/fr/news/la-reserve-du-losc-continue-dimpressionner-les-resultats-complets-du-week-end-du-06-decembre-43914350",
-        "time": "2026-12-07T10:47:00Z"
+        "url": "https://onefootball.com/fr/news/alemannia-dortmund-wolfsburg-les-souvenirs-contrastes-du-losc-en-allemagne-ces-dernieres-annees-43922137",
+        "time": "2026-12-08T15:16:00Z"
        }
       ],
       "scorer": {
@@ -13617,23 +13690,22 @@
      "kind": "beau",
      "stadium": "Stade du Moustoir",
      "roof": false,
-     "daysBefore": 6,
+     "daysBefore": 5,
      "temp": 13,
-     "desc": "couvert",
-     "code": 3,
-     "rain": 0.1,
-     "rainMax": 1.2,
-     "gust": 32,
-     "pRain": 0.0,
-     "pWind": 0.06,
+     "desc": "",
+     "code": null,
+     "rain": 0,
+     "rainMax": 1.7,
+     "gust": 34,
+     "pRain": 0.04,
+     "pWind": 0.04,
      "members": 51,
-     "confidence": 64,
-     "confidenceLabel": "moyenne",
+     "confidence": 70,
+     "confidenceLabel": "forte",
      "sources": [
-      "ECMWF (51 scénarios)",
-      "modèle mondial"
+      "ECMWF (51 scénarios)"
      ],
-     "updated": "2026-12-07T19:40+00:00",
+     "updated": "2026-12-08T18:33+00:00",
      "history": [
       {
        "day": "2026-12-06",
@@ -13650,6 +13722,14 @@
        "pWind": 0.06,
        "temp": 12,
        "conf": 64
+      },
+      {
+       "day": "2026-12-08",
+       "daysBefore": 5,
+       "pRain": 0.04,
+       "pWind": 0.04,
+       "temp": 13,
+       "conf": 70
       }
      ]
     }
@@ -13782,12 +13862,12 @@
     "levers": [
      "eurA"
     ],
-    "at": "2026-12-08T06:03+00:00",
+    "at": "2026-12-08T18:36+00:00",
     "firstAt": "2026-12-04T09:14+00:00",
-    "dataAt": "2026-12-08T06:03+00:00",
+    "dataAt": "2026-12-08T18:31+00:00",
     "changes": 2,
     "model": {
-     "version": "f7f972c",
+     "version": "df48c54",
      "mu": 0.245,
      "home": 0.186
     }
@@ -13813,22 +13893,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Stade Rennais : les nouvelles probabilités européennes",
-        "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/stade-rennais-les-nouvelles-probabilites-europeennes-43916246",
-        "time": "2026-12-07T17:00:59Z"
+        "title": "Rennes : un ancien président en pole position pour succéder à Arnaud Pouille",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/rennes-un-ancien-president-en-pole-position-pour-succeder-a-arnaud-pouille-43922293",
+        "time": "2026-12-08T16:30:00Z"
        },
        {
-        "title": "Médias : Pleine Lucarne, l’émission du 7 décembre 2026 après Stade rennais - Brest",
-        "publisher": "Stade Rennais Online",
-        "url": "https://onefootball.com/fr/news/medias-pleine-lucarne-lemission-du-7-decembre-2026-apres-stade-rennais-brest-43915587",
-        "time": "2026-12-07T15:25:06Z"
+        "title": "Mercato Rennes - Un ancien visage bien connu du club tient la corde pour remplacer Arnaud Pouille",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/mercato-rennes-un-ancien-visage-bien-connu-du-club-tient-la-corde-pour-remplacer-arnaud-pouille-43922308",
+        "time": "2026-12-08T16:30:00Z"
        },
        {
-        "title": "Rennes – Brest : des décisions arbitrales qui font parler",
-        "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/rennes-brest-des-decisions-arbitrales-qui-font-parler-43914585",
-        "time": "2026-12-07T12:30:27Z"
+        "title": "Mercato Rennes - Le Stade Rennais a pris une première grosse décision pour son futur entraîneur",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/mercato-rennes-le-stade-rennais-a-pris-une-premiere-grosse-decision-pour-son-futur-entraineur-43921631",
+        "time": "2026-12-08T14:58:00Z"
        }
       ],
       "scorer": {
@@ -13884,23 +13964,23 @@
      "kind": "beau",
      "stadium": "Roazhon Park",
      "roof": false,
-     "daysBefore": 6,
-     "temp": 10,
+     "daysBefore": 5,
+     "temp": 11,
      "desc": "couvert",
      "code": 3,
      "rain": 0,
-     "rainMax": 3.0,
-     "gust": 29,
-     "pRain": 0.06,
+     "rainMax": 1.2,
+     "gust": 34,
+     "pRain": 0.0,
      "pWind": 0.0,
      "members": 51,
-     "confidence": 54,
-     "confidenceLabel": "moyenne",
+     "confidence": 72,
+     "confidenceLabel": "forte",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-06T23:25+00:00",
+     "updated": "2026-12-08T18:33+00:00",
      "history": [
       {
        "day": "2026-12-06",
@@ -13917,6 +13997,14 @@
        "pWind": 0.0,
        "temp": 9,
        "conf": 54
+      },
+      {
+       "day": "2026-12-08",
+       "daysBefore": 5,
+       "pRain": 0.0,
+       "pWind": 0.0,
+       "temp": 11,
+       "conf": 72
       }
      ]
     }
@@ -14050,12 +14138,12 @@
      "eurH",
      "eurA"
     ],
-    "at": "2026-12-08T06:03+00:00",
+    "at": "2026-12-08T18:36+00:00",
     "firstAt": "2026-12-04T09:14+00:00",
-    "dataAt": "2026-12-08T06:03+00:00",
+    "dataAt": "2026-12-08T18:31+00:00",
     "changes": 2,
     "model": {
-     "version": "f7f972c",
+     "version": "df48c54",
      "mu": 0.245,
      "home": 0.186
     }
@@ -14081,22 +14169,22 @@
       "absences": [],
       "other": [
        {
-        "title": "OL - TKYDG : une semaine pour frapper fort, de l'Europe au retour de Genesio avec l'OM !",
+        "title": "OL : le meilleur début de saison défensif en Ligue 1 depuis 2020-2021",
         "publisher": "Olympique-et-Lyonnais",
-        "url": "https://onefootball.com/fr/news/ol-tkydg-une-semaine-pour-frapper-fort-de-leurope-au-retour-de-genesio-avec-lom-43916575",
-        "time": "2026-12-07T17:55:00Z"
+        "url": "https://onefootball.com/fr/news/ol-le-meilleur-debut-de-saison-defensif-en-ligue-1-depuis-2020-2021-43922625",
+        "time": "2026-12-08T17:20:00Z"
        },
        {
-        "title": "OL Academy 26-27 / 08 : des sourires pour la réserve, les U17 et U19",
-        "publisher": "FerveurLyonnaise",
-        "url": "https://onefootball.com/fr/news/ol-academy-26-27-08-des-sourires-pour-la-reserve-les-u17-et-u19-43916239",
-        "time": "2026-12-07T17:00:24Z"
+        "title": "OL : Carlos Vicens réussit ses débuts à l'extérieur",
+        "publisher": "Olympique-et-Lyonnais",
+        "url": "https://onefootball.com/fr/news/ol-carlos-vicens-reussit-ses-debuts-a-lexterieur-43922332",
+        "time": "2026-12-08T16:35:00Z"
        },
        {
-        "title": "OL : blacklisté par Fonseca, un joueur renaît de ses cendres avec Vicens",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/ol-blackliste-par-fonseca-un-joueur-renait-de-ses-cendres-avec-vicens-43915608",
-        "time": "2026-12-07T15:28:00Z"
+        "title": "OL : les Gones \"au bon endroit au bon moment\" pour éclore ?",
+        "publisher": "Olympique-et-Lyonnais",
+        "url": "https://onefootball.com/fr/news/ol-les-gones-au-bon-endroit-au-bon-moment-pour-eclore-43922028",
+        "time": "2026-12-08T15:50:00Z"
        }
       ],
       "scorer": {
@@ -14109,22 +14197,22 @@
       "absences": [],
       "other": [
        {
-        "title": "OM-Nice (1-0) Witsel : « A aucun moment, on doit s’arrêter »",
+        "title": "OM-Nice : Quatre mois de prison avec sursis pour les supporters niçois accusés de racisme",
         "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/om-nice-1-0-witsel-a-aucun-moment-on-doit-sarreter-43916990",
-        "time": "2026-12-07T19:00:09Z"
+        "url": "https://onefootball.com/fr/news/om-nice-quatre-mois-de-prison-avec-sursis-pour-les-supporters-nicois-accuses-de-racisme-43922917",
+        "time": "2026-12-08T18:00:42Z"
        },
        {
-        "title": "OM-Nice : les gardes-à-vue des deux membres de la délégation niçoise prolongées après leur vidéo raciste",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/om-nice-les-gardes-a-vue-des-deux-membres-de-la-delegation-nicoise-prolongees-apres-leur-video-raciste-43916789",
-        "time": "2026-12-07T18:29:00Z"
+        "title": "OM : le choix fort de Genesio, symbole d'un manque de profondeur de l'effectif ?",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/om-le-choix-fort-de-genesio-symbole-dun-manque-de-profondeur-de-leffectif-43922703",
+        "time": "2026-12-08T17:31:00Z"
        },
        {
-        "title": "OM-Nice (1-0) De Lange : « Il faut aussi être réaliste et rester calme »",
+        "title": "OM-Nice : La direction technique de l’arbitrage confirme le but d’Højbjerg",
         "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/om-nice-1-0-de-lange-il-faut-aussi-etre-realiste-et-rester-calme-43916626",
-        "time": "2026-12-07T18:00:40Z"
+        "url": "https://onefootball.com/fr/news/om-nice-la-direction-technique-de-larbitrage-confirme-le-but-dhojbjerg-43922523",
+        "time": "2026-12-08T17:00:24Z"
        }
       ],
       "scorer": {
@@ -14152,23 +14240,23 @@
      "kind": "beau",
      "stadium": "Groupama Stadium",
      "roof": false,
-     "daysBefore": 6,
-     "temp": 9,
+     "daysBefore": 5,
+     "temp": 6,
      "desc": "pluie faible",
      "code": 61,
-     "rain": 0,
-     "rainMax": 2.5,
-     "gust": 22,
-     "pRain": 0.06,
+     "rain": 0.2,
+     "rainMax": 3.9,
+     "gust": 24,
+     "pRain": 0.18,
      "pWind": 0.02,
      "members": 51,
-     "confidence": 59,
+     "confidence": 57,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-07T19:40+00:00",
+     "updated": "2026-12-08T18:33+00:00",
      "history": [
       {
        "day": "2026-12-06",
@@ -14185,6 +14273,14 @@
        "pWind": 0.02,
        "temp": 3,
        "conf": 59
+      },
+      {
+       "day": "2026-12-08",
+       "daysBefore": 5,
+       "pRain": 0.18,
+       "pWind": 0.02,
+       "temp": 6,
+       "conf": 57
       }
      ]
     }
@@ -14318,12 +14414,12 @@
      "eurH",
      "eurA"
     ],
-    "at": "2026-12-08T06:03+00:00",
+    "at": "2026-12-08T18:36+00:00",
     "firstAt": "2026-12-04T09:14+00:00",
-    "dataAt": "2026-12-08T06:03+00:00",
+    "dataAt": "2026-12-08T18:31+00:00",
     "changes": 1,
     "model": {
-     "version": "f7f972c",
+     "version": "df48c54",
      "mu": 0.245,
      "home": 0.186
     }
