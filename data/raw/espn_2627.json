@@ -42,7 +42,8 @@
   "20261204": "2026-12-05T23:17+00:00",
   "20261205": "2026-12-06T23:25+00:00",
   "20261206": "2026-12-07T19:40+00:00",
-  "20261211": "2026-12-12T09:23+00:00"
+  "20261211": "2026-12-12T22:16+00:00",
+  "20261212": "2026-12-12T22:16+00:00"
  },
  "matches": {
   "OM-STR": {
@@ -3075,6 +3076,106 @@
     }
    ],
    "date": "20261211"
+  },
+  "PSG-PFC": {
+   "hg": 2,
+   "ag": 0,
+   "ht": [
+    2,
+    0
+   ],
+   "goals": [
+    {
+     "side": "home",
+     "clock": "10'",
+     "ownGoal": false
+    },
+    {
+     "side": "home",
+     "clock": "42'",
+     "ownGoal": false
+    }
+   ],
+   "date": "20261212"
+  },
+  "ANG-STR": {
+   "hg": 1,
+   "ag": 0,
+   "ht": [
+    1,
+    0
+   ],
+   "goals": [
+    {
+     "side": "home",
+     "clock": "45'+1'",
+     "ownGoal": false
+    }
+   ],
+   "date": "20261212"
+  },
+  "BRE-TRO": {
+   "hg": 0,
+   "ag": 1,
+   "ht": [
+    0,
+    0
+   ],
+   "goals": [
+    {
+     "side": "away",
+     "clock": "90'+10'",
+     "ownGoal": false
+    }
+   ],
+   "date": "20261212"
+  },
+  "HAV-LMA": {
+   "hg": 2,
+   "ag": 0,
+   "ht": [
+    1,
+    0
+   ],
+   "goals": [
+    {
+     "side": "home",
+     "clock": "18'",
+     "ownGoal": false
+    },
+    {
+     "side": "home",
+     "clock": "70'",
+     "ownGoal": false
+    }
+   ],
+   "date": "20261212"
+  },
+  "NIC-LEN": {
+   "hg": 1,
+   "ag": 2,
+   "ht": [
+    0,
+    1
+   ],
+   "goals": [
+    {
+     "side": "away",
+     "clock": "13'",
+     "ownGoal": false
+    },
+    {
+     "side": "away",
+     "clock": "53'",
+     "ownGoal": false
+    },
+    {
+     "side": "home",
+     "clock": "64'",
+     "ownGoal": false
+    }
+   ],
+   "date": "20261212"
   }
  }
 }
