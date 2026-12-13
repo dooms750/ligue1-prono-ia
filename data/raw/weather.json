@@ -627,23 +627,23 @@
   "kind": "beau",
   "stadium": "Groupama Stadium",
   "roof": false,
-  "daysBefore": 1,
-  "temp": 7,
-  "desc": "brouillard",
-  "code": 45,
+  "daysBefore": 0,
+  "temp": 5,
+  "desc": "couvert",
+  "code": 3,
   "rain": 0.2,
-  "rainMax": 3.7,
-  "gust": 6,
-  "pRain": 0.08,
+  "rainMax": 1.1,
+  "gust": 5,
+  "pRain": 0.0,
   "pWind": 0.0,
   "members": 51,
-  "confidence": 92,
+  "confidence": 99,
   "confidenceLabel": "forte",
   "sources": [
    "ECMWF (51 scénarios)",
-   "modèle mondial"
+   "Météo-France"
   ],
-  "updated": "2026-12-12T22:16+00:00",
+  "updated": "2026-12-13T21:43+00:00",
   "history": [
    {
     "day": "2026-12-06",
@@ -684,6 +684,14 @@
     "pWind": 0.0,
     "temp": 6,
     "conf": 92
+   },
+   {
+    "day": "2026-12-13",
+    "daysBefore": 0,
+    "pRain": 0.0,
+    "pWind": 0.0,
+    "temp": 6,
+    "conf": 99
    }
   ]
  }

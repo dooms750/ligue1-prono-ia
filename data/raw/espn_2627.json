@@ -43,7 +43,8 @@
   "20261205": "2026-12-06T23:25+00:00",
   "20261206": "2026-12-07T19:40+00:00",
   "20261211": "2026-12-12T22:16+00:00",
-  "20261212": "2026-12-13T05:09+00:00"
+  "20261212": "2026-12-13T21:43+00:00",
+  "20261213": "2026-12-13T21:43+00:00"
  },
  "matches": {
   "OM-STR": {
@@ -3176,6 +3177,94 @@
     }
    ],
    "date": "20261212"
+  },
+  "LOR-LIL": {
+   "hg": 2,
+   "ag": 0,
+   "ht": [
+    0,
+    0
+   ],
+   "goals": [
+    {
+     "side": "home",
+     "clock": "84'",
+     "ownGoal": false
+    },
+    {
+     "side": "home",
+     "clock": "90'",
+     "ownGoal": false
+    }
+   ],
+   "date": "20261213"
+  },
+  "REN-MON": {
+   "hg": 4,
+   "ag": 2,
+   "ht": [
+    2,
+    1
+   ],
+   "goals": [
+    {
+     "side": "home",
+     "clock": "25'",
+     "ownGoal": false
+    },
+    {
+     "side": "away",
+     "clock": "29'",
+     "ownGoal": false
+    },
+    {
+     "side": "home",
+     "clock": "45'+3'",
+     "ownGoal": false
+    },
+    {
+     "side": "away",
+     "clock": "67'",
+     "ownGoal": false
+    },
+    {
+     "side": "home",
+     "clock": "73'",
+     "ownGoal": false
+    },
+    {
+     "side": "home",
+     "clock": "78'",
+     "ownGoal": false
+    }
+   ],
+   "date": "20261213"
+  },
+  "OL-OM": {
+   "hg": 1,
+   "ag": 2,
+   "ht": [
+    1,
+    2
+   ],
+   "goals": [
+    {
+     "side": "away",
+     "clock": "18'",
+     "ownGoal": false
+    },
+    {
+     "side": "home",
+     "clock": "27'",
+     "ownGoal": false
+    },
+    {
+     "side": "away",
+     "clock": "35'",
+     "ownGoal": false
+    }
+   ],
+   "date": "20261213"
   }
  }
 }
