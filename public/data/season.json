@@ -6,8 +6,8 @@
   "lastResult": "2026-12-13",
   "lastMatchday": 14,
   "nextMatchday": 15,
-  "fetchedAt": "2026-12-14T02:24+00:00",
-  "generatedAt": "2026-12-14T02:24+00:00",
+  "fetchedAt": "2026-12-15T01:50+00:00",
+  "generatedAt": "2026-12-15T01:52+00:00",
   "checks": {
    "compared": 126,
    "agree": 126,
@@ -19,11 +19,11 @@
     "id": "onefootball",
     "label": "OneFootball (matchs, compos, presse)",
     "status": "ok",
-    "lastOk": "2026-12-13T21:41+00:00",
-    "lastAttempt": "2026-12-13T21:41+00:00",
+    "lastOk": "2026-12-15T01:50+00:00",
+    "lastAttempt": "2026-12-15T01:50+00:00",
     "error": null,
     "failures": 0,
-    "count": 191
+    "count": 192
    },
    {
     "id": "onefootball_quick",
@@ -39,8 +39,8 @@
     "id": "espn",
     "label": "ESPN (scores à la pause)",
     "status": "ok",
-    "lastOk": "2026-12-14T02:24+00:00",
-    "lastAttempt": "2026-12-14T02:24+00:00",
+    "lastOk": "2026-12-15T01:51+00:00",
+    "lastAttempt": "2026-12-15T01:51+00:00",
     "error": null,
     "failures": 0,
     "count": 126
@@ -49,8 +49,8 @@
     "id": "weather",
     "label": "Prévisions météo (Open-Meteo)",
     "status": "ok",
-    "lastOk": "2026-12-13T21:43+00:00",
-    "lastAttempt": "2026-12-13T21:43+00:00",
+    "lastOk": "2026-12-15T01:51+00:00",
+    "lastAttempt": "2026-12-15T01:51+00:00",
     "error": null,
     "failures": 0,
     "count": 9
@@ -59,18 +59,18 @@
     "id": "footballdata",
     "label": "football-data.co.uk (cotes)",
     "status": "ok",
-    "lastOk": "2026-12-13T21:43+00:00",
-    "lastAttempt": "2026-12-13T21:43+00:00",
+    "lastOk": "2026-12-15T01:51+00:00",
+    "lastAttempt": "2026-12-15T01:51+00:00",
     "error": null,
     "failures": 0,
-    "count": 117
+    "count": 126
    },
    {
     "id": "history",
     "label": "Historique (ESPN, archives météo)",
     "status": "ok",
-    "lastOk": "2026-12-13T21:43+00:00",
-    "lastAttempt": "2026-12-13T21:43+00:00",
+    "lastOk": "2026-12-15T01:52+00:00",
+    "lastAttempt": "2026-12-15T01:52+00:00",
     "error": null,
     "failures": 0,
     "count": 1264
@@ -811,7 +811,7 @@
    "notInCommon": 0
   },
   "linked": 1044,
-  "generatedAt": "2026-12-13T21:43+00:00",
+  "generatedAt": "2026-12-15T01:52+00:00",
   "levers": {
    "buteur": {
     "n": 343,
@@ -819,10 +819,10 @@
     "nTest": 328,
     "own": 1.008,
     "other": 1.0,
-    "sd": 0.042,
+    "sd": 0.04,
     "ci": [
-     0.941,
-     1.079
+     0.943,
+     1.077
     ],
     "hypothesis": {
      "own": 0.86,
@@ -844,10 +844,10 @@
     "nTest": 223,
     "own": 1.069,
     "other": 0.955,
-    "sd": 0.023,
+    "sd": 0.047,
     "ci": [
-     1.03,
-     1.111
+     0.99,
+     1.156
     ],
     "hypothesis": {
      "own": 0.95,
@@ -12186,7 +12186,7 @@
      46
     ]
    ],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [
     {
      "side": "home",
@@ -12251,7 +12251,7 @@
      79
     ]
    ],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [
     {
      "side": "away",
@@ -12319,7 +12319,7 @@
      100
     ]
    ],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [
     {
      "side": "away",
@@ -12384,7 +12384,7 @@
      70
     ]
    ],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [
     {
      "side": "home",
@@ -12456,7 +12456,7 @@
      90
     ]
    ],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [
     {
      "side": "home",
@@ -12534,7 +12534,7 @@
      64
     ]
    ],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [
     {
      "side": "away",
@@ -12615,7 +12615,7 @@
      42
     ]
    ],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [
     {
      "side": "home",
@@ -12705,7 +12705,7 @@
      78
     ]
    ],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [
     {
      "side": "home",
@@ -12812,7 +12812,7 @@
      35
     ]
    ],
-   "htSource": "espn",
+   "htSource": "football-data",
    "scorers": [
     {
      "side": "away",
@@ -12898,7 +12898,26 @@
      },
      "A": {
       "absences": [],
-      "other": [],
+      "other": [
+       {
+        "title": "OM – Un lyonnais intéressait l’OM cet été",
+        "publisher": "CoeurMarseillais",
+        "url": "https://onefootball.com/fr/news/om-un-lyonnais-interessait-lom-cet-ete-43962834",
+        "time": "2026-12-14T23:00:17Z"
+       },
+       {
+        "title": "OM – L’Equipe affirme que McCourt cherche à vendre",
+        "publisher": "CoeurMarseillais",
+        "url": "https://onefootball.com/fr/news/om-lequipe-affirme-que-mccourt-cherche-a-vendre-43962356",
+        "time": "2026-12-14T21:00:17Z"
+       },
+       {
+        "title": "Mercato OM : Les craintes de Genesio à l’approche du mercato d’hiver",
+        "publisher": "CoeurMarseillais",
+        "url": "https://onefootball.com/fr/news/mercato-om-les-craintes-de-genesio-a-lapproche-du-mercato-dhiver-43962041",
+        "time": "2026-12-14T20:00:49Z"
+       }
+      ],
       "scorer": {
        "name": "Amine Gouiri",
        "goals": 11
@@ -13041,12 +13060,12 @@
     ],
     "over25": 0.581,
     "levers": [],
-    "at": "2026-12-14T02:24+00:00",
+    "at": "2026-12-15T01:52+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-14T02:24+00:00",
+    "dataAt": "2026-12-15T01:50+00:00",
     "changes": 1,
     "model": {
-     "version": "d2eab50",
+     "version": "48d0534",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13071,6 +13090,18 @@
      "H": {
       "absences": [],
       "other": [
+       {
+        "title": "FC Lorient : l’équipe la moins séduisante du championnat vise l’Europe",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/fc-lorient-lequipe-la-moins-seduisante-du-championnat-vise-leurope-43960332",
+        "time": "2026-12-14T15:00:52Z"
+       },
+       {
+        "title": "Professionnel à 16 ans, international U17, convoité par Leipzig : l'ascension express du joyau du FC Lorient Imrane Camara",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/professionnel-a-16-ans-international-u17-convoite-par-leipzig-lascension-express-du-joyau-du-fc-lorient-imrane-camara-43959517",
+        "time": "2026-12-14T13:00:00Z"
+       },
        {
         "title": "Lorient – Lille (2-0) : Touré au-dessus du lot, les tops et flops du match",
         "publisher": "BeFootball",
@@ -13242,12 +13273,12 @@
     ],
     "over25": 0.425,
     "levers": [],
-    "at": "2026-12-14T02:24+00:00",
+    "at": "2026-12-15T01:52+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-14T02:24+00:00",
+    "dataAt": "2026-12-15T01:50+00:00",
     "changes": 1,
     "model": {
-     "version": "d2eab50",
+     "version": "48d0534",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13271,7 +13302,26 @@
     "press": {
      "H": {
       "absences": [],
-      "other": [],
+      "other": [
+       {
+        "title": "AS Monaco - Jordan Teze est convaincu que l'ASM va se relever !",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/as-monaco-jordan-teze-est-convaincu-que-lasm-va-se-relever-43962483",
+        "time": "2026-12-14T21:39:00Z"
+       },
+       {
+        "title": "Monaco : 13pts en 5 matchs et 10 en 9 matchs, la dégringolade de l'ASM en Ligue 1",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/monaco-13pts-en-5-matchs-et-10-en-9-matchs-la-degringolade-de-lasm-en-ligue-1-43960103",
+        "time": "2026-12-14T14:28:00Z"
+       },
+       {
+        "title": "Le doublé de Balogun ne suffit pas à Monaco, le Rennes s'impose largement",
+        "publisher": "AS Monaco",
+        "url": "https://onefootball.com/fr/video/le-double-de-balogun-ne-suffit-pas-a-monaco-le-rennes-simpose-largement-3NSNFZAww78pOVZ1ovHxCkP6ED8",
+        "time": "2026-12-14T08:17:00Z"
+       }
+      ],
       "scorer": {
        "name": "Paris Brunner",
        "goals": 4
@@ -13281,6 +13331,12 @@
      "A": {
       "absences": [],
       "other": [
+       {
+        "title": "Mercato Nice - Un géant d’Europe s’intéresse de près à la nouvelle révélation de l’OGC Nice",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/mercato-nice-un-geant-deurope-sinteresse-de-pres-a-la-nouvelle-revelation-de-logc-nice-43958669",
+        "time": "2026-12-14T10:46:00Z"
+       },
        {
         "title": "Équipe de France : Clauss peut-il convaincre Zidane ?",
         "publisher": "OnzeMondial",
@@ -13292,12 +13348,6 @@
         "publisher": "MadeInFOOT",
         "url": "https://onefootball.com/fr/news/ogc-nice-olivier-pantaloni-deplore-les-difficultes-de-son-equipe-apres-la-defaite-face-au-rc-lens-43952133",
         "time": "2026-12-13T08:20:00Z"
-       },
-       {
-        "title": "Nice - Lens : les réactions",
-        "publisher": "Ogcnissa.com",
-        "url": "https://onefootball.com/fr/news/nice-lens-les-reactions-43950930",
-        "time": "2026-12-12T22:33:22Z"
        }
       ],
       "scorer": {
@@ -13442,12 +13492,12 @@
     ],
     "over25": 0.566,
     "levers": [],
-    "at": "2026-12-14T02:24+00:00",
+    "at": "2026-12-15T01:52+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-14T02:24+00:00",
+    "dataAt": "2026-12-15T01:50+00:00",
     "changes": 1,
     "model": {
-     "version": "d2eab50",
+     "version": "48d0534",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13473,10 +13523,22 @@
       "absences": [],
       "other": [
        {
-        "title": "TFC - La grosse colère de Jens Berthel Askou après le nul contre Auxerre",
+        "title": "Toulouse : qui est Richard Declaude, qui va succéder à Cloarec à la présidence ?",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/toulouse-qui-est-richard-declaude-qui-va-succeder-a-cloarec-a-la-presidence-43959881",
+        "time": "2026-12-14T13:58:00Z"
+       },
+       {
+        "title": "TFC - Le Toulouse FC confirme le départ d'Olivier Cloarec et annonce le nom de son successeur (officiel)",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/tfc-la-grosse-colere-de-jens-berthel-askou-apres-le-nul-contre-auxerre-43947166",
-        "time": "2026-12-12T11:01:00Z"
+        "url": "https://onefootball.com/fr/news/tfc-le-toulouse-fc-confirme-le-depart-dolivier-cloarec-et-annonce-le-nom-de-son-successeur-officiel-43958051",
+        "time": "2026-12-14T09:17:00Z"
+       },
+       {
+        "title": "Toulouse : Olivier Cloarec retourne à Rennes, le TFC officialise l'identité de son nouveau président",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/toulouse-olivier-cloarec-retourne-a-rennes-le-tfc-officialise-lidentite-de-son-nouveau-president-43958031",
+        "time": "2026-12-14T09:14:00Z"
        }
       ],
       "scorer": {
@@ -13643,12 +13705,12 @@
     ],
     "over25": 0.539,
     "levers": [],
-    "at": "2026-12-14T02:24+00:00",
+    "at": "2026-12-15T01:52+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-14T02:24+00:00",
+    "dataAt": "2026-12-15T01:50+00:00",
     "changes": 1,
     "model": {
-     "version": "d2eab50",
+     "version": "48d0534",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13690,22 +13752,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Gambardella : Rennes se qualifie sans difficulté à Saint-Grégoire",
-        "publisher": "Stade Rennais Online",
-        "url": "https://onefootball.com/fr/news/gambardella-rennes-se-qualifie-sans-difficulte-a-saint-gregoire-43955775",
-        "time": "2026-12-13T19:45:00Z"
+        "title": "Mercato Rennes - Le Stade Rennais dévoile la durée du contrat signée par Walid Regragui",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/mercato-rennes-le-stade-rennais-devoile-la-duree-du-contrat-signee-par-walid-regragui-43961407",
+        "time": "2026-12-14T18:08:00Z"
        },
        {
-        "title": "Rennes : \"Plus beaucoup des hommes comme lui, si purs\", Rongier adoube Tambouret avant Regragui",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/rennes-plus-beaucoup-des-hommes-comme-lui-si-purs-rongier-adoube-tambouret-avant-regragui-43955522",
-        "time": "2026-12-13T19:20:00Z"
+        "title": "Stade Rennais : Regragui peut viser le top 4, à une condition",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/stade-rennais-regragui-peut-viser-le-top-4-a-une-condition-43961051",
+        "time": "2026-12-14T17:00:36Z"
        },
        {
-        "title": "Stade rennais - Monaco : Rennes termine sa semaine en beauté",
-        "publisher": "Stade Rennais Online",
-        "url": "https://onefootball.com/fr/news/stade-rennais-monaco-rennes-termine-sa-semaine-en-beaute-43955313",
-        "time": "2026-12-13T18:50:06Z"
+        "title": "Stade Rennais - Romain Saïss décrypte en profondeur la méthode Walid Regragui et déconstruit les idées reçues sur son jeu",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/stade-rennais-romain-saiss-decrypte-en-profondeur-la-methode-walid-regragui-et-deconstruit-les-idees-recues-sur-son-jeu-43960383",
+        "time": "2026-12-14T15:13:00Z"
        }
       ],
       "scorer": {
@@ -13850,12 +13912,12 @@
     ],
     "over25": 0.682,
     "levers": [],
-    "at": "2026-12-14T02:24+00:00",
+    "at": "2026-12-15T01:52+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-14T02:24+00:00",
+    "dataAt": "2026-12-15T01:50+00:00",
     "changes": 1,
     "model": {
-     "version": "d2eab50",
+     "version": "48d0534",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13887,8 +13949,34 @@
       "scorerOut": null
      },
      "A": {
-      "absences": [],
-      "other": [],
+      "absences": [
+       {
+        "title": "OL : Vicens reste évasif sur les retours d'Openda et des blessés",
+        "publisher": "Olympique-et-Lyonnais",
+        "url": "https://onefootball.com/fr/news/ol-vicens-reste-evasif-sur-les-retours-dopenda-et-des-blesses-43959997",
+        "time": "2026-12-14T14:10:00Z"
+       }
+      ],
+      "other": [
+       {
+        "title": "Mercato - OL : Lyon passe à l'action pour une pépite du Barça !",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/mercato-ol-lyon-passe-a-laction-pour-une-pepite-du-barca-43962727",
+        "time": "2026-12-14T22:33:00Z"
+       },
+       {
+        "title": "TKYDG : l'OL ne peut s'en prendre qu'à lui-même",
+        "publisher": "Olympique-et-Lyonnais",
+        "url": "https://onefootball.com/fr/news/tkydg-lol-ne-peut-sen-prendre-qua-lui-meme-43961280",
+        "time": "2026-12-14T17:55:00Z"
+       },
+       {
+        "title": "Mercato : un joueur de l'OL aurait pu signer à l'OM cet été",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/mercato-un-joueur-de-lol-aurait-pu-signer-a-lom-cet-ete-43961137",
+        "time": "2026-12-14T17:27:00Z"
+       }
+      ],
       "scorer": {
        "name": "Ernest Nuamah",
        "goals": 4
@@ -14031,12 +14119,12 @@
     ],
     "over25": 0.493,
     "levers": [],
-    "at": "2026-12-14T02:24+00:00",
+    "at": "2026-12-15T01:52+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-14T02:24+00:00",
+    "dataAt": "2026-12-15T01:50+00:00",
     "changes": 1,
     "model": {
-     "version": "d2eab50",
+     "version": "48d0534",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14062,22 +14150,22 @@
       "absences": [],
       "other": [
        {
+        "title": "LOSC - Berke Özer lance un appel à ses coéquipiers après la nouvelle défaite lilloise face au FC Lorient",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/losc-berke-oezer-lance-un-appel-a-ses-coequipiers-apres-la-nouvelle-defaite-lilloise-face-au-fc-lorient-43962005",
+        "time": "2026-12-14T19:59:00Z"
+       },
+       {
+        "title": "Lille : plus mauvaise élève de Ligue 1, la terrible disette offensive des Dogues",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/lille-plus-mauvaise-eleve-de-ligue-1-la-terrible-disette-offensive-des-dogues-43958086",
+        "time": "2026-12-14T09:29:00Z"
+       },
+       {
         "title": "LOSC : Davide Ancelotti sanctionne Ethan Mbappé après une semaine jugée insuffisante",
         "publisher": "Foot National",
         "url": "https://onefootball.com/fr/news/losc-davide-ancelotti-sanctionne-ethan-mbappe-apres-une-semaine-jugee-insuffisante-43955566",
         "time": "2026-12-13T19:30:00Z"
-       },
-       {
-        "title": "LOSC - Ethan Mbappé mis à l'écart face au FC Lorient : les justifications de Davide Ancelotti !",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/losc-ethan-mbappe-mis-a-lecart-face-au-fc-lorient-les-justifications-de-davide-ancelotti-43955365",
-        "time": "2026-12-13T18:52:00Z"
-       },
-       {
-        "title": "LOSC - La réaction de Davide Ancelotti après la défaite lilloise face au FC Lorient",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/losc-la-reaction-de-davide-ancelotti-apres-la-defaite-lilloise-face-au-fc-lorient-43955187",
-        "time": "2026-12-13T18:30:00Z"
        }
       ],
       "scorer": {
@@ -14244,12 +14332,12 @@
     ],
     "over25": 0.5,
     "levers": [],
-    "at": "2026-12-14T02:24+00:00",
+    "at": "2026-12-15T01:52+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-14T02:24+00:00",
+    "dataAt": "2026-12-15T01:50+00:00",
     "changes": 1,
     "model": {
-     "version": "d2eab50",
+     "version": "48d0534",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14463,12 +14551,12 @@
     ],
     "over25": 0.532,
     "levers": [],
-    "at": "2026-12-14T02:24+00:00",
+    "at": "2026-12-15T01:52+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-14T02:24+00:00",
+    "dataAt": "2026-12-15T01:50+00:00",
     "changes": 1,
     "model": {
-     "version": "d2eab50",
+     "version": "48d0534",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14494,22 +14582,22 @@
       "absences": [],
       "other": [
        {
-        "title": "[Coupe Gambardella] Bis repetita pour les jeunes du RC Lens, éliminés dès les 64es de finale par Drancy (R1)",
+        "title": "[CdF-32e] Le cap des 25 000 places réservées pour Reipertswiller – RC Lens",
         "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/coupe-gambardella-bis-repetita-pour-les-jeunes-du-rc-lens-elimines-des-les-64es-de-finale-par-drancy-r1-43954765",
-        "time": "2026-12-13T17:00:17Z"
+        "url": "https://onefootball.com/fr/news/cdf-32e-le-cap-des-25-000-places-reservees-pour-reipertswiller-rc-lens-43961041",
+        "time": "2026-12-14T17:01:44Z"
        },
        {
-        "title": "Florian Sotoca : « Il n’y a pas d’âge pour progresser, pour apprendre »",
+        "title": "Parking au stade Bollaert : où se garer pour un match du RC Lens ?",
         "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/florian-sotoca-il-ny-a-pas-dage-pour-progresser-pour-apprendre-43953311",
-        "time": "2026-12-13T12:47:11Z"
+        "url": "https://onefootball.com/fr/news/parking-au-stade-bollaert-ou-se-garer-pour-un-match-du-rc-lens-43961006",
+        "time": "2026-12-14T16:57:21Z"
        },
        {
-        "title": "RC Lens : Thauvin en route pour pulvériser un record de Di Maria ?",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/rc-lens-thauvin-en-route-pour-pulveriser-un-record-de-di-maria-43953094",
-        "time": "2026-12-13T12:01:00Z"
+        "title": "A l’extérieur, le RC Lens se rapproche du Top 5, mais sort du Top 10 à domicile",
+        "publisher": "Lensois.com",
+        "url": "https://onefootball.com/fr/news/a-lexterieur-le-rc-lens-se-rapproche-du-top-5-mais-sort-du-top-10-a-domicile-43960681",
+        "time": "2026-12-14T16:00:15Z"
        }
       ],
       "scorer": {
@@ -14519,25 +14607,32 @@
       "scorerOut": null
      },
      "A": {
-      "absences": [],
+      "absences": [
+       {
+        "title": "Mercato : le PSG cible un international norvégien pour pallier les blessures de Kvaratskhelia et Doué",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/mercato-le-psg-cible-un-international-norvegien-pour-pallier-les-blessures-de-kvaratskhelia-et-doue-43962811",
+        "time": "2026-12-14T22:59:00Z"
+       }
+      ],
       "other": [
        {
-        "title": "PSG/Paris FC – Ndjantou revient sur son but et la belle victoire",
-        "publisher": "Parisfans.fr",
-        "url": "https://onefootball.com/fr/news/psgparis-fc-ndjantou-revient-sur-son-but-et-la-belle-victoire-43955981",
-        "time": "2026-12-13T21:00:38Z"
-       },
-       {
-        "title": "Pascal Dupraz : « Quand il quitte la France, il quitte le PSG de manière un peu condescendante »",
+        "title": "Alain Roche : « Il est encore loin de Marquinhos, mais le temps fera que »",
         "publisher": "ConsultantsFoot",
-        "url": "https://onefootball.com/fr/news/pascal-dupraz-quand-il-quitte-la-france-il-quitte-le-psg-de-maniere-un-peu-condescendante-43955441",
-        "time": "2026-12-13T19:00:51Z"
+        "url": "https://onefootball.com/fr/news/alain-roche-il-est-encore-loin-de-marquinhos-mais-le-temps-fera-que-43962021",
+        "time": "2026-12-14T19:59:53Z"
        },
        {
-        "title": "PSG/Mamelodi Sundowns – Le groupe parisien pour la Coupe Intercontinentale",
-        "publisher": "Parisfans.fr",
-        "url": "https://onefootball.com/fr/news/psgmamelodi-sundowns-le-groupe-parisien-pour-la-coupe-intercontinentale-43954979",
-        "time": "2026-12-13T17:06:56Z"
+        "title": "802,1 millions d'euros : le PSG réalise un chiffre d'affaires colossal lors de la saison 2025-2026",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/8021-millions-deuros-le-psg-realise-un-chiffre-daffaires-colossal-lors-de-la-saison-2025-2026-43961691",
+        "time": "2026-12-14T19:00:00Z"
+       },
+       {
+        "title": "Mercato PSG - Luis Enrique et Luis Campos auraient trouvé leur recrue idéale pour le mercato d'hiver !",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/mercato-psg-luis-enrique-et-luis-campos-auraient-trouve-leur-recrue-ideale-pour-le-mercato-dhiver-43961593",
+        "time": "2026-12-14T18:38:00Z"
        }
       ],
       "scorer": {
@@ -14682,12 +14777,12 @@
     ],
     "over25": 0.624,
     "levers": [],
-    "at": "2026-12-14T02:24+00:00",
+    "at": "2026-12-15T01:52+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-14T02:24+00:00",
+    "dataAt": "2026-12-15T01:50+00:00",
     "changes": 1,
     "model": {
-     "version": "d2eab50",
+     "version": "48d0534",
      "mu": 0.225,
      "home": 0.21
     }
