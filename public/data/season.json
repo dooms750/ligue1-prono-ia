@@ -6,8 +6,8 @@
   "lastResult": "2026-12-13",
   "lastMatchday": 14,
   "nextMatchday": 15,
-  "fetchedAt": "2026-12-16T23:57+00:00",
-  "generatedAt": "2026-12-16T23:57+00:00",
+  "fetchedAt": "2026-12-17T13:09+00:00",
+  "generatedAt": "2026-12-17T13:12+00:00",
   "checks": {
    "compared": 126,
    "agree": 126,
@@ -19,11 +19,11 @@
     "id": "onefootball",
     "label": "OneFootball (matchs, compos, presse)",
     "status": "ok",
-    "lastOk": "2026-12-16T23:27+00:00",
-    "lastAttempt": "2026-12-16T23:27+00:00",
+    "lastOk": "2026-12-17T13:09+00:00",
+    "lastAttempt": "2026-12-17T13:09+00:00",
     "error": null,
     "failures": 0,
-    "count": 195
+    "count": 196
    },
    {
     "id": "onefootball_quick",
@@ -39,8 +39,8 @@
     "id": "espn",
     "label": "ESPN (scores à la pause)",
     "status": "ok",
-    "lastOk": "2026-12-16T23:57+00:00",
-    "lastAttempt": "2026-12-16T23:57+00:00",
+    "lastOk": "2026-12-17T13:11+00:00",
+    "lastAttempt": "2026-12-17T13:11+00:00",
     "error": null,
     "failures": 0,
     "count": 126
@@ -49,8 +49,8 @@
     "id": "weather",
     "label": "Prévisions météo (Open-Meteo)",
     "status": "ok",
-    "lastOk": "2026-12-16T23:29+00:00",
-    "lastAttempt": "2026-12-16T23:29+00:00",
+    "lastOk": "2026-12-17T13:11+00:00",
+    "lastAttempt": "2026-12-17T13:11+00:00",
     "error": null,
     "failures": 0,
     "count": 3
@@ -59,8 +59,8 @@
     "id": "footballdata",
     "label": "football-data.co.uk (cotes)",
     "status": "ok",
-    "lastOk": "2026-12-16T23:29+00:00",
-    "lastAttempt": "2026-12-16T23:29+00:00",
+    "lastOk": "2026-12-17T13:11+00:00",
+    "lastAttempt": "2026-12-17T13:11+00:00",
     "error": null,
     "failures": 0,
     "count": 126
@@ -69,8 +69,8 @@
     "id": "history",
     "label": "Historique (ESPN, archives météo)",
     "status": "ok",
-    "lastOk": "2026-12-16T23:29+00:00",
-    "lastAttempt": "2026-12-16T23:29+00:00",
+    "lastOk": "2026-12-17T13:11+00:00",
+    "lastAttempt": "2026-12-17T13:11+00:00",
     "error": null,
     "failures": 0,
     "count": 1264
@@ -811,7 +811,7 @@
    "notInCommon": 0
   },
   "linked": 1044,
-  "generatedAt": "2026-12-16T23:29+00:00",
+  "generatedAt": "2026-12-17T13:11+00:00",
   "levers": {
    "buteur": {
     "n": 343,
@@ -12912,22 +12912,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Mercato OM : McCourt ne remet toujours pas d’argent",
-        "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/mercato-om-mccourt-ne-remet-toujours-pas-dargent-43975119",
-        "time": "2026-12-16T23:00:25Z"
-       },
-       {
-        "title": "Mercato OM : Un défenseur russe plait à Lorenzi",
-        "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/mercato-om-un-defenseur-russe-plait-a-lorenzi-43974780",
-        "time": "2026-12-16T22:00:58Z"
-       },
-       {
-        "title": "Mercato - OM : De Zerbi voulait deux énormes recrues à l'hiver 2026",
+        "title": "OM : \"Je suis serein\", Stéphane Richard rassure après son double oral devant la DNCG",
         "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/mercato-om-de-zerbi-voulait-deux-enormes-recrues-a-lhiver-2026-43974753",
-        "time": "2026-12-16T22:00:00Z"
+        "url": "https://onefootball.com/fr/news/om-je-suis-serein-stephane-richard-rassure-apres-son-double-oral-devant-la-dncg-43977446",
+        "time": "2026-12-17T12:00:00Z"
+       },
+       {
+        "title": "OM : comment Genesio a tout changé pour Gouiri par rapport à De Zerbi",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/om-comment-genesio-a-tout-change-pour-gouiri-par-rapport-a-de-zerbi-43977100",
+        "time": "2026-12-17T11:00:00Z"
+       },
+       {
+        "title": "Ligue 1 : Frank McCourt lâche un \"allez l'OM\" en sortant de la DNCG",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/ligue-1-frank-mccourt-lache-un-allez-lom-en-sortant-de-la-dncg-43977090",
+        "time": "2026-12-17T10:53:00Z"
        }
       ],
       "scorer": {
@@ -13072,12 +13072,12 @@
     ],
     "over25": 0.581,
     "levers": [],
-    "at": "2026-12-16T23:57+00:00",
+    "at": "2026-12-17T13:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-16T23:57+00:00",
+    "dataAt": "2026-12-17T13:09+00:00",
     "changes": 1,
     "model": {
-     "version": "508716b",
+     "version": "0dd1c51",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13103,6 +13103,12 @@
       "absences": [],
       "other": [
        {
+        "title": "U17 National : Lorient dompte Brest et lui vole la place sur le podium",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/u17-national-lorient-dompte-brest-et-lui-vole-la-place-sur-le-podium-43976011",
+        "time": "2026-12-17T07:38:00Z"
+       },
+       {
         "title": "FC Lorient : La métamorphose surprenante d’Isaak Touré",
         "publisher": "Morning Foot",
         "url": "https://onefootball.com/fr/news/fc-lorient-la-metamorphose-surprenante-disaak-toure-43972235",
@@ -13113,12 +13119,6 @@
         "publisher": "Foot National",
         "url": "https://onefootball.com/fr/news/national-1-grand-espoir-du-fc-lorient-samir-haribou-signe-son-premier-contrat-pro-avec-les-merlus-43970670",
         "time": "2026-12-16T10:24:00Z"
-       },
-       {
-        "title": "Mercato Lorient - Une jeune pépite des Merlus signe son premier contrat professionnel (officiel)",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-lorient-une-jeune-pepite-des-merlus-signe-son-premier-contrat-professionnel-officiel-43970415",
-        "time": "2026-12-16T09:36:00Z"
        }
       ],
       "scorer": {
@@ -13291,12 +13291,12 @@
     ],
     "over25": 0.425,
     "levers": [],
-    "at": "2026-12-16T23:57+00:00",
+    "at": "2026-12-17T13:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-16T23:57+00:00",
+    "dataAt": "2026-12-17T13:09+00:00",
     "changes": 1,
     "model": {
-     "version": "508716b",
+     "version": "0dd1c51",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13312,61 +13312,39 @@
    "src": "https://onefootball.com/fr/match/2688774",
    "ctx": {
     "known": true,
-    "absH": [
-     "buteur"
-    ],
+    "absH": [],
     "absA": [],
     "europeH": false,
     "europeA": false,
     "weather": "inconnu",
     "press": {
      "H": {
-      "absences": [
-       {
-        "title": "AS Monaco - Quatre forfaits confirmés face à Lincoln, une bonne nouvelle se profile pour Aleksandr Golovin",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/as-monaco-quatre-forfaits-confirmes-face-a-lincoln-une-bonne-nouvelle-se-profile-pour-aleksandr-golovin-43972707",
-        "time": "2026-12-16T15:59:00Z"
-       },
-       {
-        "title": "AS Monaco - Filipe Luís réagit à la prolongation de Paris Brunner et évoque les conséquences de son absence",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/as-monaco-filipe-luis-reagit-a-la-prolongation-de-paris-brunner-et-evoque-les-consequences-de-son-absence-43972642",
-        "time": "2026-12-16T15:42:00Z",
-        "about": "buteur"
-       }
-      ],
+      "absences": [],
       "other": [
        {
-        "title": "Filipe Luís appelle Monaco à rester concentré pour la première place en Conference League",
-        "publisher": "AS Monaco",
-        "url": "https://onefootball.com/fr/video/filipe-luis-appelle-monaco-a-rester-concentre-pour-la-premiere-place-en-conference-league-3NZhzNoLkhyS7HvoJLVMRkYlkJs",
-        "time": "2026-12-16T22:38:25Z"
-       },
-       {
-        "title": "Filipe Luís appelle Monaco à rester concentré pour la première place en Conference League",
-        "publisher": "AS Monaco",
-        "url": "https://onefootball.com/fr/video/filipe-luis-appelle-monaco-a-rester-concentre-pour-la-premiere-place-en-conference-league-3NZi5AZMVTlc7vrVgaCIbiLjC1x",
-        "time": "2026-12-16T22:31:00Z"
-       },
-       {
-        "title": "Kylian Mbappé a failli filer de Monaco, Leonardo Jardim raconte pourquoi",
+        "title": "Lincoln Red Imps, le club de Gibraltar qui défie Monaco au Louis-II",
         "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/kylian-mbappe-a-failli-filer-de-monaco-leonardo-jardim-raconte-pourquoi-43972834",
-        "time": "2026-12-16T16:15:05Z"
+        "url": "https://onefootball.com/fr/news/lincoln-red-imps-le-club-de-gibraltar-qui-defie-monaco-au-louis-ii-43977610",
+        "time": "2026-12-17T12:16:00Z"
+       },
+       {
+        "title": "Monaco-Lincoln Red Imps : chaîne TV, streaming… À quelle heure et où suivre cette dernière affiche de phase de ligue des Monégasques ?",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/monaco-lincoln-red-imps-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-derniere-affiche-de-phase-de-ligue-des-monegasques-43977345",
+        "time": "2026-12-17T11:34:00Z"
+       },
+       {
+        "title": "Monaco-Lincoln Red Imps : les compositions probables",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/monaco-lincoln-red-imps-les-compositions-probables-43976898",
+        "time": "2026-12-17T10:25:00Z"
        }
       ],
       "scorer": {
        "name": "Paris Brunner",
        "goals": 4
       },
-      "scorerOut": {
-       "title": "AS Monaco - Filipe Luís réagit à la prolongation de Paris Brunner et évoque les conséquences de son absence",
-       "publisher": "MadeInFOOT",
-       "url": "https://onefootball.com/fr/news/as-monaco-filipe-luis-reagit-a-la-prolongation-de-paris-brunner-et-evoque-les-consequences-de-son-absence-43972642",
-       "time": "2026-12-16T15:42:00Z",
-       "about": "buteur"
-      }
+      "scorerOut": null
      },
      "A": {
       "absences": [],
@@ -13532,12 +13510,12 @@
     ],
     "over25": 0.566,
     "levers": [],
-    "at": "2026-12-16T23:57+00:00",
+    "at": "2026-12-17T13:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-16T23:57+00:00",
+    "dataAt": "2026-12-17T13:09+00:00",
     "changes": 1,
     "model": {
-     "version": "508716b",
+     "version": "0dd1c51",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13745,12 +13723,12 @@
     ],
     "over25": 0.539,
     "levers": [],
-    "at": "2026-12-16T23:57+00:00",
+    "at": "2026-12-17T13:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-16T23:57+00:00",
+    "dataAt": "2026-12-17T13:09+00:00",
     "changes": 1,
     "model": {
-     "version": "508716b",
+     "version": "0dd1c51",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13792,22 +13770,22 @@
       "absences": [],
       "other": [
        {
+        "title": "Mercato : Mahamadou Nagida, priorité du Milan AC pour cet hiver",
+        "publisher": "Stade Rennais Online",
+        "url": "https://onefootball.com/fr/news/mercato-mahamadou-nagida-priorite-du-milan-ac-pour-cet-hiver-43976018",
+        "time": "2026-12-17T07:40:06Z"
+       },
+       {
+        "title": "Stade Rennais : Boulaye Dia parti pour s’inscrire sur la durée",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/stade-rennais-boulaye-dia-parti-pour-sinscrire-sur-la-duree-43975883",
+        "time": "2026-12-17T07:00:08Z"
+       },
+       {
         "title": "Stade Rennais : Regragui va devoir réparer une anomalie qui fait tâche",
         "publisher": "Morning Foot",
         "url": "https://onefootball.com/fr/news/stade-rennais-regragui-va-devoir-reparer-une-anomalie-qui-fait-tache-43973265",
         "time": "2026-12-16T17:30:49Z"
-       },
-       {
-        "title": "AC Milan : pourquoi Mahamadou Nagida a tapé dans l’œil des Rossoneri",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/ac-milan-pourquoi-mahamadou-nagida-a-tape-dans-loeil-des-rossoneri-43971140",
-        "time": "2026-12-16T11:35:05Z"
-       },
-       {
-        "title": "À quoi va ressembler le Stade rennais de Walid Regragui ?",
-        "publisher": "Stade Rennais Online",
-        "url": "https://onefootball.com/fr/news/a-quoi-va-ressembler-le-stade-rennais-de-walid-regragui-43970481",
-        "time": "2026-12-16T09:50:12Z"
        }
       ],
       "scorer": {
@@ -13952,12 +13930,12 @@
     ],
     "over25": 0.682,
     "levers": [],
-    "at": "2026-12-16T23:57+00:00",
+    "at": "2026-12-17T13:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-16T23:57+00:00",
+    "dataAt": "2026-12-17T13:09+00:00",
     "changes": 1,
     "model": {
-     "version": "508716b",
+     "version": "0dd1c51",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13992,22 +13970,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Mercato OL - Attendu l'été prochain, le départ de Nicolas Tagliafico pourrait avoir lieu plus tôt que prévu",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-ol-attendu-lete-prochain-le-depart-de-nicolas-tagliafico-pourrait-avoir-lieu-plus-tot-que-prevu-43974021",
-        "time": "2026-12-16T19:40:00Z"
+        "title": "Coupe Gambardella : l'OL voyagera à Troyes",
+        "publisher": "Olympique-et-Lyonnais",
+        "url": "https://onefootball.com/fr/news/coupe-gambardella-lol-voyagera-a-troyes-43977316",
+        "time": "2026-12-17T11:40:00Z"
        },
        {
-        "title": "Mercato OL - Lyon en concurrence avec l'AS Monaco et plusieurs clubs européens pour recruter un international belge",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-ol-lyon-en-concurrence-avec-las-monaco-et-plusieurs-clubs-europeens-pour-recruter-un-international-belge-43973764",
-        "time": "2026-12-16T18:44:00Z"
+        "title": "OL : les supporters de Nancy autorisés ce dimanche",
+        "publisher": "Olympique-et-Lyonnais",
+        "url": "https://onefootball.com/fr/news/ol-les-supporters-de-nancy-autorises-ce-dimanche-43976707",
+        "time": "2026-12-17T10:00:00Z"
        },
        {
-        "title": "OL : cinq stades qui pourraient accueillir les Gones en cas de départ provisoire du Groupama Stadium en 2030",
+        "title": "OL : quelle tendance avant le passage devant la DNCG ?",
         "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/ol-cinq-stades-qui-pourraient-accueillir-les-gones-en-cas-de-depart-provisoire-du-groupama-stadium-en-2030-43972395",
-        "time": "2026-12-16T15:01:00Z"
+        "url": "https://onefootball.com/fr/news/ol-quelle-tendance-avant-le-passage-devant-la-dncg-43976395",
+        "time": "2026-12-17T09:01:00Z"
        }
       ],
       "scorer": {
@@ -14152,12 +14130,12 @@
     ],
     "over25": 0.493,
     "levers": [],
-    "at": "2026-12-16T23:57+00:00",
+    "at": "2026-12-17T13:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-16T23:57+00:00",
+    "dataAt": "2026-12-17T13:09+00:00",
     "changes": 1,
     "model": {
-     "version": "508716b",
+     "version": "0dd1c51",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14371,12 +14349,12 @@
     ],
     "over25": 0.5,
     "levers": [],
-    "at": "2026-12-16T23:57+00:00",
+    "at": "2026-12-17T13:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-16T23:57+00:00",
+    "dataAt": "2026-12-17T13:09+00:00",
     "changes": 1,
     "model": {
-     "version": "508716b",
+     "version": "0dd1c51",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14584,12 +14562,12 @@
     ],
     "over25": 0.532,
     "levers": [],
-    "at": "2026-12-16T23:57+00:00",
+    "at": "2026-12-17T13:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-16T23:57+00:00",
+    "dataAt": "2026-12-17T13:09+00:00",
     "changes": 1,
     "model": {
-     "version": "508716b",
+     "version": "0dd1c51",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14612,25 +14590,32 @@
     "weather": "inconnu",
     "press": {
      "H": {
-      "absences": [],
+      "absences": [
+       {
+        "title": "Discipline : R. A. S pour le RC Lens, Sidi Bane n’échappe pas à la suspension après avoir échappé à l’expulsion",
+        "publisher": "Lensois.com",
+        "url": "https://onefootball.com/fr/news/discipline-r-a-s-pour-le-rc-lens-sidi-bane-nechappe-pas-a-la-suspension-apres-avoir-echappe-a-lexpulsion-43975738",
+        "time": "2026-12-17T06:17:23Z"
+       }
+      ],
       "other": [
        {
-        "title": "Walid Mesloub : « Les garçons avancent bien »",
+        "title": "Le point sur le classement du Challenge Espoirs après la victoire du RC Lens face à Valenciennes",
         "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/walid-mesloub-les-garcons-avancent-bien-43973101",
-        "time": "2026-12-16T17:02:07Z"
+        "url": "https://onefootball.com/fr/news/le-point-sur-le-classement-du-challenge-espoirs-apres-la-victoire-du-rc-lens-face-a-valenciennes-43977020",
+        "time": "2026-12-17T10:47:02Z"
        },
        {
-        "title": "[Challenge Espoirs] Le RC Lens fait tomber Valenciennes au bout d’un bon derby",
-        "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/challenge-espoirs-le-rc-lens-fait-tomber-valenciennes-au-bout-dun-bon-derby-43972682",
-        "time": "2026-12-16T15:50:19Z"
+        "title": "RC Lens : Enfin le retour d’un joueur au premier plan",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/rc-lens-enfin-le-retour-dun-joueur-au-premier-plan-43976599",
+        "time": "2026-12-17T09:30:31Z"
        },
        {
-        "title": "Lens : la révélation dingue de l'adjoint de Sage sur son retour avorté",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/lens-la-revelation-dingue-de-ladjoint-de-sage-sur-son-retour-avorte-43971991",
-        "time": "2026-12-16T14:02:00Z"
+        "title": "Pour la 21e année, les Tigers et le RC Lens ont rendu visite aux enfants hospitalisés la hotte pleine de cadeaux",
+        "publisher": "Lensois.com",
+        "url": "https://onefootball.com/fr/news/pour-la-21e-annee-les-tigers-et-le-rc-lens-ont-rendu-visite-aux-enfants-hospitalises-la-hotte-pleine-de-cadeaux-43975719",
+        "time": "2026-12-17T06:08:39Z"
        }
       ],
       "scorer": {
@@ -14643,22 +14628,22 @@
       "absences": [],
       "other": [
        {
-        "title": "PSG - Luis Enrique explique pourquoi il n'accorde pas une importance particulière aux statistiques de Ferran Torres",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/psg-luis-enrique-explique-pourquoi-il-naccorde-pas-une-importance-particuliere-aux-statistiques-de-ferran-torres-43974661",
-        "time": "2026-12-16T21:43:00Z"
+        "title": "Mercato – Un prodige de Chelsea dans le viseur du PSG",
+        "publisher": "Parisfans.fr",
+        "url": "https://onefootball.com/fr/news/mercato-un-prodige-de-chelsea-dans-le-viseur-du-psg-43977629",
+        "time": "2026-12-17T12:06:18Z"
        },
        {
-        "title": "« Je suis intéressé par l’avenir » : après le sacre du PSG en Coupe Intercontinentale, Luis Enrique affiche déjà ses ambitions",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/je-suis-interesse-par-lavenir-apres-le-sacre-du-psg-en-coupe-intercontinentale-luis-enrique-affiche-deja-ses-ambitions-43974624",
-        "time": "2026-12-16T21:33:00Z"
+        "title": "PSG/Mamelodi Sundowns – Luis Enrique répond cash aux inquiétudes",
+        "publisher": "Parisfans.fr",
+        "url": "https://onefootball.com/fr/news/psgmamelodi-sundowns-luis-enrique-repond-cash-aux-inquietudes-43977317",
+        "time": "2026-12-17T11:00:38Z"
        },
        {
-        "title": "PSG : \"Au fil du temps, tu t’habitues aux finales\", le discours incroyable de Mayulu",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/psg-au-fil-du-temps-tu-thabitues-aux-finales-le-discours-incroyable-de-mayulu-43974522",
-        "time": "2026-12-16T21:20:00Z"
+        "title": "PSG/Mamelodi Sundowns – Mayulu se lâche sur l’objectif pour la suite",
+        "publisher": "Parisfans.fr",
+        "url": "https://onefootball.com/fr/news/psgmamelodi-sundowns-mayulu-se-lache-sur-lobjectif-pour-la-suite-43976819",
+        "time": "2026-12-17T10:00:07Z"
        }
       ],
       "scorer": {
@@ -14803,12 +14788,12 @@
     ],
     "over25": 0.624,
     "levers": [],
-    "at": "2026-12-16T23:57+00:00",
+    "at": "2026-12-17T13:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-16T23:57+00:00",
+    "dataAt": "2026-12-17T13:09+00:00",
     "changes": 1,
     "model": {
-     "version": "508716b",
+     "version": "0dd1c51",
      "mu": 0.225,
      "home": 0.21
     }
