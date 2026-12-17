@@ -6,8 +6,8 @@
   "lastResult": "2026-12-13",
   "lastMatchday": 14,
   "nextMatchday": 15,
-  "fetchedAt": "2026-12-17T13:09+00:00",
-  "generatedAt": "2026-12-17T13:12+00:00",
+  "fetchedAt": "2026-12-17T21:15+00:00",
+  "generatedAt": "2026-12-17T21:18+00:00",
   "checks": {
    "compared": 126,
    "agree": 126,
@@ -19,11 +19,11 @@
     "id": "onefootball",
     "label": "OneFootball (matchs, compos, presse)",
     "status": "ok",
-    "lastOk": "2026-12-17T13:09+00:00",
-    "lastAttempt": "2026-12-17T13:09+00:00",
+    "lastOk": "2026-12-17T21:15+00:00",
+    "lastAttempt": "2026-12-17T21:15+00:00",
     "error": null,
     "failures": 0,
-    "count": 196
+    "count": 197
    },
    {
     "id": "onefootball_quick",
@@ -39,8 +39,8 @@
     "id": "espn",
     "label": "ESPN (scores à la pause)",
     "status": "ok",
-    "lastOk": "2026-12-17T13:11+00:00",
-    "lastAttempt": "2026-12-17T13:11+00:00",
+    "lastOk": "2026-12-17T21:17+00:00",
+    "lastAttempt": "2026-12-17T21:17+00:00",
     "error": null,
     "failures": 0,
     "count": 126
@@ -49,18 +49,18 @@
     "id": "weather",
     "label": "Prévisions météo (Open-Meteo)",
     "status": "ok",
-    "lastOk": "2026-12-17T13:11+00:00",
-    "lastAttempt": "2026-12-17T13:11+00:00",
+    "lastOk": "2026-12-17T21:17+00:00",
+    "lastAttempt": "2026-12-17T21:17+00:00",
     "error": null,
     "failures": 0,
-    "count": 3
+    "count": 0
    },
    {
     "id": "footballdata",
     "label": "football-data.co.uk (cotes)",
     "status": "ok",
-    "lastOk": "2026-12-17T13:11+00:00",
-    "lastAttempt": "2026-12-17T13:11+00:00",
+    "lastOk": "2026-12-17T21:17+00:00",
+    "lastAttempt": "2026-12-17T21:17+00:00",
     "error": null,
     "failures": 0,
     "count": 126
@@ -69,8 +69,8 @@
     "id": "history",
     "label": "Historique (ESPN, archives météo)",
     "status": "ok",
-    "lastOk": "2026-12-17T13:11+00:00",
-    "lastAttempt": "2026-12-17T13:11+00:00",
+    "lastOk": "2026-12-17T21:17+00:00",
+    "lastAttempt": "2026-12-17T21:17+00:00",
     "error": null,
     "failures": 0,
     "count": 1264
@@ -811,7 +811,7 @@
    "notInCommon": 0
   },
   "linked": 1044,
-  "generatedAt": "2026-12-17T13:11+00:00",
+  "generatedAt": "2026-12-17T21:17+00:00",
   "levers": {
    "buteur": {
     "n": 343,
@@ -865,7 +865,7 @@
    },
    "meteo": {
     "n": 111,
-    "nKnown": 1035,
+    "nKnown": 1036,
     "nTest": 96,
     "own": 0.991,
     "other": 0.991,
@@ -12884,22 +12884,22 @@
       "absences": [],
       "other": [
        {
+        "title": "Stade Brestois - Brendan Chardonnet pourrait effectuer son grand retour avec le Stade Brestois !",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/stade-brestois-brendan-chardonnet-pourrait-effectuer-son-grand-retour-avec-le-stade-brestois-43979088",
+        "time": "2026-12-17T16:05:00Z"
+       },
+       {
+        "title": "Brest : Julien Lachuer relance son capitaine avant Châteaubriant",
+        "publisher": "BeFootball",
+        "url": "https://onefootball.com/fr/news/brest-julien-lachuer-relance-son-capitaine-avant-chateaubriant-43978751",
+        "time": "2026-12-17T15:20:05Z"
+       },
+       {
         "title": "U19 National : Brest s’offre le derby avancé face à Lorient et remonte au classement",
         "publisher": "Foot National",
         "url": "https://onefootball.com/fr/news/u19-national-brest-soffre-le-derby-avance-face-a-lorient-et-remonte-au-classement-43973219",
         "time": "2026-12-16T17:28:00Z"
-       },
-       {
-        "title": "Mercato Brest - Le Stade Brestois annonce un départ (officiel)",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-brest-le-stade-brestois-annonce-un-depart-officiel-43965960",
-        "time": "2026-12-15T14:09:00Z"
-       },
-       {
-        "title": "Brest – Troyes (0-1) : Diawara crucifie Brest à la dernière seconde",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/brest-troyes-0-1-diawara-crucifie-brest-a-la-derniere-seconde-43951073",
-        "time": "2026-12-12T23:15:05Z"
        }
       ],
       "scorer": {
@@ -12912,22 +12912,22 @@
       "absences": [],
       "other": [
        {
-        "title": "OM : \"Je suis serein\", Stéphane Richard rassure après son double oral devant la DNCG",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/om-je-suis-serein-stephane-richard-rassure-apres-son-double-oral-devant-la-dncg-43977446",
-        "time": "2026-12-17T12:00:00Z"
+        "title": "OM – L’UEFA repousse son verdict à vendredi",
+        "publisher": "CoeurMarseillais",
+        "url": "https://onefootball.com/fr/news/om-luefa-repousse-son-verdict-a-vendredi-43980751",
+        "time": "2026-12-17T21:00:36Z"
        },
        {
-        "title": "OM : comment Genesio a tout changé pour Gouiri par rapport à De Zerbi",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/om-comment-genesio-a-tout-change-pour-gouiri-par-rapport-a-de-zerbi-43977100",
-        "time": "2026-12-17T11:00:00Z"
-       },
-       {
-        "title": "Ligue 1 : Frank McCourt lâche un \"allez l'OM\" en sortant de la DNCG",
+        "title": "OM : malgré la sanction historique de la DNCG, Marseille ne va pas faire appel",
         "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/ligue-1-frank-mccourt-lache-un-allez-lom-en-sortant-de-la-dncg-43977090",
-        "time": "2026-12-17T10:53:00Z"
+        "url": "https://onefootball.com/fr/news/om-malgre-la-sanction-historique-de-la-dncg-marseille-ne-va-pas-faire-appel-43980730",
+        "time": "2026-12-17T21:00:00Z"
+       },
+       {
+        "title": "OM - L'Olympique de Marseille réagit à la sanction infligée par la DNCG",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/om-lolympique-de-marseille-reagit-a-la-sanction-infligee-par-la-dncg-43980146",
+        "time": "2026-12-17T19:10:00Z"
        }
       ],
       "scorer": {
@@ -13072,12 +13072,12 @@
     ],
     "over25": 0.581,
     "levers": [],
-    "at": "2026-12-17T13:12+00:00",
+    "at": "2026-12-17T21:18+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-17T13:09+00:00",
+    "dataAt": "2026-12-17T21:15+00:00",
     "changes": 1,
     "model": {
-     "version": "0dd1c51",
+     "version": "a58f3d9",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13131,6 +13131,12 @@
       "absences": [],
       "other": [
        {
+        "title": "AJ Auxerre : deux bonnes nouvelles et un coup dur pour Will Still",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/aj-auxerre-deux-bonnes-nouvelles-et-un-coup-dur-pour-will-still-43978158",
+        "time": "2026-12-17T13:45:39Z"
+       },
+       {
         "title": "AJ Auxerre Mercato : deux priorités se dessinent pour cet hiver",
         "publisher": "Morning Foot",
         "url": "https://onefootball.com/fr/news/aj-auxerre-mercato-deux-priorites-se-dessinent-pour-cet-hiver-43967570",
@@ -13141,12 +13147,6 @@
         "publisher": "Morning Foot",
         "url": "https://onefootball.com/fr/news/aj-auxerre-will-still-voit-des-progres-les-points-disent-linverse-43948167",
         "time": "2026-12-12T14:00:36Z"
-       },
-       {
-        "title": "AJ Auxerre - Will Still se pose de grosses questions sur son équipe",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/aj-auxerre-will-still-se-pose-de-grosses-questions-sur-son-equipe-43946512",
-        "time": "2026-12-12T09:04:00Z"
        }
       ],
       "scorer": {
@@ -13291,12 +13291,12 @@
     ],
     "over25": 0.425,
     "levers": [],
-    "at": "2026-12-17T13:12+00:00",
+    "at": "2026-12-17T21:18+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-17T13:09+00:00",
+    "dataAt": "2026-12-17T21:15+00:00",
     "changes": 1,
     "model": {
-     "version": "0dd1c51",
+     "version": "a58f3d9",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13322,22 +13322,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Lincoln Red Imps, le club de Gibraltar qui défie Monaco au Louis-II",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/lincoln-red-imps-le-club-de-gibraltar-qui-defie-monaco-au-louis-ii-43977610",
-        "time": "2026-12-17T12:16:00Z"
+        "title": "ASM-LRI : Les compositions",
+        "publisher": "ASM-SUPPORTERS.FR",
+        "url": "https://onefootball.com/fr/news/asm-lri-les-compositions-43980292",
+        "time": "2026-12-17T19:32:36Z"
        },
        {
-        "title": "Monaco-Lincoln Red Imps : chaîne TV, streaming… À quelle heure et où suivre cette dernière affiche de phase de ligue des Monégasques ?",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/monaco-lincoln-red-imps-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-derniere-affiche-de-phase-de-ligue-des-monegasques-43977345",
-        "time": "2026-12-17T11:34:00Z"
+        "title": "Ligue Conference - AS Monaco - Lincoln Red Imps : les compos officielles",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ligue-conference-as-monaco-lincoln-red-imps-les-compos-officielles-43980015",
+        "time": "2026-12-17T18:45:00Z"
        },
        {
-        "title": "Monaco-Lincoln Red Imps : les compositions probables",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/monaco-lincoln-red-imps-les-compositions-probables-43976898",
-        "time": "2026-12-17T10:25:00Z"
+        "title": "AS Monaco : un cadre de plus en plus contesté, Filipe Luís le défend",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/as-monaco-un-cadre-de-plus-en-plus-conteste-filipe-luis-le-defend-43979769",
+        "time": "2026-12-17T18:00:29Z"
        }
       ],
       "scorer": {
@@ -13510,12 +13510,12 @@
     ],
     "over25": 0.566,
     "levers": [],
-    "at": "2026-12-17T13:12+00:00",
+    "at": "2026-12-17T21:18+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-17T13:09+00:00",
+    "dataAt": "2026-12-17T21:15+00:00",
     "changes": 1,
     "model": {
-     "version": "0dd1c51",
+     "version": "a58f3d9",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13723,12 +13723,12 @@
     ],
     "over25": 0.539,
     "levers": [],
-    "at": "2026-12-17T13:12+00:00",
+    "at": "2026-12-17T21:18+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-17T13:09+00:00",
+    "dataAt": "2026-12-17T21:15+00:00",
     "changes": 1,
     "model": {
-     "version": "0dd1c51",
+     "version": "a58f3d9",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13930,12 +13930,12 @@
     ],
     "over25": 0.682,
     "levers": [],
-    "at": "2026-12-17T13:12+00:00",
+    "at": "2026-12-17T21:18+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-17T13:09+00:00",
+    "dataAt": "2026-12-17T21:15+00:00",
     "changes": 1,
     "model": {
-     "version": "0dd1c51",
+     "version": "a58f3d9",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13967,25 +13967,32 @@
       "scorerOut": null
      },
      "A": {
-      "absences": [],
+      "absences": [
+       {
+        "title": "OL - Carlos Vicens enregistre (enfin) un premier retour de blessure",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ol-carlos-vicens-enregistre-enfin-un-premier-retour-de-blessure-43978476",
+        "time": "2026-12-17T14:45:00Z"
+       }
+      ],
       "other": [
        {
-        "title": "Coupe Gambardella : l'OL voyagera à Troyes",
-        "publisher": "Olympique-et-Lyonnais",
-        "url": "https://onefootball.com/fr/news/coupe-gambardella-lol-voyagera-a-troyes-43977316",
-        "time": "2026-12-17T11:40:00Z"
-       },
-       {
-        "title": "OL : les supporters de Nancy autorisés ce dimanche",
-        "publisher": "Olympique-et-Lyonnais",
-        "url": "https://onefootball.com/fr/news/ol-les-supporters-de-nancy-autorises-ce-dimanche-43976707",
-        "time": "2026-12-17T10:00:00Z"
-       },
-       {
-        "title": "OL : quelle tendance avant le passage devant la DNCG ?",
+        "title": "OL : la DNCG a tranché pour les Gones !",
         "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/ol-quelle-tendance-avant-le-passage-devant-la-dncg-43976395",
-        "time": "2026-12-17T09:01:00Z"
+        "url": "https://onefootball.com/fr/news/ol-la-dncg-a-tranche-pour-les-gones-43980203",
+        "time": "2026-12-17T19:21:00Z"
+       },
+       {
+        "title": "La DNCG surveille toujours l'OL pour les salaires",
+        "publisher": "Olympique-et-Lyonnais",
+        "url": "https://onefootball.com/fr/news/la-dncg-surveille-toujours-lol-pour-les-salaires-43980072",
+        "time": "2026-12-17T19:00:00Z"
+       },
+       {
+        "title": "Coupe de France : l'OL plutôt à l'aise lors de son entrée en lice",
+        "publisher": "Olympique-et-Lyonnais",
+        "url": "https://onefootball.com/fr/news/coupe-de-france-lol-plutot-a-laise-lors-de-son-entree-en-lice-43978562",
+        "time": "2026-12-17T15:00:00Z"
        }
       ],
       "scorer": {
@@ -14130,12 +14137,12 @@
     ],
     "over25": 0.493,
     "levers": [],
-    "at": "2026-12-17T13:12+00:00",
+    "at": "2026-12-17T21:18+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-17T13:09+00:00",
+    "dataAt": "2026-12-17T21:15+00:00",
     "changes": 1,
     "model": {
-     "version": "0dd1c51",
+     "version": "a58f3d9",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14349,12 +14356,12 @@
     ],
     "over25": 0.5,
     "levers": [],
-    "at": "2026-12-17T13:12+00:00",
+    "at": "2026-12-17T21:18+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-17T13:09+00:00",
+    "dataAt": "2026-12-17T21:15+00:00",
     "changes": 1,
     "model": {
-     "version": "0dd1c51",
+     "version": "a58f3d9",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14562,12 +14569,12 @@
     ],
     "over25": 0.532,
     "levers": [],
-    "at": "2026-12-17T13:12+00:00",
+    "at": "2026-12-17T21:18+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-17T13:09+00:00",
+    "dataAt": "2026-12-17T21:15+00:00",
     "changes": 1,
     "model": {
-     "version": "0dd1c51",
+     "version": "a58f3d9",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14600,22 +14607,22 @@
       ],
       "other": [
        {
-        "title": "Le point sur le classement du Challenge Espoirs après la victoire du RC Lens face à Valenciennes",
+        "title": "Vendredi, jour de conf au RC Lens",
         "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/le-point-sur-le-classement-du-challenge-espoirs-apres-la-victoire-du-rc-lens-face-a-valenciennes-43977020",
-        "time": "2026-12-17T10:47:02Z"
+        "url": "https://onefootball.com/fr/news/vendredi-jour-de-conf-au-rc-lens-43979360",
+        "time": "2026-12-17T17:00:00Z"
        },
        {
-        "title": "RC Lens : Enfin le retour d’un joueur au premier plan",
-        "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/rc-lens-enfin-le-retour-dun-joueur-au-premier-plan-43976599",
-        "time": "2026-12-17T09:30:31Z"
+        "title": "Les Programmes de Partenariat du RC Lens Côté Paris Sportifs",
+        "publisher": "Lensois.com",
+        "url": "https://onefootball.com/fr/news/les-programmes-de-partenariat-du-rc-lens-cote-paris-sportifs-43979301",
+        "time": "2026-12-17T16:46:39Z"
        },
        {
-        "title": "Pour la 21e année, les Tigers et le RC Lens ont rendu visite aux enfants hospitalisés la hotte pleine de cadeaux",
+        "title": "Le RC Lens dans le Top 10 des équipes qui tentent le plus en Ligue des Champions",
         "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/pour-la-21e-annee-les-tigers-et-le-rc-lens-ont-rendu-visite-aux-enfants-hospitalises-la-hotte-pleine-de-cadeaux-43975719",
-        "time": "2026-12-17T06:08:39Z"
+        "url": "https://onefootball.com/fr/news/le-rc-lens-dans-le-top-10-des-equipes-qui-tentent-le-plus-en-ligue-des-champions-43979026",
+        "time": "2026-12-17T16:01:40Z"
        }
       ],
       "scorer": {
@@ -14628,22 +14635,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Mercato – Un prodige de Chelsea dans le viseur du PSG",
-        "publisher": "Parisfans.fr",
-        "url": "https://onefootball.com/fr/news/mercato-un-prodige-de-chelsea-dans-le-viseur-du-psg-43977629",
-        "time": "2026-12-17T12:06:18Z"
+        "title": "Mercato PSG - Le PSG en bonne voie pour sécuriser l'avenir de deux titis !",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/mercato-psg-le-psg-en-bonne-voie-pour-securiser-lavenir-de-deux-titis-43980609",
+        "time": "2026-12-17T20:32:00Z"
        },
        {
-        "title": "PSG/Mamelodi Sundowns – Luis Enrique répond cash aux inquiétudes",
-        "publisher": "Parisfans.fr",
-        "url": "https://onefootball.com/fr/news/psgmamelodi-sundowns-luis-enrique-repond-cash-aux-inquietudes-43977317",
-        "time": "2026-12-17T11:00:38Z"
+        "title": "Mercato PSG - Le PSG a envoyé des offres de prolongation à deux joueurs clés de son milieu de terrain !",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/mercato-psg-le-psg-a-envoye-des-offres-de-prolongation-a-deux-joueurs-cles-de-son-milieu-de-terrain-43980469",
+        "time": "2026-12-17T20:06:00Z"
        },
        {
-        "title": "PSG/Mamelodi Sundowns – Mayulu se lâche sur l’objectif pour la suite",
-        "publisher": "Parisfans.fr",
-        "url": "https://onefootball.com/fr/news/psgmamelodi-sundowns-mayulu-se-lache-sur-lobjectif-pour-la-suite-43976819",
-        "time": "2026-12-17T10:00:07Z"
+        "title": "Mercato PSG - Grandes nouvelles concernant les prolongations d'Ousmane Dembélé et Khvicha Kvaratskhelia",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/mercato-psg-grandes-nouvelles-concernant-les-prolongations-dousmane-dembele-et-khvicha-kvaratskhelia-43980321",
+        "time": "2026-12-17T19:36:00Z"
        }
       ],
       "scorer": {
@@ -14788,12 +14795,12 @@
     ],
     "over25": 0.624,
     "levers": [],
-    "at": "2026-12-17T13:12+00:00",
+    "at": "2026-12-17T21:18+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-17T13:09+00:00",
+    "dataAt": "2026-12-17T21:15+00:00",
     "changes": 1,
     "model": {
-     "version": "0dd1c51",
+     "version": "a58f3d9",
      "mu": 0.225,
      "home": 0.21
     }
