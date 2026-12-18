@@ -6,8 +6,8 @@
   "lastResult": "2026-12-13",
   "lastMatchday": 14,
   "nextMatchday": 15,
-  "fetchedAt": "2026-12-18T12:50+00:00",
-  "generatedAt": "2026-12-18T12:52+00:00",
+  "fetchedAt": "2026-12-18T21:09+00:00",
+  "generatedAt": "2026-12-18T21:12+00:00",
   "checks": {
    "compared": 126,
    "agree": 126,
@@ -19,11 +19,11 @@
     "id": "onefootball",
     "label": "OneFootball (matchs, compos, presse)",
     "status": "ok",
-    "lastOk": "2026-12-18T12:50+00:00",
-    "lastAttempt": "2026-12-18T12:50+00:00",
+    "lastOk": "2026-12-18T21:09+00:00",
+    "lastAttempt": "2026-12-18T21:09+00:00",
     "error": null,
     "failures": 0,
-    "count": 198
+    "count": 199
    },
    {
     "id": "onefootball_quick",
@@ -39,8 +39,8 @@
     "id": "espn",
     "label": "ESPN (scores à la pause)",
     "status": "ok",
-    "lastOk": "2026-12-18T12:51+00:00",
-    "lastAttempt": "2026-12-18T12:51+00:00",
+    "lastOk": "2026-12-18T21:11+00:00",
+    "lastAttempt": "2026-12-18T21:11+00:00",
     "error": null,
     "failures": 0,
     "count": 126
@@ -49,8 +49,8 @@
     "id": "weather",
     "label": "Prévisions météo (Open-Meteo)",
     "status": "ok",
-    "lastOk": "2026-12-18T12:51+00:00",
-    "lastAttempt": "2026-12-18T12:51+00:00",
+    "lastOk": "2026-12-18T21:11+00:00",
+    "lastAttempt": "2026-12-18T21:11+00:00",
     "error": null,
     "failures": 0,
     "count": 0
@@ -59,8 +59,8 @@
     "id": "footballdata",
     "label": "football-data.co.uk (cotes)",
     "status": "ok",
-    "lastOk": "2026-12-18T12:51+00:00",
-    "lastAttempt": "2026-12-18T12:51+00:00",
+    "lastOk": "2026-12-18T21:11+00:00",
+    "lastAttempt": "2026-12-18T21:11+00:00",
     "error": null,
     "failures": 0,
     "count": 126
@@ -69,8 +69,8 @@
     "id": "history",
     "label": "Historique (ESPN, archives météo)",
     "status": "ok",
-    "lastOk": "2026-12-18T12:51+00:00",
-    "lastAttempt": "2026-12-18T12:51+00:00",
+    "lastOk": "2026-12-18T21:11+00:00",
+    "lastAttempt": "2026-12-18T21:11+00:00",
     "error": null,
     "failures": 0,
     "count": 1264
@@ -811,7 +811,7 @@
    "notInCommon": 0
   },
   "linked": 1044,
-  "generatedAt": "2026-12-18T12:52+00:00",
+  "generatedAt": "2026-12-18T21:11+00:00",
   "levers": {
    "buteur": {
     "n": 343,
@@ -865,7 +865,7 @@
    },
    "meteo": {
     "n": 111,
-    "nKnown": 1036,
+    "nKnown": 1041,
     "nTest": 96,
     "own": 0.991,
     "other": 0.991,
@@ -12884,6 +12884,12 @@
       "absences": [],
       "other": [
        {
+        "title": "Stade Brestois : Julien Lachuer a une équipe de podium… sur le papier",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/stade-brestois-julien-lachuer-a-une-equipe-de-podium-sur-le-papier-43987224",
+        "time": "2026-12-18T19:00:18Z"
+       },
+       {
         "title": "Stade Brestois - Brendan Chardonnet pourrait effectuer son grand retour avec le Stade Brestois !",
         "publisher": "MadeInFOOT",
         "url": "https://onefootball.com/fr/news/stade-brestois-brendan-chardonnet-pourrait-effectuer-son-grand-retour-avec-le-stade-brestois-43979088",
@@ -12894,12 +12900,6 @@
         "publisher": "BeFootball",
         "url": "https://onefootball.com/fr/news/brest-julien-lachuer-relance-son-capitaine-avant-chateaubriant-43978751",
         "time": "2026-12-17T15:20:05Z"
-       },
-       {
-        "title": "U19 National : Brest s’offre le derby avancé face à Lorient et remonte au classement",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/u19-national-brest-soffre-le-derby-avance-face-a-lorient-et-remonte-au-classement-43973219",
-        "time": "2026-12-16T17:28:00Z"
        }
       ],
       "scorer": {
@@ -12909,32 +12909,25 @@
       "scorerOut": null
      },
      "A": {
-      "absences": [
-       {
-        "title": "OM - Quatre absents à l'entraînement collectif avant le match de Coupe de France contre l'US Castanet",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/om-quatre-absents-a-lentrainement-collectif-avant-le-match-de-coupe-de-france-contre-lus-castanet-43983542",
-        "time": "2026-12-18T11:10:00Z"
-       }
-      ],
+      "absences": [],
       "other": [
        {
-        "title": "Mercato OM : Un nouveau prétendant débarque pour Pierre-Émile Højbjerg",
-        "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/mercato-om-un-nouveau-pretendant-debarque-pour-pierre-emilehojbjerg-43983857",
-        "time": "2026-12-18T12:00:50Z"
-       },
-       {
-        "title": "Mercato OM - Après la sanction de la DNCG, l'OM prépare le mercato hivernal et cible trois postes clés !",
+        "title": "OM - \"Choc\", \"acharnement\" et \"violence\" : Stéphane Richard entre incompréhension et colère après les sanctions de l'UEFA",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-om-apres-la-sanction-de-la-dncg-lom-prepare-le-mercato-hivernal-et-cible-trois-postes-cles-43983497",
-        "time": "2026-12-18T10:58:00Z"
+        "url": "https://onefootball.com/fr/news/om-choc-acharnement-et-violence-stephane-richard-entre-incomprehension-et-colere-apres-les-sanctions-de-luefa-43987445",
+        "time": "2026-12-18T19:45:00Z"
        },
        {
-        "title": "OM : le détail choc qui a précipité la sanction historique de la DNCG",
+        "title": "OM sanctionné, pas l’OL : ce qui a fait la différence devant la DNCG",
         "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/om-le-detail-choc-qui-a-precipite-la-sanction-historique-de-la-dncg-43983216",
-        "time": "2026-12-18T10:19:00Z"
+        "url": "https://onefootball.com/fr/news/om-sanctionne-pas-lol-ce-qui-a-fait-la-difference-devant-la-dncg-43987400",
+        "time": "2026-12-18T19:35:06Z"
+       },
+       {
+        "title": "OM - \"Des néonazis ont sali notre stade\" : la colère du maire de Marseille, Benoît Payan, après les sanctions de l'UEFA",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/om-des-neonazis-ont-sali-notre-stade-la-colere-du-maire-de-marseille-benoit-payan-apres-les-sanctions-de-luefa-43987005",
+        "time": "2026-12-18T18:30:00Z"
        }
       ],
       "scorer": {
@@ -13079,12 +13072,12 @@
     ],
     "over25": 0.581,
     "levers": [],
-    "at": "2026-12-18T12:52+00:00",
+    "at": "2026-12-18T21:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-18T12:50+00:00",
+    "dataAt": "2026-12-18T21:09+00:00",
     "changes": 1,
     "model": {
-     "version": "eba55bc",
+     "version": "4acd58f",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13117,22 +13110,22 @@
       ],
       "other": [
        {
+        "title": "Lorient, Strasbourg, Angers, Nantes… les compos du soir en Coupe de France",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/lorient-strasbourg-angers-nantes-les-compos-du-soir-en-coupe-de-france-43987405",
+        "time": "2026-12-18T19:24:00Z"
+       },
+       {
+        "title": "Coupe de France - Stade Bordelais - FC Lorient : les compos officielles",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/coupe-de-france-stade-bordelais-fc-lorient-les-compos-officielles-43987227",
+        "time": "2026-12-18T19:05:00Z"
+       },
+       {
         "title": "Stade Bordelais – Lorient : compos probables, chaîne TV et heure",
         "publisher": "BeFootball",
         "url": "https://onefootball.com/fr/news/stade-bordelais-lorient-compos-probables-chaine-tv-et-heure-43982702",
         "time": "2026-12-18T08:45:05Z"
-       },
-       {
-        "title": "Coupe de France - Stade Bordelais - FC Lorient : les compos probables",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/coupe-de-france-stade-bordelais-fc-lorient-les-compos-probables-43982447",
-        "time": "2026-12-18T08:00:00Z"
-       },
-       {
-        "title": "Stade Bordelais-Lorient : sur quelle chaîne et à quelle heure suivre le match des 32es de finale de la Coupe de France ?",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/stade-bordelais-lorient-sur-quelle-chaine-et-a-quelle-heure-suivre-le-match-des-32es-de-finale-de-la-coupe-de-france-43981850",
-        "time": "2026-12-18T05:20:00Z"
        }
       ],
       "scorer": {
@@ -13145,6 +13138,12 @@
       "absences": [],
       "other": [
        {
+        "title": "AJ Auxerre - Le groupe de l'AJA convoqué par Will Still pour le 32ème de finale de CDF face à l'UCS Cosne",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/aj-auxerre-le-groupe-de-laja-convoque-par-will-still-pour-le-32eme-de-finale-de-cdf-face-a-lucs-cosne-43986405",
+        "time": "2026-12-18T16:38:00Z"
+       },
+       {
         "title": "AJ Auxerre : deux bonnes nouvelles et un coup dur pour Will Still",
         "publisher": "Morning Foot",
         "url": "https://onefootball.com/fr/news/aj-auxerre-deux-bonnes-nouvelles-et-un-coup-dur-pour-will-still-43978158",
@@ -13155,12 +13154,6 @@
         "publisher": "Morning Foot",
         "url": "https://onefootball.com/fr/news/aj-auxerre-mercato-deux-priorites-se-dessinent-pour-cet-hiver-43967570",
         "time": "2026-12-15T18:30:42Z"
-       },
-       {
-        "title": "AJ Auxerre : Will Still voit des progrès, les points disent l’inverse",
-        "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/aj-auxerre-will-still-voit-des-progres-les-points-disent-linverse-43948167",
-        "time": "2026-12-12T14:00:36Z"
        }
       ],
       "scorer": {
@@ -13305,12 +13298,12 @@
     ],
     "over25": 0.425,
     "levers": [],
-    "at": "2026-12-18T12:52+00:00",
+    "at": "2026-12-18T21:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-18T12:50+00:00",
+    "dataAt": "2026-12-18T21:09+00:00",
     "changes": 1,
     "model": {
-     "version": "eba55bc",
+     "version": "4acd58f",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13336,22 +13329,22 @@
       "absences": [],
       "other": [
        {
+        "title": "Mercato Monaco - L'AS Monaco annonce une prolongation de contrat très importante ! (officiel)",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/mercato-monaco-las-monaco-annonce-une-prolongation-de-contrat-tres-importante-officiel-43985551",
+        "time": "2026-12-18T15:21:00Z"
+       },
+       {
+        "title": "Ligue 1 : Hradecky, si mauvais que ça ?",
+        "publisher": "ASM-SUPPORTERS.FR",
+        "url": "https://onefootball.com/fr/news/ligue-1-hradecky-si-mauvais-que-ca-43984253",
+        "time": "2026-12-18T12:55:49Z"
+       },
+       {
         "title": "AS Monaco : l’objectif de Filipe Luís a moins d’une chance sur trois d’être atteint",
         "publisher": "Morning Foot",
         "url": "https://onefootball.com/fr/news/as-monaco-lobjectif-de-filipe-luis-a-moins-dune-chance-sur-trois-detre-atteint-43983524",
         "time": "2026-12-18T11:00:52Z"
-       },
-       {
-        "title": "AS Monaco - Filipe Luis dresse le bilan de la phase de ligue et se réjouit de la première place de l'ASM",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/as-monaco-filipe-luis-dresse-le-bilan-de-la-phase-de-ligue-et-se-rejouit-de-la-premiere-place-de-lasm-43982688",
-        "time": "2026-12-18T08:48:00Z"
-       },
-       {
-        "title": "Monaco – Lincoln Red Imps : l’ASM déroule et termine en tête (6-0)",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/monaco-lincoln-red-imps-lasm-deroule-et-termine-en-tete-6-0-43981271",
-        "time": "2026-12-17T22:37:26Z"
        }
       ],
       "scorer": {
@@ -13364,22 +13357,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Nice – Toulouse (Coupe de France) : compos probables, chaîne TV et heure",
+        "title": "Nice – Toulouse (3-1) : le Gym sort le TFC et file en 16es de finale",
         "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/nice-toulouse-coupe-de-france-compos-probables-chaine-tv-et-heure-43982575",
-        "time": "2026-12-18T08:25:05Z"
+        "url": "https://onefootball.com/fr/news/nice-toulouse-3-1-le-gym-sort-le-tfc-et-file-en-16es-de-finale-43987705",
+        "time": "2026-12-18T20:37:11Z"
        },
        {
-        "title": "Coupe de France - OGC Nice - TFC : les compos probables",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/coupe-de-france-ogc-nice-tfc-les-compos-probables-43982378",
-        "time": "2026-12-18T07:45:00Z"
+        "title": "Nice - Toulouse : les réactions",
+        "publisher": "Ogcnissa.com",
+        "url": "https://onefootball.com/fr/news/nice-toulouse-les-reactions-43987626",
+        "time": "2026-12-18T19:52:54Z"
        },
        {
-        "title": "Coupe de France : où et comment suivre le 32e de finale OGC Nice – Toulouse FC ?",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/coupe-de-france-ou-et-comment-suivre-le-32e-de-finale-ogc-nice-toulouse-fc-43981777",
-        "time": "2026-12-18T04:21:00Z"
+        "title": "Nice - Toulouse : 3 - 1",
+        "publisher": "Ogcnissa.com",
+        "url": "https://onefootball.com/fr/news/nice-toulouse-3-1-43987586",
+        "time": "2026-12-18T18:55:17Z"
        }
       ],
       "scorer": {
@@ -13524,12 +13517,12 @@
     ],
     "over25": 0.566,
     "levers": [],
-    "at": "2026-12-18T12:52+00:00",
+    "at": "2026-12-18T21:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-18T12:50+00:00",
+    "dataAt": "2026-12-18T21:09+00:00",
     "changes": 1,
     "model": {
-     "version": "eba55bc",
+     "version": "4acd58f",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13559,18 +13552,6 @@
         "publisher": "OnzeMondial",
         "url": "https://onefootball.com/fr/news/toulouse-qui-est-richard-declaude-qui-va-succeder-a-cloarec-a-la-presidence-43959881",
         "time": "2026-12-14T13:58:00Z"
-       },
-       {
-        "title": "TFC - Le Toulouse FC confirme le départ d'Olivier Cloarec et annonce le nom de son successeur (officiel)",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/tfc-le-toulouse-fc-confirme-le-depart-dolivier-cloarec-et-annonce-le-nom-de-son-successeur-officiel-43958051",
-        "time": "2026-12-14T09:17:00Z"
-       },
-       {
-        "title": "Toulouse : Olivier Cloarec retourne à Rennes, le TFC officialise l'identité de son nouveau président",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/toulouse-olivier-cloarec-retourne-a-rennes-le-tfc-officialise-lidentite-de-son-nouveau-president-43958031",
-        "time": "2026-12-14T09:14:00Z"
        }
       ],
       "scorer": {
@@ -13590,22 +13571,22 @@
       ],
       "other": [
        {
+        "title": "Bayonne – Angers : le pari surprise de Stéphane Gilli, les compos officielles",
+        "publisher": "BeFootball",
+        "url": "https://onefootball.com/fr/news/bayonne-angers-le-pari-surprise-de-stephane-gilli-les-compos-officielles-43987561",
+        "time": "2026-12-18T20:05:05Z"
+       },
+       {
+        "title": "Coupe de France - Aviron Bayonnais - Angers SCO : les compos officielles",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/coupe-de-france-aviron-bayonnais-angers-sco-les-compos-officielles-43987110",
+        "time": "2026-12-18T18:45:00Z"
+       },
+       {
         "title": "Coupe de France - Aviron Bayonnais - Angers SCO : les compos probables",
         "publisher": "MadeInFOOT",
         "url": "https://onefootball.com/fr/news/coupe-de-france-aviron-bayonnais-angers-sco-les-compos-probables-43982533",
         "time": "2026-12-18T08:15:00Z"
-       },
-       {
-        "title": "Bayonne-Angers : chaîne, heure, lieu… toutes les informations sur le 32e de finale de Coupe de France",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/bayonne-angers-chaine-heure-lieu-toutes-les-informations-sur-le-32e-de-finale-de-coupe-de-france-43982262",
-        "time": "2026-12-18T07:18:00Z"
-       },
-       {
-        "title": "Angers – Strasbourg (1-0) : El Ouazzani met fin à la disette du SCO",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/angers-strasbourg-1-0-el-ouazzani-met-fin-a-la-disette-du-sco-43950962",
-        "time": "2026-12-12T22:38:50Z"
        }
       ],
       "scorer": {
@@ -13750,12 +13731,12 @@
     ],
     "over25": 0.539,
     "levers": [],
-    "at": "2026-12-18T12:52+00:00",
+    "at": "2026-12-18T21:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-18T12:50+00:00",
+    "dataAt": "2026-12-18T21:09+00:00",
     "changes": 1,
     "model": {
-     "version": "eba55bc",
+     "version": "4acd58f",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13794,25 +13775,32 @@
       "scorerOut": null
      },
      "A": {
-      "absences": [],
+      "absences": [
+       {
+        "title": "Sablé - Stade rennais : cinq absents, Cresswell et Nordin très incertains",
+        "publisher": "Stade Rennais Online",
+        "url": "https://onefootball.com/fr/news/sable-stade-rennais-cinq-absents-cresswell-et-nordin-tres-incertains-43986451",
+        "time": "2026-12-18T16:50:12Z"
+       }
+      ],
       "other": [
+       {
+        "title": "Valentin Rongier : « Il y a quelques semaines, on était une des pires équipes du championnat »",
+        "publisher": "Stade Rennais Online",
+        "url": "https://onefootball.com/fr/news/valentin-rongier-il-y-a-quelques-semaines-on-etait-une-des-pires-equipes-du-championnat-43986692",
+        "time": "2026-12-18T17:30:05Z"
+       },
+       {
+        "title": "Coupe de France : sur quelles chaînes regarder Sablé - Stade rennais ?",
+        "publisher": "Stade Rennais Online",
+        "url": "https://onefootball.com/fr/news/coupe-de-france-sur-quelles-chaines-regarder-sable-stade-rennais-43985009",
+        "time": "2026-12-18T14:40:05Z"
+       },
        {
         "title": "Rennes : un dossier brûlant à 20 millions sur le bureau de Regragui au mercato",
         "publisher": "OnzeMondial",
         "url": "https://onefootball.com/fr/news/rennes-un-dossier-brulant-a-20-millions-sur-le-bureau-de-regragui-au-mercato-43982934",
         "time": "2026-12-18T09:33:00Z"
-       },
-       {
-        "title": "Mercato : Mahamadou Nagida, priorité du Milan AC pour cet hiver",
-        "publisher": "Stade Rennais Online",
-        "url": "https://onefootball.com/fr/news/mercato-mahamadou-nagida-priorite-du-milan-ac-pour-cet-hiver-43976018",
-        "time": "2026-12-17T07:40:06Z"
-       },
-       {
-        "title": "Stade Rennais : Boulaye Dia parti pour s’inscrire sur la durée",
-        "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/stade-rennais-boulaye-dia-parti-pour-sinscrire-sur-la-duree-43975883",
-        "time": "2026-12-17T07:00:08Z"
        }
       ],
       "scorer": {
@@ -13957,12 +13945,12 @@
     ],
     "over25": 0.682,
     "levers": [],
-    "at": "2026-12-18T12:52+00:00",
+    "at": "2026-12-18T21:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-18T12:50+00:00",
+    "dataAt": "2026-12-18T21:09+00:00",
     "changes": 1,
     "model": {
-     "version": "eba55bc",
+     "version": "4acd58f",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13979,13 +13967,22 @@
    "ctx": {
     "known": true,
     "absH": [],
-    "absA": [],
+    "absA": [
+     "buteur"
+    ],
     "europeH": false,
     "europeA": false,
     "weather": "inconnu",
     "press": {
      "H": {
-      "absences": [],
+      "absences": [
+       {
+        "title": "Le Mans FC - Cascade de forfaits dans le groupe manceau pour affronter le Lannion FC en Coupe de France",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/le-mans-fc-cascade-de-forfaits-dans-le-groupe-manceau-pour-affronter-le-lannion-fc-en-coupe-de-france-43986928",
+        "time": "2026-12-18T18:15:00Z"
+       }
+      ],
       "other": [],
       "scorer": {
        "name": "Louis Mafouta",
@@ -13994,32 +13991,52 @@
       "scorerOut": null
      },
      "A": {
-      "absences": [],
+      "absences": [
+       {
+        "title": "OL - Carlos Vicens annonce trois forfaits et un retour pour le 32ème de finale de Coupe de France face à l'AS Nancy-Lorraine",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ol-carlos-vicens-annonce-trois-forfaits-et-un-retour-pour-le-32eme-de-finale-de-coupe-de-france-face-a-las-nancy-lorraine-43984519",
+        "time": "2026-12-18T13:24:00Z"
+       },
+       {
+        "title": "OL - Nancy : Descamps finalement absent, Nuamah plus qu’incertain",
+        "publisher": "Olympique-et-Lyonnais",
+        "url": "https://onefootball.com/fr/news/ol-nancy-descamps-finalement-absent-nuamah-plus-quincertain-43984188",
+        "time": "2026-12-18T12:47:08Z",
+        "about": "buteur"
+       }
+      ],
       "other": [
        {
-        "title": "OL - Ce milieu de terrain lyonnais fait lui aussi son retour à l'entraînement",
+        "title": "OL Académie : Garcia, Cluver Sambi... plusieurs jeunes à l'entraînement des pros",
+        "publisher": "Olympique-et-Lyonnais",
+        "url": "https://onefootball.com/fr/news/ol-academie-garcia-cluver-sambi-plusieurs-jeunes-a-lentrainement-des-pros-43986521",
+        "time": "2026-12-18T17:00:00Z"
+       },
+       {
+        "title": "ASSE : le tacle à peine masqué de Carlos Vicens (OL) envers les Verts",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/asse-le-tacle-a-peine-masque-de-carlos-vicens-ol-envers-les-verts-43986462",
+        "time": "2026-12-18T16:49:34Z"
+       },
+       {
+        "title": "OL - Carlos Vicens met en garde ses joueurs avant de défier l'AS Nancy-Lorraine et insiste sur l'importance de la Coupe de France",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/ol-ce-milieu-de-terrain-lyonnais-fait-lui-aussi-son-retour-a-lentrainement-43983457",
-        "time": "2026-12-18T10:55:00Z"
-       },
-       {
-        "title": "OL : Bidstrup a retrouvé le chemin des terrains mais...",
-        "publisher": "Olympique-et-Lyonnais",
-        "url": "https://onefootball.com/fr/news/ol-bidstrup-a-retrouve-le-chemin-des-terrains-mais-43983445",
-        "time": "2026-12-18T10:54:22Z"
-       },
-       {
-        "title": "OL - Mercato : une ancienne piste relancée cet hiver ?",
-        "publisher": "Olympique-et-Lyonnais",
-        "url": "https://onefootball.com/fr/news/ol-mercato-une-ancienne-piste-relancee-cet-hiver-43983386",
-        "time": "2026-12-18T10:45:00Z"
+        "url": "https://onefootball.com/fr/news/ol-carlos-vicens-met-en-garde-ses-joueurs-avant-de-defier-las-nancy-lorraine-et-insiste-sur-limportance-de-la-coupe-de-france-43984866",
+        "time": "2026-12-18T14:21:00Z"
        }
       ],
       "scorer": {
        "name": "Ernest Nuamah",
        "goals": 4
       },
-      "scorerOut": null
+      "scorerOut": {
+       "title": "OL - Nancy : Descamps finalement absent, Nuamah plus qu’incertain",
+       "publisher": "Olympique-et-Lyonnais",
+       "url": "https://onefootball.com/fr/news/ol-nancy-descamps-finalement-absent-nuamah-plus-quincertain-43984188",
+       "time": "2026-12-18T12:47:08Z",
+       "about": "buteur"
+      }
      }
     }
    },
@@ -14157,12 +14174,12 @@
     ],
     "over25": 0.493,
     "levers": [],
-    "at": "2026-12-18T12:52+00:00",
+    "at": "2026-12-18T21:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-18T12:50+00:00",
+    "dataAt": "2026-12-18T21:09+00:00",
     "changes": 1,
     "model": {
-     "version": "eba55bc",
+     "version": "4acd58f",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14216,22 +14233,22 @@
       "absences": [],
       "other": [
        {
-        "title": "DNCG - La DNCG rend son verdict pour le RC Strasbourg",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/dncg-la-dncg-rend-son-verdict-pour-le-rc-strasbourg-43982898",
-        "time": "2026-12-18T09:25:00Z"
+        "title": "Strasbourg : Vitor Matos surprend en attaque face à Oberlauterbach",
+        "publisher": "BeFootball",
+        "url": "https://onefootball.com/fr/news/strasbourg-vitor-matos-surprend-en-attaque-face-a-oberlauterbach-43987361",
+        "time": "2026-12-18T19:26:05Z"
        },
        {
-        "title": "Coupe de France - US Oberlauterbach - RC Strasbourg : les compos probables",
+        "title": "Coupe de France - US Oberlauterbach - RC Strasbourg : les compos officielles",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/coupe-de-france-us-oberlauterbach-rc-strasbourg-les-compos-probables-43982304",
-        "time": "2026-12-18T07:30:00Z"
+        "url": "https://onefootball.com/fr/news/coupe-de-france-us-oberlauterbach-rc-strasbourg-les-compos-officielles-43987147",
+        "time": "2026-12-18T18:55:00Z"
        },
        {
-        "title": "\"Terminer chaque année à une place européenne\" : malgré la mauvaise passe, Strasbourg réaffirme son ambition",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/terminer-chaque-annee-a-une-place-europeenne-malgre-la-mauvaise-passe-strasbourg-reaffirme-son-ambition-43972566",
-        "time": "2026-12-16T15:31:00Z"
+        "title": "US Oberlauterbach/Eberbach – Strasbourg (Coupe de France) : compos probables, chaîne TV et heure",
+        "publisher": "BeFootball",
+        "url": "https://onefootball.com/fr/news/us-oberlauterbacheberbach-strasbourg-coupe-de-france-compos-probables-chaine-tv-et-heure-43985480",
+        "time": "2026-12-18T15:26:00Z"
        }
       ],
       "scorer": {
@@ -14376,12 +14393,12 @@
     ],
     "over25": 0.5,
     "levers": [],
-    "at": "2026-12-18T12:52+00:00",
+    "at": "2026-12-18T21:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-18T12:50+00:00",
+    "dataAt": "2026-12-18T21:09+00:00",
     "changes": 1,
     "model": {
-     "version": "eba55bc",
+     "version": "4acd58f",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14589,12 +14606,12 @@
     ],
     "over25": 0.532,
     "levers": [],
-    "at": "2026-12-18T12:52+00:00",
+    "at": "2026-12-18T21:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-18T12:50+00:00",
+    "dataAt": "2026-12-18T21:09+00:00",
     "changes": 1,
     "model": {
-     "version": "eba55bc",
+     "version": "4acd58f",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14620,22 +14637,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Robin Risser va souffler, Mathieu Gorgelin sera titulaire dimanche en Coupe de France",
+        "title": "[En images] Le RC Lens peaufine sa préparation avant de recevoir Reipertswiller",
         "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/robin-risser-va-souffler-mathieu-gorgelin-sera-titulaire-dimanche-en-coupe-de-france-43983934",
-        "time": "2026-12-18T12:14:08Z"
+        "url": "https://onefootball.com/fr/news/en-images-le-rc-lens-peaufine-sa-preparation-avant-de-recevoir-reipertswiller-43986568",
+        "time": "2026-12-18T17:00:22Z"
        },
        {
-        "title": "Le point sur le groupe lensois avant RC Lens – Reipertswiller",
+        "title": "Quel programme pour le RC Lens pendant la trêve hivernale ?",
         "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/le-point-sur-le-groupe-lensois-avant-rc-lens-reipertswiller-43983720",
-        "time": "2026-12-18T11:37:33Z"
+        "url": "https://onefootball.com/fr/news/quel-programme-pour-le-rc-lens-pendant-la-treve-hivernale-43985723",
+        "time": "2026-12-18T16:02:21Z"
        },
        {
-        "title": "Suivez en direct le début de l’entraînement du RC Lens",
+        "title": "[Coupe de France] Déjà 32 500 places écoulées pour RC Lens – Reipertswiller !",
         "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/suivez-en-direct-le-debut-de-lentrainement-du-rc-lens-43982786",
-        "time": "2026-12-18T09:00:57Z"
+        "url": "https://onefootball.com/fr/news/coupe-de-france-deja-32-500-places-ecoulees-pour-rc-lens-reipertswiller-43985324",
+        "time": "2026-12-18T15:10:34Z"
        }
       ],
       "scorer": {
@@ -14648,22 +14665,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Saint-Pierre Milizac/PSG – Luis Enrique face à la presse : Chevalier, Ndjantou, groupe et excitation",
-        "publisher": "Parisfans.fr",
-        "url": "https://onefootball.com/fr/news/saint-pierre-milizacpsg-luis-enrique-face-a-la-presse-chevalier-ndjantou-groupe-et-excitation-43984022",
-        "time": "2026-12-18T12:26:43Z"
+        "title": "PSG - Luis Enrique voit bien Vitinha et Hakimi devenir entraîneurs",
+        "publisher": "Stats Perform",
+        "url": "https://onefootball.com/fr/video/psg-luis-enrique-voit-bien-vitinha-et-hakimi-devenir-entraineurs-3Nf88T5sy0KVYeoMEbTDe3TtoXa",
+        "time": "2026-12-18T20:42:36Z"
        },
        {
-        "title": "PSG : Chevalier sera titulaire contre Saint-Pierre Milizac, la grosse annonce de Luis Enrique",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/psg-chevalier-sera-titulaire-contre-saint-pierre-milizac-la-grosse-annonce-de-luis-enrique-43983994",
-        "time": "2026-12-18T12:26:00Z"
+        "title": "PSG : Lucas Chevalier devrait être titulaire pour la première fois de la saison en Coupe de France",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/psg-lucas-chevalier-devrait-etre-titulaire-pour-la-premiere-fois-de-la-saison-en-coupe-de-france-43987524",
+        "time": "2026-12-18T20:01:00Z"
        },
        {
-        "title": "Saint-Pierre Milizac/PSG – La conférence de presse Luis Enrique en direct à 13h",
+        "title": "Saint-Pierre Milizac/PSG – L’équipe parisienne annoncée avec une grande rotation",
         "publisher": "Parisfans.fr",
-        "url": "https://onefootball.com/fr/news/saint-pierre-milizacpsg-la-conference-de-presse-luis-enrique-en-direct-a-13h-43984021",
-        "time": "2026-12-18T11:50:05Z"
+        "url": "https://onefootball.com/fr/news/saint-pierre-milizacpsg-lequipe-parisienne-annoncee-avec-une-grande-rotation-43987704",
+        "time": "2026-12-18T19:13:34Z"
        }
       ],
       "scorer": {
@@ -14808,12 +14825,12 @@
     ],
     "over25": 0.624,
     "levers": [],
-    "at": "2026-12-18T12:52+00:00",
+    "at": "2026-12-18T21:12+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-18T12:50+00:00",
+    "dataAt": "2026-12-18T21:09+00:00",
     "changes": 1,
     "model": {
-     "version": "eba55bc",
+     "version": "4acd58f",
      "mu": 0.225,
      "home": 0.21
     }
