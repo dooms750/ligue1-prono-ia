@@ -6,8 +6,8 @@
   "lastResult": "2026-12-13",
   "lastMatchday": 14,
   "nextMatchday": 15,
-  "fetchedAt": "2026-12-22T22:56+00:00",
-  "generatedAt": "2026-12-22T22:56+00:00",
+  "fetchedAt": "2026-12-23T13:52+00:00",
+  "generatedAt": "2026-12-23T13:55+00:00",
   "checks": {
    "compared": 126,
    "agree": 126,
@@ -19,11 +19,11 @@
     "id": "onefootball",
     "label": "OneFootball (matchs, compos, presse)",
     "status": "ok",
-    "lastOk": "2026-12-22T21:59+00:00",
-    "lastAttempt": "2026-12-22T21:59+00:00",
+    "lastOk": "2026-12-23T13:52+00:00",
+    "lastAttempt": "2026-12-23T13:52+00:00",
     "error": null,
     "failures": 0,
-    "count": 207
+    "count": 208
    },
    {
     "id": "onefootball_quick",
@@ -39,8 +39,8 @@
     "id": "espn",
     "label": "ESPN (scores à la pause)",
     "status": "ok",
-    "lastOk": "2026-12-22T22:56+00:00",
-    "lastAttempt": "2026-12-22T22:56+00:00",
+    "lastOk": "2026-12-23T13:54+00:00",
+    "lastAttempt": "2026-12-23T13:54+00:00",
     "error": null,
     "failures": 0,
     "count": 126
@@ -49,8 +49,8 @@
     "id": "weather",
     "label": "Prévisions météo (Open-Meteo)",
     "status": "ok",
-    "lastOk": "2026-12-22T22:01+00:00",
-    "lastAttempt": "2026-12-22T22:01+00:00",
+    "lastOk": "2026-12-23T13:54+00:00",
+    "lastAttempt": "2026-12-23T13:54+00:00",
     "error": null,
     "failures": 0,
     "count": 0
@@ -59,8 +59,8 @@
     "id": "footballdata",
     "label": "football-data.co.uk (cotes)",
     "status": "ok",
-    "lastOk": "2026-12-22T22:01+00:00",
-    "lastAttempt": "2026-12-22T22:01+00:00",
+    "lastOk": "2026-12-23T13:54+00:00",
+    "lastAttempt": "2026-12-23T13:54+00:00",
     "error": null,
     "failures": 0,
     "count": 126
@@ -69,8 +69,8 @@
     "id": "history",
     "label": "Historique (ESPN, archives météo)",
     "status": "ok",
-    "lastOk": "2026-12-22T22:01+00:00",
-    "lastAttempt": "2026-12-22T22:01+00:00",
+    "lastOk": "2026-12-23T13:54+00:00",
+    "lastAttempt": "2026-12-23T13:54+00:00",
     "error": null,
     "failures": 0,
     "count": 1264
@@ -811,7 +811,7 @@
    "notInCommon": 0
   },
   "linked": 1044,
-  "generatedAt": "2026-12-22T22:01+00:00",
+  "generatedAt": "2026-12-23T13:54+00:00",
   "levers": {
    "buteur": {
     "n": 343,
@@ -819,10 +819,10 @@
     "nTest": 328,
     "own": 1.008,
     "other": 1.0,
-    "sd": 0.04,
+    "sd": 0.042,
     "ci": [
-     0.943,
-     1.077
+     0.941,
+     1.079
     ],
     "hypothesis": {
      "own": 0.86,
@@ -844,10 +844,10 @@
     "nTest": 223,
     "own": 1.069,
     "other": 0.955,
-    "sd": 0.047,
+    "sd": 0.023,
     "ci": [
-     0.99,
-     1.156
+     1.03,
+     1.111
     ],
     "hypothesis": {
      "own": 0.95,
@@ -9376,7 +9376,7 @@
    ],
    "pred": {
     "lh": 1.443,
-    "la": 1.269,
+    "la": 1.27,
     "p": [
      0.412,
      0.256,
@@ -12919,22 +12919,22 @@
       "absences": [],
       "other": [
        {
-        "title": "OM : Marseille monte au créneau et interpelle Canal+ après les déclarations de Tony Chapron et Laure Boulleau",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/om-marseille-monte-au-creneau-et-interpelle-canal-apres-les-declarations-de-tony-chapron-et-laure-boulleau-44010614",
-        "time": "2026-12-22T20:31:00Z"
-       },
-       {
-        "title": "OM - Stéphane Richard, le président marseillais, dévoile sa stratégie pour remettre de l'ordre dans les finances de l'OM !",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/om-stephane-richard-le-president-marseillais-devoile-sa-strategie-pour-remettre-de-lordre-dans-les-finances-de-lom-44010563",
-        "time": "2026-12-22T20:18:00Z"
-       },
-       {
-        "title": "OM – L’OM peut-il remporter la Coupe de France cette saison ?",
+        "title": "Mercato OM : Un jeune joueur du Manchester United intéresse l’OM",
         "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/om-lom-peut-il-remporter-la-coupe-de-france-cette-saison-44010504",
-        "time": "2026-12-22T20:00:16Z"
+        "url": "https://onefootball.com/fr/news/mercato-om-un-jeune-joueur-du-manchester-united-interesse-lom-44013758",
+        "time": "2026-12-23T13:00:37Z"
+       },
+       {
+        "title": "Mercato OM : Deux marseillais dans le viseur de la Juventus Turin",
+        "publisher": "CoeurMarseillais",
+        "url": "https://onefootball.com/fr/news/mercato-om-deux-marseillais-dans-le-viseur-de-la-juventus-turin-44013031",
+        "time": "2026-12-23T11:00:01Z"
+       },
+       {
+        "title": "Coupe de France - Nouvelle avancée concernant la délocalisation du match entre l'ES Thaon et l'OM",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/coupe-de-france-nouvelle-avancee-concernant-la-delocalisation-du-match-entre-les-thaon-et-lom-44012957",
+        "time": "2026-12-23T10:39:00Z"
        }
       ],
       "scorer": {
@@ -13079,12 +13079,12 @@
     ],
     "over25": 0.581,
     "levers": [],
-    "at": "2026-12-22T22:56+00:00",
+    "at": "2026-12-23T13:55+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-22T22:56+00:00",
+    "dataAt": "2026-12-23T13:52+00:00",
     "changes": 1,
     "model": {
-     "version": "d190359",
+     "version": "3c98e45",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13107,15 +13107,14 @@
     "weather": "inconnu",
     "press": {
      "H": {
-      "absences": [
-       {
-        "title": "FC Lorient - Quatre absents dans le groupe lorientais pour affronter le Stade Bordelais",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/fc-lorient-quatre-absents-dans-le-groupe-lorientais-pour-affronter-le-stade-bordelais-43982868",
-        "time": "2026-12-18T09:18:00Z"
-       }
-      ],
+      "absences": [],
       "other": [
+       {
+        "title": "Coupe de France : un stadier percuté par un tacle lors de la rencontre Stade Bordelais-Lorient",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/coupe-de-france-un-stadier-percute-par-un-tacle-lors-de-la-rencontre-stade-bordelais-lorient-44012518",
+        "time": "2026-12-23T09:29:00Z"
+       },
        {
         "title": "Mercato Lorient - Les Merlus cherchent une porte de sortie pour ces trois joueurs",
         "publisher": "MadeInFOOT",
@@ -13127,12 +13126,6 @@
         "publisher": "Foot National",
         "url": "https://onefootball.com/fr/news/coupe-de-france-renversement-de-situation-pour-le-petit-poucet-les-ulis-joueront-finalement-a-lorient-44007187",
         "time": "2026-12-22T10:10:00Z"
-       },
-       {
-        "title": "\"On va se défendre bec et ongles\" : Les Ulis veulent accueillir Lorient dans leur stade habituel",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/on-va-se-defendre-bec-et-ongles-les-ulis-veulent-accueillir-lorient-dans-leur-stade-habituel-44006852",
-        "time": "2026-12-22T09:26:00Z"
        }
       ],
       "scorer": {
@@ -13305,12 +13298,12 @@
     ],
     "over25": 0.425,
     "levers": [],
-    "at": "2026-12-22T22:56+00:00",
+    "at": "2026-12-23T13:55+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-22T22:56+00:00",
+    "dataAt": "2026-12-23T13:52+00:00",
     "changes": 1,
     "model": {
-     "version": "d190359",
+     "version": "3c98e45",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13336,22 +13329,22 @@
       "absences": [],
       "other": [
        {
+        "title": "Liverpool va-t-il recruter Lamine Camara de Monaco ?",
+        "publisher": "Mercato Foot anglais",
+        "url": "https://onefootball.com/fr/news/liverpool-va-t-il-recruter-lamine-camara-de-monaco-44012099",
+        "time": "2026-12-23T08:01:00Z"
+       },
+       {
+        "title": "Mercato Monaco - Un club anglais prépare une énorme offensive pour Lamine Camara",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/mercato-monaco-un-club-anglais-prepare-une-enorme-offensive-pour-lamine-camara-44010932",
+        "time": "2026-12-22T21:56:00Z"
+       },
+       {
         "title": "Chelsea, Manchester City, Monaco... Avant Manchester United, ces 10 clubs légendaires descendus",
         "publisher": "OnzeMondial",
         "url": "https://onefootball.com/fr/news/chelsea-manchester-city-monaco-avant-manchester-united-ces-10-clubs-legendaires-descendus-44010490",
         "time": "2026-12-22T20:01:00Z"
-       },
-       {
-        "title": "Mercato Monaco - L'AS Monaco réactive cette piste estivale pour renforcer son attaque !",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-monaco-las-monaco-reactive-cette-piste-estivale-pour-renforcer-son-attaque-44010417",
-        "time": "2026-12-22T19:48:00Z"
-       },
-       {
-        "title": "Mercato Monaco - L'ASM va chercher à se séparer de ce joueur pour réduire sa masse salariale",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-monaco-lasm-va-chercher-a-se-separer-de-ce-joueur-pour-reduire-sa-masse-salariale-44009571",
-        "time": "2026-12-22T17:15:00Z"
        }
       ],
       "scorer": {
@@ -13524,12 +13517,12 @@
     ],
     "over25": 0.566,
     "levers": [],
-    "at": "2026-12-22T22:56+00:00",
+    "at": "2026-12-23T13:55+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-22T22:56+00:00",
+    "dataAt": "2026-12-23T13:52+00:00",
     "changes": 1,
     "model": {
-     "version": "d190359",
+     "version": "3c98e45",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13743,12 +13736,12 @@
     ],
     "over25": 0.539,
     "levers": [],
-    "at": "2026-12-22T22:56+00:00",
+    "at": "2026-12-23T13:55+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-22T22:56+00:00",
+    "dataAt": "2026-12-23T13:52+00:00",
     "changes": 1,
     "model": {
-     "version": "d190359",
+     "version": "3c98e45",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13802,22 +13795,22 @@
       "absences": [],
       "other": [
        {
+        "title": "Stade Rennais Mercato : deux destinations se détachent pour Al-Tamari",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/stade-rennais-mercato-deux-destinations-se-detachent-pour-al-tamari-44013015",
+        "time": "2026-12-23T11:00:00Z"
+       },
+       {
+        "title": "ASSE Mercato : 4 destinations possibles dont Rennes pour Zuriko Davitashvili",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/asse-mercato-4-destinations-possibles-dont-rennes-pour-zuriko-davitashvili-44011597",
+        "time": "2026-12-23T05:00:54Z"
+       },
+       {
         "title": "Stade Rennais Mercato : trois départs possibles, Regragui face à des choix délicats",
         "publisher": "Morning Foot",
         "url": "https://onefootball.com/fr/news/stade-rennais-mercato-trois-departs-possibles-regragui-face-a-des-choix-delicats-44008975",
         "time": "2026-12-22T15:33:01Z"
-       },
-       {
-        "title": "Mercato Rennes - Ces six joueurs du Stade Rennais pourraient animer le mercato d'hiver",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-rennes-ces-six-joueurs-du-stade-rennais-pourraient-animer-le-mercato-dhiver-44008923",
-        "time": "2026-12-22T15:24:00Z"
-       },
-       {
-        "title": "\"Ils ont été d’une classe\" : sous le charme, le Sablé FC loue l'attitude des dirigeants de Rennes à son égard",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/ils-ont-ete-dune-classe-sous-le-charme-le-sable-fc-loue-lattitude-des-dirigeants-de-rennes-a-son-egard-44007603",
-        "time": "2026-12-22T11:26:00Z"
        }
       ],
       "scorer": {
@@ -13962,12 +13955,12 @@
     ],
     "over25": 0.682,
     "levers": [],
-    "at": "2026-12-22T22:56+00:00",
+    "at": "2026-12-23T13:55+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-22T22:56+00:00",
+    "dataAt": "2026-12-23T13:52+00:00",
     "changes": 1,
     "model": {
-     "version": "d190359",
+     "version": "3c98e45",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14018,25 +14011,32 @@
       "scorerOut": null
      },
      "A": {
-      "absences": [],
+      "absences": [
+       {
+        "title": "OL - Les retours de blessures de Loïs Openda et Pavel Sulc repoussés !",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ol-les-retours-de-blessures-de-lois-openda-et-pavel-sulc-repousses-44012456",
+        "time": "2026-12-23T09:15:00Z"
+       }
+      ],
       "other": [
        {
-        "title": "Mercato OL - L'OL est venu aux renseignements pour cette révélation de l'Atlético Madrid",
+        "title": "Mercato OL - Lyon aurait flairé un très joli coup en Espagne, mais...",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-ol-lol-est-venu-aux-renseignements-pour-cette-revelation-de-latletico-madrid-44010748",
-        "time": "2026-12-22T20:58:00Z"
+        "url": "https://onefootball.com/fr/news/mercato-ol-lyon-aurait-flaire-un-tres-joli-coup-en-espagne-mais-44012959",
+        "time": "2026-12-23T10:50:00Z"
        },
        {
-        "title": "EXCLU - Nicolas Tagliafico : « Le simple fait que Messi joue dans ton équipe te donne quelque chose en plus »",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/exclu-nicolas-tagliafico-le-simple-fait-que-messi-joue-dans-ton-equipe-te-donne-quelque-chose-en-plus-44010276",
-        "time": "2026-12-22T19:24:00Z"
+        "title": "OL - Mercato : les détails du dossier Matt Turner au New England Revolution",
+        "publisher": "Olympique-et-Lyonnais",
+        "url": "https://onefootball.com/fr/news/ol-mercato-les-details-du-dossier-matt-turner-au-new-england-revolution-44012963",
+        "time": "2026-12-23T10:50:00Z"
        },
        {
-        "title": "OL : comment Lyon a dominé la France pendant sept ans",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/ol-comment-lyon-a-domine-la-france-pendant-sept-ans-44010246",
-        "time": "2026-12-22T19:10:36Z"
+        "title": "Ligue 1 : mieux classé, mais... Où en est l'OL à la trêve par rapport à 2025-2026 ?",
+        "publisher": "Olympique-et-Lyonnais",
+        "url": "https://onefootball.com/fr/news/ligue-1-mieux-classe-mais-ou-en-est-lol-a-la-treve-par-rapport-a-2025-2026-44012658",
+        "time": "2026-12-23T10:00:00Z"
        }
       ],
       "scorer": {
@@ -14181,12 +14181,12 @@
     ],
     "over25": 0.493,
     "levers": [],
-    "at": "2026-12-22T22:56+00:00",
+    "at": "2026-12-23T13:55+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-22T22:56+00:00",
+    "dataAt": "2026-12-23T13:52+00:00",
     "changes": 1,
     "model": {
-     "version": "d190359",
+     "version": "3c98e45",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14240,6 +14240,12 @@
       "absences": [],
       "other": [
        {
+        "title": "Mercato Strasbourg - Le RC Strasbourg s'apprête à rappeler un joueur prêté",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/mercato-strasbourg-le-rc-strasbourg-sapprete-a-rappeler-un-joueur-prete-44012158",
+        "time": "2026-12-23T08:12:00Z"
+       },
+       {
         "title": "RC Strasbourg Mercato : deux paris à 18 M€ qui tournent au fiasco",
         "publisher": "Morning Foot",
         "url": "https://onefootball.com/fr/news/rc-strasbourg-mercato-deux-paris-a-18-m-qui-tournent-au-fiasco-44010033",
@@ -14250,12 +14256,6 @@
         "publisher": "MadeInFOOT",
         "url": "https://onefootball.com/fr/news/mercato-strasbourg-le-rc-strasbourg-sapprete-a-perdre-dario-essugo-et-a-recuperer-un-nouveau-joueur-de-chelsea-44006899",
         "time": "2026-12-22T09:35:00Z"
-       },
-       {
-        "title": "Ligue 1 : une recrue estivale de Strasbourg déjà sur le départ cet hiver ?",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/ligue-1-une-recrue-estivale-de-strasbourg-deja-sur-le-depart-cet-hiver-44005876",
-        "time": "2026-12-22T05:41:00Z"
        }
       ],
       "scorer": {
@@ -14400,12 +14400,12 @@
     ],
     "over25": 0.5,
     "levers": [],
-    "at": "2026-12-22T22:56+00:00",
+    "at": "2026-12-23T13:55+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-22T22:56+00:00",
+    "dataAt": "2026-12-23T13:52+00:00",
     "changes": 1,
     "model": {
-     "version": "d190359",
+     "version": "3c98e45",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14431,22 +14431,22 @@
       "absences": [],
       "other": [
        {
+        "title": "EXCLU - Pablo Pagis : « Le duel physique pur ne m'intéresse pas, ce n'est pas ma vision du football »",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/exclu-pablo-pagis-le-duel-physique-pur-ne-minteresse-pas-ce-nest-pas-ma-vision-du-football-44012997",
+        "time": "2026-12-23T11:00:00Z"
+       },
+       {
+        "title": "Daniel Riolo : « Pour Pierre Lees-Melou, ce n’est pas sûr qu’on lui propose quelque chose… »",
+        "publisher": "ConsultantsFoot",
+        "url": "https://onefootball.com/fr/news/daniel-riolo-pour-pierre-lees-melou-ce-nest-pas-sur-quon-lui-propose-quelque-chose-44012333",
+        "time": "2026-12-23T08:59:04Z"
+       },
+       {
         "title": "Mercato Paris FC - Liam Rosenior a repoussé les avances d'un club de Premier League !",
         "publisher": "MadeInFOOT",
         "url": "https://onefootball.com/fr/news/mercato-paris-fc-liam-rosenior-a-repousse-les-avances-dun-club-de-premier-league-44004763",
         "time": "2026-12-21T20:38:00Z"
-       },
-       {
-        "title": "Mercato Paris FC - Le PFC est sur les traces d'un défenseur de Bundesliga",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-paris-fc-le-pfc-est-sur-les-traces-dun-defenseur-de-bundesliga-44000670",
-        "time": "2026-12-21T08:38:00Z"
-       },
-       {
-        "title": "Coupe de France - Le Paris FC se fait renverser et éliminer par le FC Sochaux-Montbéliard ! (résumé)",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/coupe-de-france-le-paris-fc-se-fait-renverser-et-eliminer-par-le-fc-sochaux-montbeliard-resume-43997339",
-        "time": "2026-12-20T15:50:00Z"
        }
       ],
       "scorer": {
@@ -14632,12 +14632,12 @@
     ],
     "over25": 0.532,
     "levers": [],
-    "at": "2026-12-22T22:56+00:00",
+    "at": "2026-12-23T13:55+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-22T22:56+00:00",
+    "dataAt": "2026-12-23T13:52+00:00",
     "changes": 1,
     "model": {
-     "version": "d190359",
+     "version": "3c98e45",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14660,38 +14660,25 @@
     "weather": "inconnu",
     "press": {
      "H": {
-      "absences": [
-       {
-        "title": "Mercato Lens - Le RC Lens pourrait toucher un énorme chèque grâce à Ismaëlo Ganiou !",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-lens-le-rc-lens-pourrait-toucher-un-enorme-cheque-grace-a-ismaealo-ganiou-44010213",
-        "time": "2026-12-22T19:07:00Z"
-       },
-       {
-        "title": "RC Lens : après le grand ménage, un énorme coup à la Saint-Maximin en attaque ?",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/rc-lens-apres-le-grand-menage-un-enorme-coup-a-la-saint-maximin-en-attaque-44008097",
-        "time": "2026-12-22T12:57:00Z"
-       }
-      ],
+      "absences": [],
       "other": [
        {
-        "title": "Mercato Lens - Le RC Lens pousse deux joueurs vers la sortie et hésite encore sur le cas Thorgan Hazard !",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-lens-le-rc-lens-pousse-deux-joueurs-vers-la-sortie-et-hesite-encore-sur-le-cas-thorgan-hazard-44010722",
-        "time": "2026-12-22T20:56:00Z"
+        "title": "Matthieu Udol sur les Bleus : « Les chances ont peut-être diminué »",
+        "publisher": "Lensois.com",
+        "url": "https://onefootball.com/fr/news/matthieu-udol-sur-les-bleus-les-chances-ont-peut-etre-diminue-44013762",
+        "time": "2026-12-23T13:01:07Z"
        },
        {
-        "title": "Ils sont partis du RC Lens cet été : Anthony Bermont",
+        "title": "À quasiment mi-saison, le RC Lens est-il à sa place ? Les réponses",
         "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/ils-sont-partis-du-rc-lens-cet-ete-anthony-bermont-44009470",
-        "time": "2026-12-22T16:57:50Z"
+        "url": "https://onefootball.com/fr/news/a-quasiment-mi-saison-le-rc-lens-est-il-a-sa-place-les-reponses-44012943",
+        "time": "2026-12-23T10:45:08Z"
        },
        {
-        "title": "Abécédaire 2026 du RC Lens : B comme… Bollaert-Delelis !",
-        "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/abecedaire-2026-du-rc-lens-b-comme-bollaert-delelis-44008028",
-        "time": "2026-12-22T12:41:30Z"
+        "title": "Le RC Lens changerait de position pour Ismaëlo Ganiou cet hiver",
+        "publisher": "BeFootball",
+        "url": "https://onefootball.com/fr/news/le-rc-lens-changerait-de-position-pour-ismaealo-ganiou-cet-hiver-44012622",
+        "time": "2026-12-23T09:45:50Z"
        }
       ],
       "scorer": {
@@ -14704,22 +14691,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Mercato PSG - En plus de Lucas Chevalier, le PSG a aussi placé ce joueur sur la liste des transferts !",
+        "title": "PSG - Luis Enrique ne veut surtout pas croiser la route du FC Barcelone et explique pourquoi",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-psg-en-plus-de-lucas-chevalier-le-psg-a-aussi-place-ce-joueur-sur-la-liste-des-transferts-44010833",
-        "time": "2026-12-22T21:29:00Z"
+        "url": "https://onefootball.com/fr/news/psg-luis-enrique-ne-veut-surtout-pas-croiser-la-route-du-fc-barcelone-et-explique-pourquoi-44014004",
+        "time": "2026-12-23T13:44:00Z"
        },
        {
-        "title": "Coupe de France : le casse-tête se poursuit pour l’US Concarneau, avant la réception du PSG",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/coupe-de-france-le-casse-tete-se-poursuit-pour-lus-concarneau-avant-la-reception-du-psg-44010489",
-        "time": "2026-12-22T20:01:00Z"
+        "title": "Mercato PSG - Le RB Leipzig fixe un prix démentiel pour Antonio Nusa",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/mercato-psg-le-rb-leipzig-fixe-un-prix-dementiel-pour-antonio-nusa-44013997",
+        "time": "2026-12-23T13:35:00Z"
        },
        {
-        "title": "Mercato PSG - Après Khvicha, le PSG veut aussi s'offrir Tornike Kvaratskhelia !",
+        "title": "PSG - Le joli geste de João Neves pour la recherche contre le cancer du sein",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-psg-apres-khvicha-le-psg-veut-aussi-soffrir-tornike-kvaratskhelia-44010109",
-        "time": "2026-12-22T18:50:00Z"
+        "url": "https://onefootball.com/fr/news/psg-le-joli-geste-de-joao-neves-pour-la-recherche-contre-le-cancer-du-sein-44013752",
+        "time": "2026-12-23T13:00:00Z"
        }
       ],
       "scorer": {
@@ -14864,12 +14851,12 @@
     ],
     "over25": 0.624,
     "levers": [],
-    "at": "2026-12-22T22:56+00:00",
+    "at": "2026-12-23T13:55+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-22T22:56+00:00",
+    "dataAt": "2026-12-23T13:52+00:00",
     "changes": 1,
     "model": {
-     "version": "d190359",
+     "version": "3c98e45",
      "mu": 0.225,
      "home": 0.21
     }
