@@ -6,8 +6,8 @@
   "lastResult": "2026-12-13",
   "lastMatchday": 14,
   "nextMatchday": 15,
-  "fetchedAt": "2026-12-25T02:46+00:00",
-  "generatedAt": "2026-12-25T02:46+00:00",
+  "fetchedAt": "2026-12-25T13:51+00:00",
+  "generatedAt": "2026-12-25T13:54+00:00",
   "checks": {
    "compared": 126,
    "agree": 126,
@@ -19,11 +19,11 @@
     "id": "onefootball",
     "label": "OneFootball (matchs, compos, presse)",
     "status": "ok",
-    "lastOk": "2026-12-24T22:00+00:00",
-    "lastAttempt": "2026-12-24T22:00+00:00",
+    "lastOk": "2026-12-25T13:51+00:00",
+    "lastAttempt": "2026-12-25T13:51+00:00",
     "error": null,
     "failures": 0,
-    "count": 211
+    "count": 212
    },
    {
     "id": "onefootball_quick",
@@ -39,8 +39,8 @@
     "id": "espn",
     "label": "ESPN (scores à la pause)",
     "status": "ok",
-    "lastOk": "2026-12-25T02:46+00:00",
-    "lastAttempt": "2026-12-25T02:46+00:00",
+    "lastOk": "2026-12-25T13:53+00:00",
+    "lastAttempt": "2026-12-25T13:53+00:00",
     "error": null,
     "failures": 0,
     "count": 126
@@ -49,8 +49,8 @@
     "id": "weather",
     "label": "Prévisions météo (Open-Meteo)",
     "status": "ok",
-    "lastOk": "2026-12-24T22:02+00:00",
-    "lastAttempt": "2026-12-24T22:02+00:00",
+    "lastOk": "2026-12-25T13:53+00:00",
+    "lastAttempt": "2026-12-25T13:53+00:00",
     "error": null,
     "failures": 0,
     "count": 0
@@ -59,8 +59,8 @@
     "id": "footballdata",
     "label": "football-data.co.uk (cotes)",
     "status": "ok",
-    "lastOk": "2026-12-24T22:02+00:00",
-    "lastAttempt": "2026-12-24T22:02+00:00",
+    "lastOk": "2026-12-25T13:53+00:00",
+    "lastAttempt": "2026-12-25T13:53+00:00",
     "error": null,
     "failures": 0,
     "count": 126
@@ -69,8 +69,8 @@
     "id": "history",
     "label": "Historique (ESPN, archives météo)",
     "status": "ok",
-    "lastOk": "2026-12-24T22:02+00:00",
-    "lastAttempt": "2026-12-24T22:02+00:00",
+    "lastOk": "2026-12-25T13:53+00:00",
+    "lastAttempt": "2026-12-25T13:53+00:00",
     "error": null,
     "failures": 0,
     "count": 1264
@@ -811,7 +811,7 @@
    "notInCommon": 0
   },
   "linked": 1044,
-  "generatedAt": "2026-12-24T22:02+00:00",
+  "generatedAt": "2026-12-25T13:53+00:00",
   "levers": {
    "buteur": {
     "n": 343,
@@ -12891,6 +12891,12 @@
       ],
       "other": [
        {
+        "title": "ASSE : Un fiasco se confirme autour de Djylian N’Guessan (Stade Brestois)",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/asse-un-fiasco-se-confirme-autour-de-djylian-nguessan-stade-brestois-44022488",
+        "time": "2026-12-25T12:30:35Z"
+       },
+       {
         "title": "Stade Brestois - Les Bretons devraient être privés d'un élément de taille en attaque pour la réception de l'OM",
         "publisher": "MadeInFOOT",
         "url": "https://onefootball.com/fr/news/stade-brestois-les-bretons-devraient-etre-prives-dun-element-de-taille-en-attaque-pour-la-reception-de-lom-44020724",
@@ -12901,12 +12907,6 @@
         "publisher": "BeFootball",
         "url": "https://onefootball.com/fr/news/brest-a-tranche-pour-ludovic-ajorque-suivi-de-pres-par-lol-44018516",
         "time": "2026-12-24T10:44:04Z"
-       },
-       {
-        "title": "Châteaubriant – Brest (0-1) : Mama Baldé sauve les Brestois sur le fil",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/chateaubriant-brest-0-1-mama-balde-sauve-les-brestois-sur-le-fil-43993652",
-        "time": "2026-12-19T21:05:04Z"
        }
       ],
       "scorer": {
@@ -12919,22 +12919,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Mercato OM - Un ancien espoir du centre de formation échappe aux dirigeants marseillais et va filer en Italie",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-om-un-ancien-espoir-du-centre-de-formation-echappe-aux-dirigeants-marseillais-et-va-filer-en-italie-44020992",
-        "time": "2026-12-24T20:22:00Z"
-       },
-       {
-        "title": "OM – un maillot de la saison 2027-2028 a fuité",
+        "title": "Mercato OM : André-Frank Zambo Anguissa est bien une cible de l’OM",
         "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/om-un-maillot-de-la-saison-2027-2028-a-fuite-44020960",
-        "time": "2026-12-24T20:00:44Z"
+        "url": "https://onefootball.com/fr/news/mercato-om-andre-frank-zambo-anguissa-est-bien-une-cible-de-lom-44022571",
+        "time": "2026-12-25T13:00:40Z"
        },
        {
-        "title": "OM : ce secteur bien précis où Marseille est la pire équipe d'Europe !",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/om-ce-secteur-bien-precis-ou-marseille-est-la-pire-equipe-deurope-44020626",
-        "time": "2026-12-24T18:33:00Z"
+        "title": "Mercato OM : Ludovic Ajorque plait en Ligue 1",
+        "publisher": "CoeurMarseillais",
+        "url": "https://onefootball.com/fr/news/mercato-om-ludovic-ajorque-plait-en-ligue-1-44022409",
+        "time": "2026-12-25T12:00:47Z"
+       },
+       {
+        "title": "\"Plusieurs éléments restent encore à finaliser\" : Thaon toujours dans l'attente pour accueillir l'OM à Marcel-Picot",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/plusieurs-elements-restent-encore-a-finaliser-thaon-toujours-dans-lattente-pour-accueillir-lom-a-marcel-picot-44022373",
+        "time": "2026-12-25T11:48:00Z"
        }
       ],
       "scorer": {
@@ -13079,12 +13079,12 @@
     ],
     "over25": 0.581,
     "levers": [],
-    "at": "2026-12-25T02:46+00:00",
+    "at": "2026-12-25T13:54+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-25T02:46+00:00",
+    "dataAt": "2026-12-25T13:51+00:00",
     "changes": 1,
     "model": {
-     "version": "3688455",
+     "version": "c10fcb2",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13110,6 +13110,12 @@
       "absences": [],
       "other": [
        {
+        "title": "Recette laissée, un vestiaire impeccable : le beau message de remerciements du Stade Bordelais au FC Lorient",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/recette-laissee-un-vestiaire-impeccable-le-beau-message-de-remerciements-du-stade-bordelais-au-fc-lorient-44021284",
+        "time": "2026-12-24T22:56:00Z"
+       },
+       {
         "title": "\"Toute une ville derrière\" : avant Lorient en Coupe de France, la folie s'est emparée des Ulis",
         "publisher": "Foot National",
         "url": "https://onefootball.com/fr/news/toute-une-ville-derriere-avant-lorient-en-coupe-de-france-la-folie-sest-emparee-des-ulis-44020035",
@@ -13120,12 +13126,6 @@
         "publisher": "Morning Foot",
         "url": "https://onefootball.com/fr/news/fc-lorient-mercato-pousse-vers-la-sortie-il-retourne-completement-la-situation-44019227",
         "time": "2026-12-24T13:00:58Z"
-       },
-       {
-        "title": "Mercato Lorient - Les Merlus ont reçu une offre pour cet indésirable",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-lorient-les-merlus-ont-recu-une-offre-pour-cet-indesirable-44016389",
-        "time": "2026-12-23T20:45:00Z"
        }
       ],
       "scorer": {
@@ -13298,12 +13298,12 @@
     ],
     "over25": 0.425,
     "levers": [],
-    "at": "2026-12-25T02:46+00:00",
+    "at": "2026-12-25T13:54+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-25T02:46+00:00",
+    "dataAt": "2026-12-25T13:51+00:00",
     "changes": 1,
     "model": {
-     "version": "3688455",
+     "version": "c10fcb2",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13329,22 +13329,22 @@
       "absences": [],
       "other": [
        {
-        "title": "L’AS Monaco en Europe : Qu’est-ce qui sépare une bonne campagne d’un véritable succès ?",
-        "publisher": "ASM-SUPPORTERS.FR",
-        "url": "https://onefootball.com/fr/news/las-monaco-en-europe-quest-ce-qui-separe-une-bonne-campagne-dun-veritable-succes-44018840",
-        "time": "2026-12-24T11:40:22Z"
+        "title": "Contact pris ! Liverpool veut s’offrir Camara, la star de Monaco",
+        "publisher": "fussball-news.de",
+        "url": "https://onefootball.com/fr/news/contact-pris-liverpool-veut-soffrir-camara-la-star-de-monaco-44022325",
+        "time": "2026-12-25T11:30:52Z"
        },
        {
-        "title": "Brunner dévoile ses talents de pianiste lors de sa prolongation avec Monaco",
-        "publisher": "AS Monaco",
-        "url": "https://onefootball.com/fr/video/brunner-devoile-ses-talents-de-pianiste-lors-de-sa-prolongation-avec-monaco-3NudhBVMN33qFjn1nze0EO1nv1G",
-        "time": "2026-12-24T08:11:00Z"
+        "title": "Manchester United veut Folarin Balogun",
+        "publisher": "Mercato Foot anglais",
+        "url": "https://onefootball.com/fr/news/manchester-united-veut-folarin-balogun-44021638",
+        "time": "2026-12-25T07:15:55Z"
        },
        {
-        "title": "Brunner dévoile ses talents de pianiste lors de sa prolongation avec Monaco",
-        "publisher": "AS Monaco",
-        "url": "https://onefootball.com/fr/video/brunner-devoile-ses-talents-de-pianiste-lors-de-sa-prolongation-avec-monaco-3NubCLte3twybRdt8iiCD3BOoN5",
-        "time": "2026-12-24T08:08:35Z"
+        "title": "GALLAGHER À MONACO ? SEULEMENT À PRIX CASSÉ",
+        "publisher": "MAIK mit AI",
+        "url": "https://onefootball.com/fr/news/gallagher-a-monaco-seulement-a-prix-casse-44021999",
+        "time": "2026-12-25T00:00:00Z"
        }
       ],
       "scorer": {
@@ -13517,12 +13517,12 @@
     ],
     "over25": 0.566,
     "levers": [],
-    "at": "2026-12-25T02:46+00:00",
+    "at": "2026-12-25T13:54+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-25T02:46+00:00",
+    "dataAt": "2026-12-25T13:51+00:00",
     "changes": 1,
     "model": {
-     "version": "3688455",
+     "version": "c10fcb2",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13736,12 +13736,12 @@
     ],
     "over25": 0.539,
     "levers": [],
-    "at": "2026-12-25T02:46+00:00",
+    "at": "2026-12-25T13:54+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-25T02:46+00:00",
+    "dataAt": "2026-12-25T13:51+00:00",
     "changes": 1,
     "model": {
-     "version": "3688455",
+     "version": "c10fcb2",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13795,22 +13795,22 @@
       "absences": [],
       "other": [
        {
+        "title": "Aït Boudlal aurait prolongé jusqu’en 2030",
+        "publisher": "Stade Rennais Online",
+        "url": "https://onefootball.com/fr/news/ait-boudlal-aurait-prolonge-jusquen-2030-44021954",
+        "time": "2026-12-25T09:05:44Z"
+       },
+       {
+        "title": "Rennes, LOSC, Monaco : une superbe opportunité à saisir cet hiver",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/rennes-losc-monaco-une-superbe-opportunite-a-saisir-cet-hiver-44021625",
+        "time": "2026-12-25T07:00:25Z"
+       },
+       {
         "title": "Stade Rennais Mercato : le pari audacieux de Walid Regragui",
         "publisher": "Morning Foot",
         "url": "https://onefootball.com/fr/news/stade-rennais-mercato-le-pari-audacieux-de-walid-regragui-44021053",
         "time": "2026-12-24T20:36:21Z"
-       },
-       {
-        "title": "Mercato Rennes - Les dirigeants rennais sur le point de boucler une prolongation majeure avant le mercato hivernal",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-rennes-les-dirigeants-rennais-sur-le-point-de-boucler-une-prolongation-majeure-avant-le-mercato-hivernal-44020588",
-        "time": "2026-12-24T18:16:00Z"
-       },
-       {
-        "title": "Stade Rennais Mercato : L’OL, le PFC ou le LOSC pour Quentin Merlin ?",
-        "publisher": "Morning Foot",
-        "url": "https://onefootball.com/fr/news/stade-rennais-mercato-lol-le-pfc-ou-le-losc-pour-quentin-merlin-44020286",
-        "time": "2026-12-24T17:00:01Z"
        }
       ],
       "scorer": {
@@ -13955,12 +13955,12 @@
     ],
     "over25": 0.682,
     "levers": [],
-    "at": "2026-12-25T02:46+00:00",
+    "at": "2026-12-25T13:54+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-25T02:46+00:00",
+    "dataAt": "2026-12-25T13:51+00:00",
     "changes": 1,
     "model": {
-     "version": "3688455",
+     "version": "c10fcb2",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14014,22 +14014,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Mercato OL - L'avenir de Loïs Openda à Lyon s'assombrit, un départ dès cet hiver n'est pas à exclure",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-ol-lavenir-de-lois-openda-a-lyon-sassombrit-un-depart-des-cet-hiver-nest-pas-a-exclure-44021168",
-        "time": "2026-12-24T21:26:00Z"
+        "title": "Près de 50% de victoires pour l'OL en 2026",
+        "publisher": "Olympique-et-Lyonnais",
+        "url": "https://onefootball.com/fr/news/pres-de-50-de-victoires-pour-lol-en-2026-44022314",
+        "time": "2026-12-25T11:30:00Z"
        },
        {
-        "title": "Un duel OL-Paris FC pour remplacer Al-Khelaïfi... quelques semaines ? Les coulisses de l'élection de la LFP",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/un-duel-ol-paris-fc-pour-remplacer-al-khelaifi-quelques-semaines-les-coulisses-de-lelection-de-la-lfp-44020954",
-        "time": "2026-12-24T20:04:00Z"
+        "title": "L’avenir de Loïs Openda à l’OL s’écrit déjà en pointillé",
+        "publisher": "BeFootball",
+        "url": "https://onefootball.com/fr/news/lavenir-de-lois-openda-a-lol-secrit-deja-en-pointille-44022123",
+        "time": "2026-12-25T10:10:00Z"
        },
        {
-        "title": "Mercato : un cadre au salaire XXL plus proche que jamais de la sortie, l'OL respire enfin",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/mercato-un-cadre-au-salaire-xxl-plus-proche-que-jamais-de-la-sortie-lol-respire-enfin-44020376",
-        "time": "2026-12-24T17:25:00Z"
+        "title": "OL : Tolisso signe un record personnel en 2026",
+        "publisher": "Olympique-et-Lyonnais",
+        "url": "https://onefootball.com/fr/news/ol-tolisso-signe-un-record-personnel-en-2026-44022047",
+        "time": "2026-12-25T10:00:00Z"
        }
       ],
       "scorer": {
@@ -14174,12 +14174,12 @@
     ],
     "over25": 0.493,
     "levers": [],
-    "at": "2026-12-25T02:46+00:00",
+    "at": "2026-12-25T13:54+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-25T02:46+00:00",
+    "dataAt": "2026-12-25T13:51+00:00",
     "changes": 1,
     "model": {
-     "version": "3688455",
+     "version": "c10fcb2",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14205,6 +14205,12 @@
       "absences": [],
       "other": [
        {
+        "title": "Balagne devance Lille d'un point, Steenvoorde en invité surprise : le bilan du groupe D en National 2 à la trêve",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/balagne-devance-lille-dun-point-steenvoorde-en-invite-surprise-le-bilan-du-groupe-d-en-national-2-a-la-treve-44021612",
+        "time": "2026-12-25T07:02:00Z"
+       },
+       {
         "title": "Lille : une année 2026 catastrophique à domicile, du jamais-vu depuis dix ans",
         "publisher": "OnzeMondial",
         "url": "https://onefootball.com/fr/news/lille-une-annee-2026-catastrophique-a-domicile-du-jamais-vu-depuis-dix-ans-44021124",
@@ -14215,12 +14221,6 @@
         "publisher": "Morning Foot",
         "url": "https://onefootball.com/fr/news/losc-mercato-olivier-letang-a-t-il-raison-de-refuser-cette-offre-44020869",
         "time": "2026-12-24T19:30:20Z"
-       },
-       {
-        "title": "LOSC : que valent vraiment les débuts de Davide Ancelotti ?",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/losc-que-valent-vraiment-les-debuts-de-davide-ancelotti-44019456",
-        "time": "2026-12-24T14:00:00Z"
        }
       ],
       "scorer": {
@@ -14393,12 +14393,12 @@
     ],
     "over25": 0.5,
     "levers": [],
-    "at": "2026-12-25T02:46+00:00",
+    "at": "2026-12-25T13:54+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-25T02:46+00:00",
+    "dataAt": "2026-12-25T13:51+00:00",
     "changes": 1,
     "model": {
-     "version": "3688455",
+     "version": "c10fcb2",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14434,12 +14434,6 @@
         "publisher": "OnzeMondial",
         "url": "https://onefootball.com/fr/news/exclu-pablo-pagis-le-duel-physique-pur-ne-minteresse-pas-ce-nest-pas-ma-vision-du-football-44012997",
         "time": "2026-12-23T11:00:00Z"
-       },
-       {
-        "title": "Daniel Riolo : « Pour Pierre Lees-Melou, ce n’est pas sûr qu’on lui propose quelque chose… »",
-        "publisher": "ConsultantsFoot",
-        "url": "https://onefootball.com/fr/news/daniel-riolo-pour-pierre-lees-melou-ce-nest-pas-sur-quon-lui-propose-quelque-chose-44012333",
-        "time": "2026-12-23T08:59:04Z"
        }
       ],
       "scorer": {
@@ -14625,12 +14619,12 @@
     ],
     "over25": 0.532,
     "levers": [],
-    "at": "2026-12-25T02:46+00:00",
+    "at": "2026-12-25T13:54+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-25T02:46+00:00",
+    "dataAt": "2026-12-25T13:51+00:00",
     "changes": 1,
     "model": {
-     "version": "3688455",
+     "version": "c10fcb2",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14656,22 +14650,22 @@
       "absences": [],
       "other": [
        {
-        "title": "La rédaction de Lensois.com vous souhaite un bon Réveillon et un joyeux Noël !",
+        "title": "Suivez Lensois.com aussi sur les réseaux sociaux",
         "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/la-redaction-de-lensoiscom-vous-souhaite-un-bon-reveillon-et-un-joyeux-noeal-44019527",
-        "time": "2026-12-24T14:10:45Z"
+        "url": "https://onefootball.com/fr/news/suivez-lensoiscom-aussi-sur-les-reseaux-sociaux-44022522",
+        "time": "2026-12-25T12:54:12Z"
        },
        {
-        "title": "Abécédaire 2026 du RC Lens : F comme… Formation !",
+        "title": "Abécédaire 2026 du RC Lens : H comme… Historique !",
         "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/abecedaire-2026-du-rc-lens-f-comme-formation-44019213",
-        "time": "2026-12-24T13:03:52Z"
+        "url": "https://onefootball.com/fr/news/abecedaire-2026-du-rc-lens-h-comme-historique-44022030",
+        "time": "2026-12-25T09:51:16Z"
        },
        {
-        "title": "Thorgan Hazard déjà sur le départ six mois après son retour à Lens ?",
-        "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/thorgan-hazard-deja-sur-le-depart-six-mois-apres-son-retour-a-lens-44018543",
-        "time": "2026-12-24T10:54:26Z"
+        "title": "RC Lens : les chiffres donnent raison à Zidane et font mal à Robin Risser",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/rc-lens-les-chiffres-donnent-raison-a-zidane-et-font-mal-a-robin-risser-44021928",
+        "time": "2026-12-25T09:00:49Z"
        }
       ],
       "scorer": {
@@ -14684,22 +14678,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Mercato PSG - Godts en progression, Ferran Torres irrégulier, Digne en difficulté : le bilan des recrues estivales",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-psg-godts-en-progression-ferran-torres-irregulier-digne-en-difficulte-le-bilan-des-recrues-estivales-44020918",
-        "time": "2026-12-24T19:58:00Z"
+        "title": "PSG : \"Le Barça a manifesté une forme d’intérêt amical\", la grosse révélation de Luis Enrique !",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/psg-le-barca-a-manifeste-une-forme-dinteret-amical-la-grosse-revelation-de-luis-enrique-44022489",
+        "time": "2026-12-25T12:37:00Z"
        },
        {
-        "title": "PSG : un des meilleurs gardiens du Portugal, style de jeu adéquat... Luis Enrique a déjà trouvé le remplaçant de Chevalier",
+        "title": "Antonio Nusa au PSG : comment un improbable coup d'Arsenal pour Vinicius pourrait tout changer !",
         "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/psg-un-des-meilleurs-gardiens-du-portugal-style-de-jeu-adequat-luis-enrique-a-deja-trouve-le-remplacant-de-chevalier-44020748",
-        "time": "2026-12-24T19:04:00Z"
+        "url": "https://onefootball.com/fr/news/antonio-nusa-au-psg-comment-un-improbable-coup-darsenal-pour-vinicius-pourrait-tout-changer-44022301",
+        "time": "2026-12-25T11:23:00Z"
        },
        {
-        "title": "\"Une question de gros sous\", la délocalisation de Concarneau-PSG déclenche un tollé en Bretagne",
+        "title": "PSG : les 3 cadeaux que Luis Enrique a demandé au Père Noël !",
         "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/une-question-de-gros-sous-la-delocalisation-de-concarneau-psg-declenche-un-tolle-en-bretagne-44020503",
-        "time": "2026-12-24T18:02:00Z"
+        "url": "https://onefootball.com/fr/news/psg-les-3-cadeaux-que-luis-enrique-a-demande-au-pere-noeal-44022230",
+        "time": "2026-12-25T11:00:00Z"
        }
       ],
       "scorer": {
@@ -14844,12 +14838,12 @@
     ],
     "over25": 0.624,
     "levers": [],
-    "at": "2026-12-25T02:46+00:00",
+    "at": "2026-12-25T13:54+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-25T02:46+00:00",
+    "dataAt": "2026-12-25T13:51+00:00",
     "changes": 1,
     "model": {
-     "version": "3688455",
+     "version": "c10fcb2",
      "mu": 0.225,
      "home": 0.21
     }
