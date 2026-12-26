@@ -6,8 +6,8 @@
   "lastResult": "2026-12-13",
   "lastMatchday": 14,
   "nextMatchday": 15,
-  "fetchedAt": "2026-12-26T17:59+00:00",
-  "generatedAt": "2026-12-26T17:59+00:00",
+  "fetchedAt": "2026-12-26T20:55+00:00",
+  "generatedAt": "2026-12-26T20:59+00:00",
   "checks": {
    "compared": 126,
    "agree": 126,
@@ -19,11 +19,11 @@
     "id": "onefootball",
     "label": "OneFootball (matchs, compos, presse)",
     "status": "ok",
-    "lastOk": "2026-12-26T13:09+00:00",
-    "lastAttempt": "2026-12-26T13:09+00:00",
+    "lastOk": "2026-12-26T20:55+00:00",
+    "lastAttempt": "2026-12-26T20:55+00:00",
     "error": null,
     "failures": 0,
-    "count": 214
+    "count": 215
    },
    {
     "id": "onefootball_quick",
@@ -39,8 +39,8 @@
     "id": "espn",
     "label": "ESPN (scores à la pause)",
     "status": "ok",
-    "lastOk": "2026-12-26T17:59+00:00",
-    "lastAttempt": "2026-12-26T17:59+00:00",
+    "lastOk": "2026-12-26T20:57+00:00",
+    "lastAttempt": "2026-12-26T20:57+00:00",
     "error": null,
     "failures": 0,
     "count": 126
@@ -49,8 +49,8 @@
     "id": "weather",
     "label": "Prévisions météo (Open-Meteo)",
     "status": "ok",
-    "lastOk": "2026-12-26T13:11+00:00",
-    "lastAttempt": "2026-12-26T13:11+00:00",
+    "lastOk": "2026-12-26T20:57+00:00",
+    "lastAttempt": "2026-12-26T20:57+00:00",
     "error": null,
     "failures": 0,
     "count": 5
@@ -59,8 +59,8 @@
     "id": "footballdata",
     "label": "football-data.co.uk (cotes)",
     "status": "ok",
-    "lastOk": "2026-12-26T13:11+00:00",
-    "lastAttempt": "2026-12-26T13:11+00:00",
+    "lastOk": "2026-12-26T20:58+00:00",
+    "lastAttempt": "2026-12-26T20:58+00:00",
     "error": null,
     "failures": 0,
     "count": 126
@@ -69,8 +69,8 @@
     "id": "history",
     "label": "Historique (ESPN, archives météo)",
     "status": "ok",
-    "lastOk": "2026-12-26T13:11+00:00",
-    "lastAttempt": "2026-12-26T13:11+00:00",
+    "lastOk": "2026-12-26T20:58+00:00",
+    "lastAttempt": "2026-12-26T20:58+00:00",
     "error": null,
     "failures": 0,
     "count": 1264
@@ -811,7 +811,7 @@
    "notInCommon": 0
   },
   "linked": 1044,
-  "generatedAt": "2026-12-26T13:11+00:00",
+  "generatedAt": "2026-12-26T20:58+00:00",
   "levers": {
    "buteur": {
     "n": 343,
@@ -819,10 +819,10 @@
     "nTest": 328,
     "own": 1.008,
     "other": 1.0,
-    "sd": 0.042,
+    "sd": 0.04,
     "ci": [
-     0.941,
-     1.079
+     0.943,
+     1.077
     ],
     "hypothesis": {
      "own": 0.86,
@@ -844,10 +844,10 @@
     "nTest": 223,
     "own": 1.069,
     "other": 0.955,
-    "sd": 0.023,
+    "sd": 0.047,
     "ci": [
-     1.03,
-     1.111
+     0.99,
+     1.156
     ],
     "hypothesis": {
      "own": 0.95,
@@ -12912,22 +12912,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Mercato OM : L’OM coche le nom d’un milieu offensif roumain",
+        "title": "Mercato OM : Le Celtic Glasgow prêt à devancer l’OM pour Simon Ebonog",
         "publisher": "CoeurMarseillais",
-        "url": "https://onefootball.com/fr/news/mercato-om-lom-coche-le-nom-dun-milieu-offensif-roumain-44025877",
-        "time": "2026-12-26T12:00:33Z"
+        "url": "https://onefootball.com/fr/news/mercato-om-le-celtic-glasgow-pret-a-devancer-lom-pour-simon-ebonog-44028053",
+        "time": "2026-12-26T20:00:38Z"
        },
        {
-        "title": "Mercato - OM : la priorité absolue de Lorenzi déjà identifiée ?",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/mercato-om-la-priorite-absolue-de-lorenzi-deja-identifiee-44025825",
-        "time": "2026-12-26T12:00:00Z"
+        "title": "Mercato OM : Fonseca s’intéresse à un cadre de Genesio",
+        "publisher": "CoeurMarseillais",
+        "url": "https://onefootball.com/fr/news/mercato-om-fonseca-sinteresse-a-un-cadre-de-genesio-44027766",
+        "time": "2026-12-26T19:00:43Z"
        },
        {
-        "title": "OM - Un véritable cauchemar attend les Marseillais dès la reprise de la compétition",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/om-un-veritable-cauchemar-attend-les-marseillais-des-la-reprise-de-la-competition-44025506",
-        "time": "2026-12-26T10:54:00Z"
+        "title": "Mercato OM : Emerson proposé à deux formations italiennes",
+        "publisher": "CoeurMarseillais",
+        "url": "https://onefootball.com/fr/news/mercato-om-emerson-propose-a-deux-formations-italiennes-44027504",
+        "time": "2026-12-26T18:00:13Z"
        }
       ],
       "scorer": {
@@ -12942,22 +12942,22 @@
      "stadium": "Stade Francis-Le Blé",
      "roof": false,
      "daysBefore": 7,
-     "temp": 9,
-     "desc": "bruine",
-     "code": 53,
+     "temp": 6,
+     "desc": "bruine légère",
+     "code": 51,
      "rain": 0.8,
      "rainMax": 5.8,
      "gust": 48,
      "pRain": 0.37,
      "pWind": 0.43,
      "members": 51,
-     "confidence": 28,
+     "confidence": 29,
      "confidenceLabel": "faible",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-26T13:11+00:00",
+     "updated": "2026-12-26T20:57+00:00",
      "history": [
       {
        "day": "2026-12-26",
@@ -12965,7 +12965,7 @@
        "pRain": 0.37,
        "pWind": 0.43,
        "temp": 10,
-       "conf": 28
+       "conf": 29
       }
      ]
     }
@@ -13104,12 +13104,12 @@
     ],
     "over25": 0.581,
     "levers": [],
-    "at": "2026-12-26T17:59+00:00",
+    "at": "2026-12-26T20:59+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-26T17:59+00:00",
+    "dataAt": "2026-12-26T20:55+00:00",
     "changes": 1,
     "model": {
-     "version": "501deeb",
+     "version": "04af3be",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13163,6 +13163,12 @@
       "absences": [],
       "other": [
        {
+        "title": "AJ Auxerre - L'AJ Auxerre annonce une très bonne nouvelle pour le derby face à l'ESTAC Troyes !",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/aj-auxerre-laj-auxerre-annonce-une-tres-bonne-nouvelle-pour-le-derby-face-a-lestac-troyes-44027606",
+        "time": "2026-12-26T18:30:00Z"
+       },
+       {
         "title": "AJ Auxerre Mercato : tout le monde connait la recrue idéale pour Will Still",
         "publisher": "Morning Foot",
         "url": "https://onefootball.com/fr/news/aj-auxerre-mercato-tout-le-monde-connait-la-recrue-ideale-pour-will-still-44017382",
@@ -13173,12 +13179,6 @@
         "publisher": "Morning Foot",
         "url": "https://onefootball.com/fr/news/aj-auxerre-mercato-un-nouveau-concurrent-pour-paul-nardi-44016065",
         "time": "2026-12-23T19:30:54Z"
-       },
-       {
-        "title": "Héros du maintien à Auxerre, star du Paris FC, convoité en Premier League :  la folle année 2026 de Lassine Sinayoko",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/heros-du-maintien-a-auxerre-star-du-paris-fc-convoite-en-premier-league-la-folle-annee-2026-de-lassine-sinayoko-44014088",
-        "time": "2026-12-23T14:00:00Z"
        }
       ],
       "scorer": {
@@ -13193,22 +13193,22 @@
      "stadium": "Stade du Moustoir",
      "roof": false,
      "daysBefore": 7,
-     "temp": 10,
-     "desc": "bruine légère",
-     "code": 51,
+     "temp": 5,
+     "desc": "partiellement nuageux",
+     "code": 2,
      "rain": 0.3,
      "rainMax": 5.5,
      "gust": 53,
      "pRain": 0.24,
      "pWind": 0.43,
      "members": 51,
-     "confidence": 32,
+     "confidence": 33,
      "confidenceLabel": "faible",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-26T13:11+00:00",
+     "updated": "2026-12-26T20:57+00:00",
      "history": [
       {
        "day": "2026-12-26",
@@ -13216,7 +13216,7 @@
        "pRain": 0.24,
        "pWind": 0.43,
        "temp": 11,
-       "conf": 32
+       "conf": 33
       }
      ]
     }
@@ -13355,12 +13355,12 @@
     ],
     "over25": 0.425,
     "levers": [],
-    "at": "2026-12-26T17:59+00:00",
+    "at": "2026-12-26T20:59+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-26T17:59+00:00",
+    "dataAt": "2026-12-26T20:55+00:00",
     "changes": 1,
     "model": {
-     "version": "501deeb",
+     "version": "04af3be",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13386,22 +13386,22 @@
       "absences": [],
       "other": [
        {
+        "title": "Coupe de France : \"Plein de souvenirs\", Chambly retrouve Monaco dix ans après un match fou",
+        "publisher": "Foot National",
+        "url": "https://onefootball.com/fr/news/coupe-de-france-plein-de-souvenirs-chambly-retrouve-monaco-dix-ans-apres-un-match-fou-44026610",
+        "time": "2026-12-26T15:00:00Z"
+       },
+       {
+        "title": "Mercato Monaco - L'AS Monaco se frotte les mains, deux clubs de Premier League pourraient se disputer Folarin Balogun !",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/mercato-monaco-las-monaco-se-frotte-les-mains-deux-clubs-de-premier-league-pourraient-se-disputer-folarin-balogun-44026533",
+        "time": "2026-12-26T14:30:00Z"
+       },
+       {
         "title": "BALOGUN À MANCHESTER : MIEUX QUE ZIRKZEE, LOIN DE CUNHA",
         "publisher": "MAIK mit AI",
         "url": "https://onefootball.com/fr/news/balogun-a-manchester-mieux-que-zirkzee-loin-de-cunha-44025164",
         "time": "2026-12-26T00:00:00Z"
-       },
-       {
-        "title": "AS Monaco : Philippe Clément contraint de stopper sa carrière d'entraîneur à cause de sa maladie",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/as-monaco-philippe-clement-contraint-de-stopper-sa-carriere-dentraineur-a-cause-de-sa-maladie-44023984",
-        "time": "2026-12-25T21:31:00Z"
-       },
-       {
-        "title": "Lamine Camara : ce que Monaco oppose aux avances de Liverpool",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/lamine-camara-ce-que-monaco-oppose-aux-avances-de-liverpool-44022824",
-        "time": "2026-12-25T14:25:00Z"
        }
       ],
       "scorer": {
@@ -13414,6 +13414,12 @@
       "absences": [],
       "other": [
        {
+        "title": "LEPENANT VAUT LE PRIX, MAIS PAS POUR NICE",
+        "publisher": "MAIK mit AI",
+        "url": "https://onefootball.com/fr/news/lepenant-vaut-le-prix-mais-pas-pour-nice-44027615",
+        "time": "2026-12-26T00:00:00Z"
+       },
+       {
         "title": "Nice - Toulouse : l'album photos",
         "publisher": "Ogcnissa.com",
         "url": "https://onefootball.com/fr/news/nice-toulouse-lalbum-photos-44014692",
@@ -13424,12 +13430,6 @@
         "publisher": "Morning Foot",
         "url": "https://onefootball.com/fr/news/ogc-nice-mercato-pantaloni-risque-de-perdre-gros-cet-hiver-44008488",
         "time": "2026-12-22T14:00:42Z"
-       },
-       {
-        "title": "Coupe de France : un stade de rugby pour accueillir Bayonne-Nice ?",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/coupe-de-france-un-stade-de-rugby-pour-accueillir-bayonne-nice-44006562",
-        "time": "2026-12-22T08:31:00Z"
        }
       ],
       "scorer": {
@@ -13444,22 +13444,22 @@
      "stadium": "Stade Louis-II",
      "roof": false,
      "daysBefore": 7,
-     "temp": 6,
-     "desc": "bruine légère",
-     "code": 51,
+     "temp": 14,
+     "desc": "partiellement nuageux",
+     "code": 2,
      "rain": 0,
      "rainMax": 3.2,
      "gust": 25,
      "pRain": 0.04,
      "pWind": 0.02,
      "members": 51,
-     "confidence": 52,
+     "confidence": 53,
      "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-26T13:11+00:00",
+     "updated": "2026-12-26T20:57+00:00",
      "history": [
       {
        "day": "2026-12-26",
@@ -13467,7 +13467,7 @@
        "pRain": 0.04,
        "pWind": 0.02,
        "temp": 5,
-       "conf": 52
+       "conf": 53
       }
      ]
     }
@@ -13606,12 +13606,12 @@
     ],
     "over25": 0.566,
     "levers": [],
-    "at": "2026-12-26T17:59+00:00",
+    "at": "2026-12-26T20:59+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-26T17:59+00:00",
+    "dataAt": "2026-12-26T20:55+00:00",
     "changes": 1,
     "model": {
-     "version": "501deeb",
+     "version": "04af3be",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13637,6 +13637,12 @@
       "absences": [],
       "other": [
        {
+        "title": "Mercato TFC - Le Toulouse FC a tranché pour le sort de cette recrue estivale !",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/mercato-tfc-le-toulouse-fc-a-tranche-pour-le-sort-de-cette-recrue-estivale-44026773",
+        "time": "2026-12-26T15:28:00Z"
+       },
+       {
         "title": "\"Les gens parlent sans savoir\" : Guillaume Restes balaye tout copinage avec Fabien Barthez pour justifier ses sélections avec les Bleus",
         "publisher": "Foot National",
         "url": "https://onefootball.com/fr/news/les-gens-parlent-sans-savoir-guillaume-restes-balaye-tout-copinage-avec-fabien-barthez-pour-justifier-ses-selections-avec-les-bleus-44019160",
@@ -13647,12 +13653,6 @@
         "publisher": "MadeInFOOT",
         "url": "https://onefootball.com/fr/news/mercato-tfc-le-toulouse-fc-a-pris-une-decision-radicale-concernant-mathis-amougou-44018963",
         "time": "2026-12-24T12:15:00Z"
-       },
-       {
-        "title": "Mercato TFC - Guillaume Restes fait une annonce sur son avenir",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-tfc-guillaume-restes-fait-une-annonce-sur-son-avenir-44017655",
-        "time": "2026-12-24T07:52:00Z"
        }
       ],
       "scorer": {
@@ -13695,22 +13695,22 @@
      "stadium": "Stadium de Toulouse",
      "roof": false,
      "daysBefore": 7,
-     "temp": 8,
-     "desc": "bruine légère",
-     "code": 51,
+     "temp": 11,
+     "desc": "couvert",
+     "code": 3,
      "rain": 0.3,
      "rainMax": 4.3,
      "gust": 35,
      "pRain": 0.14,
      "pWind": 0.08,
      "members": 51,
-     "confidence": 44,
-     "confidenceLabel": "faible",
+     "confidence": 45,
+     "confidenceLabel": "moyenne",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-26T13:11+00:00",
+     "updated": "2026-12-26T20:57+00:00",
      "history": [
       {
        "day": "2026-12-26",
@@ -13718,7 +13718,7 @@
        "pRain": 0.14,
        "pWind": 0.08,
        "temp": 6,
-       "conf": 44
+       "conf": 45
       }
      ]
     }
@@ -13857,12 +13857,12 @@
     ],
     "over25": 0.539,
     "levers": [],
-    "at": "2026-12-26T17:59+00:00",
+    "at": "2026-12-26T20:59+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-26T17:59+00:00",
+    "dataAt": "2026-12-26T20:55+00:00",
     "changes": 1,
     "model": {
-     "version": "501deeb",
+     "version": "04af3be",
      "mu": 0.225,
      "home": 0.21
     }
@@ -13916,6 +13916,12 @@
       "absences": [],
       "other": [
        {
+        "title": "Stade Rennais Mercato : une nouvelle piste étonnante en défense",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/stade-rennais-mercato-une-nouvelle-piste-etonnante-en-defense-44027523",
+        "time": "2026-12-26T18:00:51Z"
+       },
+       {
         "title": "Des sifflets aux années Genesio, Flavien Tait se souvient de son parcours au Stade rennais",
         "publisher": "Stade Rennais Online",
         "url": "https://onefootball.com/fr/news/des-sifflets-aux-annees-genesio-flavien-tait-se-souvient-de-son-parcours-au-stade-rennais-44025656",
@@ -13926,12 +13932,6 @@
         "publisher": "OnzeMondial",
         "url": "https://onefootball.com/fr/news/mercato-rennes-un-gros-depart-a-40m-pour-regragui-cet-hiver-44025287",
         "time": "2026-12-26T10:03:00Z"
-       },
-       {
-        "title": "Mercato Rennes - Manchester United lorgne Mahamadou Nagida, les dirigeants rennais auraient fixé un prix XXL",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-rennes-manchester-united-lorgne-mahamadou-nagida-les-dirigeants-rennais-auraient-fixe-un-prix-xxl-44024837",
-        "time": "2026-12-26T08:12:00Z"
        }
       ],
       "scorer": {
@@ -13946,22 +13946,22 @@
      "stadium": "Stade de l'Aube",
      "roof": false,
      "daysBefore": 7,
-     "temp": 7,
-     "desc": "bruine légère",
-     "code": 51,
+     "temp": 13,
+     "desc": "pluie faible",
+     "code": 61,
      "rain": 0.3,
      "rainMax": 4.4,
      "gust": 40,
      "pRain": 0.22,
      "pWind": 0.22,
      "members": 51,
-     "confidence": 38,
+     "confidence": 39,
      "confidenceLabel": "faible",
      "sources": [
       "ECMWF (51 scénarios)",
       "modèle mondial"
      ],
-     "updated": "2026-12-26T13:11+00:00",
+     "updated": "2026-12-26T20:57+00:00",
      "history": [
       {
        "day": "2026-12-26",
@@ -13969,7 +13969,7 @@
        "pRain": 0.22,
        "pWind": 0.22,
        "temp": 4,
-       "conf": 38
+       "conf": 39
       }
      ]
     }
@@ -14108,12 +14108,12 @@
     ],
     "over25": 0.682,
     "levers": [],
-    "at": "2026-12-26T17:59+00:00",
+    "at": "2026-12-26T20:59+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-26T17:59+00:00",
+    "dataAt": "2026-12-26T20:55+00:00",
     "changes": 1,
     "model": {
-     "version": "501deeb",
+     "version": "04af3be",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14167,22 +14167,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Mercato : l'OL passe à l'attaque pour un attaquant, superbe opportunité en vue ?",
-        "publisher": "OnzeMondial",
-        "url": "https://onefootball.com/fr/news/mercato-lol-passe-a-lattaque-pour-un-attaquant-superbe-opportunite-en-vue-44026149",
-        "time": "2026-12-26T13:01:00Z"
+        "title": "OL - Sept matches en moins d'un mois, mais un menu plutôt favorable : le programme de l'OL en janvier",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/ol-sept-matches-en-moins-dun-mois-mais-un-menu-plutot-favorable-le-programme-de-lol-en-janvier-44027631",
+        "time": "2026-12-26T18:35:00Z"
        },
        {
-        "title": "OL : Openda, dix minutes qui ont tout bouleversé",
+        "title": "Une affluence en baisse à mi-saison au Parc OL",
         "publisher": "Olympique-et-Lyonnais",
-        "url": "https://onefootball.com/fr/news/ol-openda-dix-minutes-qui-ont-tout-bouleverse-44026131",
-        "time": "2026-12-26T13:00:00Z"
+        "url": "https://onefootball.com/fr/news/une-affluence-en-baisse-a-mi-saison-au-parc-ol-44026888",
+        "time": "2026-12-26T16:00:00Z"
        },
        {
-        "title": "OL : une reprise en public le 29 décembre à 16h",
-        "publisher": "Olympique-et-Lyonnais",
-        "url": "https://onefootball.com/fr/news/ol-une-reprise-en-public-le-29-decembre-a-16h-44025542",
-        "time": "2026-12-26T11:00:00Z"
+        "title": "OL Mercato : deux sérieux obstacles pour attirer un buteur en pleine explosion",
+        "publisher": "Morning Foot",
+        "url": "https://onefootball.com/fr/news/ol-mercato-deux-serieux-obstacles-pour-attirer-un-buteur-en-pleine-explosion-44026404",
+        "time": "2026-12-26T14:00:25Z"
        }
       ],
       "scorer": {
@@ -14327,12 +14327,12 @@
     ],
     "over25": 0.493,
     "levers": [],
-    "at": "2026-12-26T17:59+00:00",
+    "at": "2026-12-26T20:59+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-26T17:59+00:00",
+    "dataAt": "2026-12-26T20:55+00:00",
     "changes": 1,
     "model": {
-     "version": "501deeb",
+     "version": "04af3be",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14358,22 +14358,22 @@
       "absences": [],
       "other": [
        {
+        "title": "Mercato - Lille : Ancelotti voulait tenter un gros coup au Real Madrid cet hiver",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/mercato-lille-ancelotti-voulait-tenter-un-gros-coup-au-real-madrid-cet-hiver-44027484",
+        "time": "2026-12-26T18:01:00Z"
+       },
+       {
         "title": "Mercato LOSC - Lille a pensé à ce défenseur du Real Madrid, avant de se raviser",
         "publisher": "MadeInFOOT",
         "url": "https://onefootball.com/fr/news/mercato-losc-lille-a-pense-a-ce-defenseur-du-real-madrid-avant-de-se-raviser-44025424",
         "time": "2026-12-26T10:30:00Z"
        },
        {
-        "title": "Victor Osimhen fait presque deux fois mieux que le meilleur buteur du LOSC en 2026",
+        "title": "Bouaddi face à Fernandez-Pardo, Meunier, Gabriel… Le programme des anciens Dogues pour le Boxing Day",
         "publisher": "Le Petit Lillois",
-        "url": "https://onefootball.com/fr/news/victor-osimhen-fait-presque-deux-fois-mieux-que-le-meilleur-buteur-du-losc-en-2026-44023764",
-        "time": "2026-12-25T14:31:00Z"
-       },
-       {
-        "title": "Balagne devance Lille d'un point, Steenvoorde en invité surprise : le bilan du groupe D en National 2 à la trêve",
-        "publisher": "Foot National",
-        "url": "https://onefootball.com/fr/news/balagne-devance-lille-dun-point-steenvoorde-en-invite-surprise-le-bilan-du-groupe-d-en-national-2-a-la-treve-44021612",
-        "time": "2026-12-25T07:02:00Z"
+        "url": "https://onefootball.com/fr/news/bouaddi-face-a-fernandez-pardo-meunier-gabriel-le-programme-des-anciens-dogues-pour-le-boxing-day-44026572",
+        "time": "2026-12-26T07:41:00Z"
        }
       ],
       "scorer": {
@@ -14386,6 +14386,12 @@
       "absences": [],
       "other": [
        {
+        "title": "RC Strasbourg - Les plus beaux buts du Racing de la première partie de saison 2026-2027 (vidéo)",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/rc-strasbourg-les-plus-beaux-buts-du-racing-de-la-premiere-partie-de-saison-2026-2027-video-44027139",
+        "time": "2026-12-26T16:24:00Z"
+       },
+       {
         "title": "Mercato : un Strasbourgeois en prêt en Ligue 1, Quentin Ndjantou ciblé par un cador d'Italie",
         "publisher": "Foot National",
         "url": "https://onefootball.com/fr/news/mercato-un-strasbourgeois-en-pret-en-ligue-1-quentin-ndjantou-cible-par-un-cador-ditalie-44019414",
@@ -14396,12 +14402,6 @@
         "publisher": "OnzeMondial",
         "url": "https://onefootball.com/fr/news/2-milliards-deuros-de-dette-strasbourg-et-chelsea-au-bord-du-gouffre-vers-un-changement-dactionnaire-44019329",
         "time": "2026-12-24T13:36:00Z"
-       },
-       {
-        "title": "Chelsea et Strasbourg : ce que BlueCo négocie avec un géant américain",
-        "publisher": "BeFootball",
-        "url": "https://onefootball.com/fr/news/chelsea-et-strasbourg-ce-que-blueco-negocie-avec-un-geant-americain-44018506",
-        "time": "2026-12-24T10:39:04Z"
        }
       ],
       "scorer": {
@@ -14546,12 +14546,12 @@
     ],
     "over25": 0.5,
     "levers": [],
-    "at": "2026-12-26T17:59+00:00",
+    "at": "2026-12-26T20:59+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-26T17:59+00:00",
+    "dataAt": "2026-12-26T20:55+00:00",
     "changes": 1,
     "model": {
-     "version": "501deeb",
+     "version": "04af3be",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14602,6 +14602,12 @@
         "publisher": "Foot National",
         "url": "https://onefootball.com/fr/news/le-havre-opere-pendant-ses-vacances-un-defenseur-va-manquer-la-reprise-et-plusieurs-semaines-de-competition-44021094",
         "time": "2026-12-24T20:59:00Z"
+       },
+       {
+        "title": "Le Havre AC - Un joueur du HAC subit une opération et manquera les premiers matchs de l'année 2027",
+        "publisher": "MadeInFOOT",
+        "url": "https://onefootball.com/fr/news/le-havre-ac-un-joueur-du-hac-subit-une-operation-et-manquera-les-premiers-matchs-de-lannee-2027-44019917",
+        "time": "2026-12-24T15:34:00Z"
        }
       ],
       "other": [
@@ -14766,12 +14772,12 @@
     ],
     "over25": 0.532,
     "levers": [],
-    "at": "2026-12-26T17:59+00:00",
+    "at": "2026-12-26T20:59+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-26T17:59+00:00",
+    "dataAt": "2026-12-26T20:55+00:00",
     "changes": 1,
     "model": {
-     "version": "501deeb",
+     "version": "04af3be",
      "mu": 0.225,
      "home": 0.21
     }
@@ -14797,22 +14803,22 @@
       "absences": [],
       "other": [
        {
+        "title": "Ils sont partis du RC Lens cet été : Kembo Diliwidi",
+        "publisher": "Lensois.com",
+        "url": "https://onefootball.com/fr/news/ils-sont-partis-du-rc-lens-cet-ete-kembo-diliwidi-44027226",
+        "time": "2026-12-26T17:00:29Z"
+       },
+       {
+        "title": "Abécédaire 2026 du RC Lens : J comme… Joseph Oughourlian !",
+        "publisher": "Lensois.com",
+        "url": "https://onefootball.com/fr/news/abecedaire-2026-du-rc-lens-j-comme-joseph-oughourlian-44026443",
+        "time": "2026-12-26T14:13:29Z"
+       },
+       {
         "title": "Suivi par le RC Lens, Eliesse Ben Seghir a le feu vert de Leverkusen pour partir en prêt",
         "publisher": "Lensois.com",
         "url": "https://onefootball.com/fr/news/suivi-par-le-rc-lens-eliesse-ben-seghir-a-le-feu-vert-de-leverkusen-pour-partir-en-pret-44026056",
         "time": "2026-12-26T12:39:56Z"
-       },
-       {
-        "title": "Mercato Lens - Franjo Ivanovic pourrait quitter le RC Lens pour... Côme",
-        "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-lens-franjo-ivanovic-pourrait-quitter-le-rc-lens-pour-come-44024972",
-        "time": "2026-12-26T08:55:00Z"
-       },
-       {
-        "title": "Nouveau coach pour l’ancien Lensois Anis Hadj Moussa",
-        "publisher": "Lensois.com",
-        "url": "https://onefootball.com/fr/news/nouveau-coach-pour-lancien-lensois-anis-hadj-moussa-44024822",
-        "time": "2026-12-26T08:09:48Z"
        }
       ],
       "scorer": {
@@ -14825,22 +14831,22 @@
       "absences": [],
       "other": [
        {
-        "title": "Ligue 1 – L’équipe-type de l’année 2026 de L’Equipe dévoilée, le PSG omniprésent",
-        "publisher": "Parisfans.fr",
-        "url": "https://onefootball.com/fr/news/ligue-1-lequipe-type-de-lannee-2026-de-lequipe-devoilee-le-psg-omnipresent-44025615",
-        "time": "2026-12-26T11:00:46Z"
-       },
-       {
-        "title": "Mercato Real Madrid - L'avenir de Vinicius Junior prend une nouvelle tournure, Arsenal et le PSG restent en embuscade",
+        "title": "Mercato PSG - Renato Marin pourrait faire son retour au PSG et prendre la place de Lucas Chevalier !",
         "publisher": "MadeInFOOT",
-        "url": "https://onefootball.com/fr/news/mercato-real-madrid-lavenir-de-vinicius-junior-prend-une-nouvelle-tournure-arsenal-et-le-psg-restent-en-embuscade-44024926",
-        "time": "2026-12-26T08:37:00Z"
+        "url": "https://onefootball.com/fr/news/mercato-psg-renato-marin-pourrait-faire-son-retour-au-psg-et-prendre-la-place-de-lucas-chevalier-44028008",
+        "time": "2026-12-26T19:50:00Z"
        },
        {
-        "title": "Revue de presse : Ferran Torres « heureux » au PSG",
-        "publisher": "Parisfans.fr",
-        "url": "https://onefootball.com/fr/news/revue-de-presse-ferran-torres-heureux-au-psg-44025023",
-        "time": "2026-12-26T08:36:14Z"
+        "title": "PSG : Luis Enrique, symbole d'un gros échec dans le football espagnol ?",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/psg-luis-enrique-symbole-dun-gros-echec-dans-le-football-espagnol-44027207",
+        "time": "2026-12-26T17:02:00Z"
+       },
+       {
+        "title": "Mercato : Vinicius au PSG, pourquoi est-ce difficilement envisageable ?",
+        "publisher": "OnzeMondial",
+        "url": "https://onefootball.com/fr/news/mercato-vinicius-au-psg-pourquoi-est-ce-difficilement-envisageable-44026886",
+        "time": "2026-12-26T16:00:00Z"
        }
       ],
       "scorer": {
@@ -14985,12 +14991,12 @@
     ],
     "over25": 0.624,
     "levers": [],
-    "at": "2026-12-26T17:59+00:00",
+    "at": "2026-12-26T20:59+00:00",
     "firstAt": "2026-12-13T21:44+00:00",
-    "dataAt": "2026-12-26T17:59+00:00",
+    "dataAt": "2026-12-26T20:55+00:00",
     "changes": 1,
     "model": {
-     "version": "501deeb",
+     "version": "04af3be",
      "mu": 0.225,
      "home": 0.21
     }
