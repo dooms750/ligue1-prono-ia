@@ -1,1 +1,162 @@
-{}
+{
+ "2027-01-02-BRE-OM": {
+  "kind": "beau",
+  "stadium": "Stade Francis-Le Blé",
+  "roof": false,
+  "daysBefore": 7,
+  "temp": 9,
+  "desc": "bruine",
+  "code": 53,
+  "rain": 0.8,
+  "rainMax": 5.8,
+  "gust": 48,
+  "pRain": 0.37,
+  "pWind": 0.43,
+  "members": 51,
+  "confidence": 28,
+  "confidenceLabel": "faible",
+  "sources": [
+   "ECMWF (51 scénarios)",
+   "modèle mondial"
+  ],
+  "updated": "2026-12-26T13:11+00:00",
+  "history": [
+   {
+    "day": "2026-12-26",
+    "daysBefore": 7,
+    "pRain": 0.37,
+    "pWind": 0.43,
+    "temp": 10,
+    "conf": 28
+   }
+  ]
+ },
+ "2027-01-02-LOR-AUX": {
+  "kind": "beau",
+  "stadium": "Stade du Moustoir",
+  "roof": false,
+  "daysBefore": 7,
+  "temp": 10,
+  "desc": "bruine légère",
+  "code": 51,
+  "rain": 0.3,
+  "rainMax": 5.5,
+  "gust": 53,
+  "pRain": 0.24,
+  "pWind": 0.43,
+  "members": 51,
+  "confidence": 32,
+  "confidenceLabel": "faible",
+  "sources": [
+   "ECMWF (51 scénarios)",
+   "modèle mondial"
+  ],
+  "updated": "2026-12-26T13:11+00:00",
+  "history": [
+   {
+    "day": "2026-12-26",
+    "daysBefore": 7,
+    "pRain": 0.24,
+    "pWind": 0.43,
+    "temp": 11,
+    "conf": 32
+   }
+  ]
+ },
+ "2027-01-02-MON-NIC": {
+  "kind": "beau",
+  "stadium": "Stade Louis-II",
+  "roof": false,
+  "daysBefore": 7,
+  "temp": 6,
+  "desc": "bruine légère",
+  "code": 51,
+  "rain": 0,
+  "rainMax": 3.2,
+  "gust": 25,
+  "pRain": 0.04,
+  "pWind": 0.02,
+  "members": 51,
+  "confidence": 52,
+  "confidenceLabel": "moyenne",
+  "sources": [
+   "ECMWF (51 scénarios)",
+   "modèle mondial"
+  ],
+  "updated": "2026-12-26T13:11+00:00",
+  "history": [
+   {
+    "day": "2026-12-26",
+    "daysBefore": 7,
+    "pRain": 0.04,
+    "pWind": 0.02,
+    "temp": 5,
+    "conf": 52
+   }
+  ]
+ },
+ "2027-01-02-TOU-ANG": {
+  "kind": "beau",
+  "stadium": "Stadium de Toulouse",
+  "roof": false,
+  "daysBefore": 7,
+  "temp": 8,
+  "desc": "bruine légère",
+  "code": 51,
+  "rain": 0.3,
+  "rainMax": 4.3,
+  "gust": 35,
+  "pRain": 0.14,
+  "pWind": 0.08,
+  "members": 51,
+  "confidence": 44,
+  "confidenceLabel": "faible",
+  "sources": [
+   "ECMWF (51 scénarios)",
+   "modèle mondial"
+  ],
+  "updated": "2026-12-26T13:11+00:00",
+  "history": [
+   {
+    "day": "2026-12-26",
+    "daysBefore": 7,
+    "pRain": 0.14,
+    "pWind": 0.08,
+    "temp": 6,
+    "conf": 44
+   }
+  ]
+ },
+ "2027-01-02-TRO-REN": {
+  "kind": "beau",
+  "stadium": "Stade de l'Aube",
+  "roof": false,
+  "daysBefore": 7,
+  "temp": 7,
+  "desc": "bruine légère",
+  "code": 51,
+  "rain": 0.3,
+  "rainMax": 4.4,
+  "gust": 40,
+  "pRain": 0.22,
+  "pWind": 0.22,
+  "members": 51,
+  "confidence": 38,
+  "confidenceLabel": "faible",
+  "sources": [
+   "ECMWF (51 scénarios)",
+   "modèle mondial"
+  ],
+  "updated": "2026-12-26T13:11+00:00",
+  "history": [
+   {
+    "day": "2026-12-26",
+    "daysBefore": 7,
+    "pRain": 0.22,
+    "pWind": 0.22,
+    "temp": 4,
+    "conf": 38
+   }
+  ]
+ }
+}
