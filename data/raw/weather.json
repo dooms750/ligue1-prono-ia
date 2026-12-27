@@ -3,23 +3,23 @@
   "kind": "beau",
   "stadium": "Stade Francis-Le Blé",
   "roof": false,
-  "daysBefore": 7,
-  "temp": 6,
-  "desc": "bruine légère",
-  "code": 51,
-  "rain": 0.8,
-  "rainMax": 5.8,
-  "gust": 48,
-  "pRain": 0.37,
-  "pWind": 0.43,
+  "daysBefore": 6,
+  "temp": 5,
+  "desc": "ciel dégagé",
+  "code": 0,
+  "rain": 0.3,
+  "rainMax": 3.0,
+  "gust": 39,
+  "pRain": 0.06,
+  "pWind": 0.24,
   "members": 51,
-  "confidence": 29,
-  "confidenceLabel": "faible",
+  "confidence": 53,
+  "confidenceLabel": "moyenne",
   "sources": [
    "ECMWF (51 scénarios)",
    "modèle mondial"
   ],
-  "updated": "2026-12-26T20:57+00:00",
+  "updated": "2026-12-27T13:24+00:00",
   "history": [
    {
     "day": "2026-12-26",
@@ -28,52 +28,60 @@
     "pWind": 0.43,
     "temp": 10,
     "conf": 29
+   },
+   {
+    "day": "2026-12-27",
+    "daysBefore": 6,
+    "pRain": 0.06,
+    "pWind": 0.24,
+    "temp": 6,
+    "conf": 53
    }
   ]
  },
- "2027-01-02-LOR-AUX": {
+ "2027-01-03-LMA-OL": {
   "kind": "beau",
-  "stadium": "Stade du Moustoir",
+  "stadium": "MMArena",
   "roof": false,
   "daysBefore": 7,
-  "temp": 5,
+  "temp": 4,
   "desc": "partiellement nuageux",
   "code": 2,
-  "rain": 0.3,
-  "rainMax": 5.5,
-  "gust": 53,
-  "pRain": 0.24,
-  "pWind": 0.43,
+  "rain": 0,
+  "rainMax": 3.9,
+  "gust": 30,
+  "pRain": 0.06,
+  "pWind": 0.0,
   "members": 51,
-  "confidence": 33,
-  "confidenceLabel": "faible",
+  "confidence": 53,
+  "confidenceLabel": "moyenne",
   "sources": [
    "ECMWF (51 scénarios)",
    "modèle mondial"
   ],
-  "updated": "2026-12-26T20:57+00:00",
+  "updated": "2026-12-27T13:24+00:00",
   "history": [
    {
-    "day": "2026-12-26",
+    "day": "2026-12-27",
     "daysBefore": 7,
-    "pRain": 0.24,
-    "pWind": 0.43,
-    "temp": 11,
-    "conf": 33
+    "pRain": 0.06,
+    "pWind": 0.0,
+    "temp": 5,
+    "conf": 53
    }
   ]
  },
- "2027-01-02-MON-NIC": {
+ "2027-01-03-LIL-STR": {
   "kind": "beau",
-  "stadium": "Stade Louis-II",
-  "roof": false,
+  "stadium": "Stade Pierre-Mauroy",
+  "roof": true,
   "daysBefore": 7,
-  "temp": 14,
-  "desc": "partiellement nuageux",
-  "code": 2,
+  "temp": 3,
+  "desc": "plutôt dégagé",
+  "code": 1,
   "rain": 0,
-  "rainMax": 3.2,
-  "gust": 25,
+  "rainMax": 1.6,
+  "gust": 31,
   "pRain": 0.04,
   "pWind": 0.02,
   "members": 51,
@@ -83,7 +91,79 @@
    "ECMWF (51 scénarios)",
    "modèle mondial"
   ],
-  "updated": "2026-12-26T20:57+00:00",
+  "updated": "2026-12-27T13:24+00:00",
+  "history": [
+   {
+    "day": "2026-12-27",
+    "daysBefore": 7,
+    "pRain": 0.04,
+    "pWind": 0.02,
+    "temp": 2,
+    "conf": 53
+   }
+  ]
+ },
+ "2027-01-02-LOR-AUX": {
+  "kind": "beau",
+  "stadium": "Stade du Moustoir",
+  "roof": false,
+  "daysBefore": 6,
+  "temp": 3,
+  "desc": "ciel dégagé",
+  "code": 0,
+  "rain": 0,
+  "rainMax": 1.7,
+  "gust": 31,
+  "pRain": 0.02,
+  "pWind": 0.08,
+  "members": 51,
+  "confidence": 56,
+  "confidenceLabel": "moyenne",
+  "sources": [
+   "ECMWF (51 scénarios)",
+   "modèle mondial"
+  ],
+  "updated": "2026-12-27T13:24+00:00",
+  "history": [
+   {
+    "day": "2026-12-26",
+    "daysBefore": 7,
+    "pRain": 0.24,
+    "pWind": 0.43,
+    "temp": 11,
+    "conf": 33
+   },
+   {
+    "day": "2026-12-27",
+    "daysBefore": 6,
+    "pRain": 0.02,
+    "pWind": 0.08,
+    "temp": 4,
+    "conf": 56
+   }
+  ]
+ },
+ "2027-01-02-MON-NIC": {
+  "kind": "beau",
+  "stadium": "Stade Louis-II",
+  "roof": false,
+  "daysBefore": 6,
+  "temp": 14,
+  "desc": "couvert",
+  "code": 3,
+  "rain": 0,
+  "rainMax": 3.1,
+  "gust": 31,
+  "pRain": 0.04,
+  "pWind": 0.08,
+  "members": 51,
+  "confidence": 57,
+  "confidenceLabel": "moyenne",
+  "sources": [
+   "ECMWF (51 scénarios)",
+   "modèle mondial"
+  ],
+  "updated": "2026-12-27T13:24+00:00",
   "history": [
    {
     "day": "2026-12-26",
@@ -92,6 +172,46 @@
     "pWind": 0.02,
     "temp": 5,
     "conf": 53
+   },
+   {
+    "day": "2026-12-27",
+    "daysBefore": 6,
+    "pRain": 0.04,
+    "pWind": 0.08,
+    "temp": 6,
+    "conf": 57
+   }
+  ]
+ },
+ "2027-01-03-PFC-HAV": {
+  "kind": "beau",
+  "stadium": "Stade Jean-Bouin",
+  "roof": false,
+  "daysBefore": 7,
+  "temp": 4,
+  "desc": "plutôt dégagé",
+  "code": 1,
+  "rain": 0,
+  "rainMax": 2.0,
+  "gust": 32,
+  "pRain": 0.02,
+  "pWind": 0.0,
+  "members": 51,
+  "confidence": 55,
+  "confidenceLabel": "moyenne",
+  "sources": [
+   "ECMWF (51 scénarios)",
+   "modèle mondial"
+  ],
+  "updated": "2026-12-27T13:24+00:00",
+  "history": [
+   {
+    "day": "2026-12-27",
+    "daysBefore": 7,
+    "pRain": 0.02,
+    "pWind": 0.0,
+    "temp": 3,
+    "conf": 55
    }
   ]
  },
@@ -99,23 +219,23 @@
   "kind": "beau",
   "stadium": "Stadium de Toulouse",
   "roof": false,
-  "daysBefore": 7,
+  "daysBefore": 6,
   "temp": 11,
   "desc": "couvert",
   "code": 3,
   "rain": 0.3,
-  "rainMax": 4.3,
-  "gust": 35,
-  "pRain": 0.14,
+  "rainMax": 3.3,
+  "gust": 40,
+  "pRain": 0.1,
   "pWind": 0.08,
   "members": 51,
-  "confidence": 45,
+  "confidence": 52,
   "confidenceLabel": "moyenne",
   "sources": [
    "ECMWF (51 scénarios)",
    "modèle mondial"
   ],
-  "updated": "2026-12-26T20:57+00:00",
+  "updated": "2026-12-27T13:24+00:00",
   "history": [
    {
     "day": "2026-12-26",
@@ -124,6 +244,14 @@
     "pWind": 0.08,
     "temp": 6,
     "conf": 45
+   },
+   {
+    "day": "2026-12-27",
+    "daysBefore": 6,
+    "pRain": 0.1,
+    "pWind": 0.08,
+    "temp": 5,
+    "conf": 52
    }
   ]
  },
@@ -156,6 +284,38 @@
     "pWind": 0.22,
     "temp": 4,
     "conf": 39
+   }
+  ]
+ },
+ "2027-01-03-LEN-PSG": {
+  "kind": "beau",
+  "stadium": "Stade Bollaert-Delelis",
+  "roof": false,
+  "daysBefore": 7,
+  "temp": 2,
+  "desc": "plutôt dégagé",
+  "code": 1,
+  "rain": 0,
+  "rainMax": 5.6,
+  "gust": 33,
+  "pRain": 0.04,
+  "pWind": 0.0,
+  "members": 51,
+  "confidence": 53,
+  "confidenceLabel": "moyenne",
+  "sources": [
+   "ECMWF (51 scénarios)",
+   "modèle mondial"
+  ],
+  "updated": "2026-12-27T13:24+00:00",
+  "history": [
+   {
+    "day": "2026-12-27",
+    "daysBefore": 7,
+    "pRain": 0.04,
+    "pWind": 0.0,
+    "temp": 1,
+    "conf": 53
    }
   ]
  }
