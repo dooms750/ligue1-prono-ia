@@ -3,14 +3,14 @@
   "kind": "beau",
   "stadium": "Stade Francis-Le Blé",
   "roof": false,
-  "daysBefore": 2,
+  "daysBefore": 1,
   "temp": 8,
-  "desc": "couvert",
-  "code": 3,
-  "rain": 0.2,
+  "desc": "partiellement nuageux",
+  "code": 2,
+  "rain": 0.6,
   "rainMax": 3.3,
-  "gust": 38,
-  "pRain": 0.14,
+  "gust": 43,
+  "pRain": 0.18,
   "pWind": 0.02,
   "members": 51,
   "confidence": 83,
@@ -19,7 +19,7 @@
    "ECMWF (51 scénarios)",
    "Météo-France"
   ],
-  "updated": "2026-12-31T22:42+00:00",
+  "updated": "2027-01-01T15:01+00:00",
   "history": [
    {
     "day": "2026-12-26",
@@ -68,6 +68,14 @@
     "pWind": 0.02,
     "temp": 7,
     "conf": 83
+   },
+   {
+    "day": "2027-01-01",
+    "daysBefore": 1,
+    "pRain": 0.18,
+    "pWind": 0.02,
+    "temp": 7,
+    "conf": 83
    }
   ]
  },
@@ -75,23 +83,23 @@
   "kind": "beau",
   "stadium": "MMArena",
   "roof": false,
-  "daysBefore": 3,
+  "daysBefore": 2,
   "temp": 2,
   "desc": "couvert",
   "code": 3,
   "rain": 0,
-  "rainMax": 3.9,
-  "gust": 24,
-  "pRain": 0.04,
+  "rainMax": 1.5,
+  "gust": 27,
+  "pRain": 0.0,
   "pWind": 0.0,
   "members": 51,
-  "confidence": 85,
+  "confidence": 92,
   "confidenceLabel": "forte",
   "sources": [
    "ECMWF (51 scénarios)",
    "Météo-France"
   ],
-  "updated": "2026-12-31T22:42+00:00",
+  "updated": "2027-01-01T15:01+00:00",
   "history": [
    {
     "day": "2026-12-27",
@@ -132,6 +140,14 @@
     "pWind": 0.0,
     "temp": 6,
     "conf": 85
+   },
+   {
+    "day": "2027-01-01",
+    "daysBefore": 2,
+    "pRain": 0.0,
+    "pWind": 0.0,
+    "temp": 6,
+    "conf": 92
    }
   ]
  },
@@ -139,23 +155,23 @@
   "kind": "beau",
   "stadium": "Stade Pierre-Mauroy",
   "roof": true,
-  "daysBefore": 3,
+  "daysBefore": 2,
   "temp": 3,
   "desc": "couvert",
   "code": 3,
-  "rain": 0,
-  "rainMax": 3.2,
-  "gust": 20,
-  "pRain": 0.1,
+  "rain": 1.5,
+  "rainMax": 4.6,
+  "gust": 36,
+  "pRain": 0.53,
   "pWind": 0.0,
   "members": 51,
-  "confidence": 79,
-  "confidenceLabel": "forte",
+  "confidence": 56,
+  "confidenceLabel": "moyenne",
   "sources": [
    "ECMWF (51 scénarios)",
    "Météo-France"
   ],
-  "updated": "2026-12-31T22:42+00:00",
+  "updated": "2027-01-01T15:01+00:00",
   "history": [
    {
     "day": "2026-12-27",
@@ -196,6 +212,14 @@
     "pWind": 0.0,
     "temp": 3,
     "conf": 79
+   },
+   {
+    "day": "2027-01-01",
+    "daysBefore": 2,
+    "pRain": 0.53,
+    "pWind": 0.0,
+    "temp": 3,
+    "conf": 56
    }
   ]
  },
@@ -203,23 +227,23 @@
   "kind": "beau",
   "stadium": "Stade du Moustoir",
   "roof": false,
-  "daysBefore": 2,
-  "temp": 4,
-  "desc": "couvert",
-  "code": 3,
+  "daysBefore": 1,
+  "temp": 5,
+  "desc": "bruine légère",
+  "code": 51,
   "rain": 0,
-  "rainMax": 0.6,
-  "gust": 24,
+  "rainMax": 1.1,
+  "gust": 26,
   "pRain": 0.0,
   "pWind": 0.0,
   "members": 51,
-  "confidence": 92,
+  "confidence": 97,
   "confidenceLabel": "forte",
   "sources": [
    "ECMWF (51 scénarios)",
    "Météo-France"
   ],
-  "updated": "2026-12-31T22:42+00:00",
+  "updated": "2027-01-01T15:01+00:00",
   "history": [
    {
     "day": "2026-12-26",
@@ -268,6 +292,14 @@
     "pWind": 0.0,
     "temp": 4,
     "conf": 92
+   },
+   {
+    "day": "2027-01-01",
+    "daysBefore": 1,
+    "pRain": 0.0,
+    "pWind": 0.0,
+    "temp": 4,
+    "conf": 97
    }
   ]
  },
@@ -275,23 +307,23 @@
   "kind": "beau",
   "stadium": "Stade Louis-II",
   "roof": false,
-  "daysBefore": 2,
-  "temp": 9,
+  "daysBefore": 1,
+  "temp": 12,
   "desc": "ciel dégagé",
   "code": 0,
   "rain": 0,
-  "rainMax": 1.2,
-  "gust": 37,
+  "rainMax": 0.1,
+  "gust": 38,
   "pRain": 0.0,
   "pWind": 0.06,
   "members": 51,
-  "confidence": 88,
+  "confidence": 94,
   "confidenceLabel": "forte",
   "sources": [
    "ECMWF (51 scénarios)",
    "Météo-France"
   ],
-  "updated": "2026-12-31T22:42+00:00",
+  "updated": "2027-01-01T15:01+00:00",
   "history": [
    {
     "day": "2026-12-26",
@@ -340,6 +372,14 @@
     "pWind": 0.06,
     "temp": 7,
     "conf": 88
+   },
+   {
+    "day": "2027-01-01",
+    "daysBefore": 1,
+    "pRain": 0.0,
+    "pWind": 0.06,
+    "temp": 7,
+    "conf": 94
    }
   ]
  },
@@ -347,23 +387,23 @@
   "kind": "beau",
   "stadium": "Stade Jean-Bouin",
   "roof": false,
-  "daysBefore": 3,
-  "temp": 3,
+  "daysBefore": 2,
+  "temp": 1,
   "desc": "couvert",
   "code": 3,
   "rain": 0,
-  "rainMax": 2.6,
-  "gust": 24,
+  "rainMax": 3.2,
+  "gust": 32,
   "pRain": 0.1,
   "pWind": 0.0,
   "members": 51,
-  "confidence": 80,
+  "confidence": 85,
   "confidenceLabel": "forte",
   "sources": [
    "ECMWF (51 scénarios)",
    "Météo-France"
   ],
-  "updated": "2026-12-31T22:42+00:00",
+  "updated": "2027-01-01T15:01+00:00",
   "history": [
    {
     "day": "2026-12-27",
@@ -404,6 +444,14 @@
     "pWind": 0.0,
     "temp": 4,
     "conf": 80
+   },
+   {
+    "day": "2027-01-01",
+    "daysBefore": 2,
+    "pRain": 0.1,
+    "pWind": 0.0,
+    "temp": 4,
+    "conf": 85
    }
   ]
  },
@@ -411,23 +459,23 @@
   "kind": "beau",
   "stadium": "Stadium de Toulouse",
   "roof": false,
-  "daysBefore": 2,
+  "daysBefore": 1,
   "temp": 7,
-  "desc": "bruine légère",
-  "code": 51,
-  "rain": 0.4,
-  "rainMax": 2.2,
+  "desc": "couvert",
+  "code": 3,
+  "rain": 0.3,
+  "rainMax": 2.5,
   "gust": 37,
-  "pRain": 0.04,
+  "pRain": 0.08,
   "pWind": 0.0,
   "members": 51,
-  "confidence": 89,
+  "confidence": 91,
   "confidenceLabel": "forte",
   "sources": [
    "ECMWF (51 scénarios)",
-   "Météo-France"
+   "modèle mondial"
   ],
-  "updated": "2026-12-31T22:42+00:00",
+  "updated": "2027-01-01T15:01+00:00",
   "history": [
    {
     "day": "2026-12-26",
@@ -476,6 +524,14 @@
     "pWind": 0.0,
     "temp": 6,
     "conf": 89
+   },
+   {
+    "day": "2027-01-01",
+    "daysBefore": 1,
+    "pRain": 0.08,
+    "pWind": 0.0,
+    "temp": 6,
+    "conf": 91
    }
   ]
  },
@@ -483,23 +539,23 @@
   "kind": "beau",
   "stadium": "Stade de l'Aube",
   "roof": false,
-  "daysBefore": 2,
+  "daysBefore": 1,
   "temp": 3,
   "desc": "couvert",
   "code": 3,
   "rain": 0.1,
-  "rainMax": 1.6,
-  "gust": 21,
-  "pRain": 0.02,
+  "rainMax": 1.4,
+  "gust": 20,
+  "pRain": 0.0,
   "pWind": 0.0,
   "members": 51,
-  "confidence": 89,
+  "confidence": 97,
   "confidenceLabel": "forte",
   "sources": [
    "ECMWF (51 scénarios)",
-   "modèle mondial"
+   "Météo-France"
   ],
-  "updated": "2026-12-31T14:37+00:00",
+  "updated": "2027-01-01T15:01+00:00",
   "history": [
    {
     "day": "2026-12-26",
@@ -548,6 +604,14 @@
     "pWind": 0.0,
     "temp": 2,
     "conf": 89
+   },
+   {
+    "day": "2027-01-01",
+    "daysBefore": 1,
+    "pRain": 0.0,
+    "pWind": 0.0,
+    "temp": 2,
+    "conf": 97
    }
   ]
  },
@@ -555,23 +619,23 @@
   "kind": "beau",
   "stadium": "Stade Bollaert-Delelis",
   "roof": false,
-  "daysBefore": 3,
+  "daysBefore": 2,
   "temp": 2,
   "desc": "couvert",
   "code": 3,
-  "rain": 0.1,
-  "rainMax": 3.7,
-  "gust": 22,
-  "pRain": 0.22,
+  "rain": 0.6,
+  "rainMax": 7.0,
+  "gust": 36,
+  "pRain": 0.37,
   "pWind": 0.0,
   "members": 51,
-  "confidence": 71,
-  "confidenceLabel": "forte",
+  "confidence": 64,
+  "confidenceLabel": "moyenne",
   "sources": [
    "ECMWF (51 scénarios)",
    "Météo-France"
   ],
-  "updated": "2026-12-31T22:42+00:00",
+  "updated": "2027-01-01T15:01+00:00",
   "history": [
    {
     "day": "2026-12-27",
@@ -604,6 +668,14 @@
     "pWind": 0.0,
     "temp": 1,
     "conf": 71
+   },
+   {
+    "day": "2027-01-01",
+    "daysBefore": 2,
+    "pRain": 0.37,
+    "pWind": 0.0,
+    "temp": 2,
+    "conf": 64
    }
   ]
  }
