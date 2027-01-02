@@ -10672,29 +10672,68 @@
    "id": 2688770,
    "competition": "Ligue 1",
    "kickoff": "2027-01-02T16:00:00Z",
-   "status": "",
-   "period": 1,
+   "status": "Fin du match",
+   "period": 11,
    "home": "Stade Brestois",
    "away": "Olympique de Marseille",
    "homeLink": "/fr/equipe/stade-brestois-254",
    "awayLink": "/fr/equipe/olympique-de-marseille-22",
-   "hg": null,
-   "ag": null,
-   "goals": [],
+   "hg": 2,
+   "ag": 1,
+   "goals": [
+    {
+     "side": "home",
+     "min": 65,
+     "half": 2,
+     "kind": "but",
+     "player": "Ludovic Ajorque"
+    },
+    {
+     "side": "home",
+     "min": 77,
+     "half": 2,
+     "kind": "but",
+     "player": "Ludovic Ajorque"
+    },
+    {
+     "side": "away",
+     "min": 79,
+     "half": 2,
+     "kind": "but",
+     "player": "Amine Gouiri"
+    }
+   ],
    "reds": [],
-   "stats": {},
+   "stats": {
+    "Possession": [
+     38,
+     62
+    ],
+    "Tirs": [
+     12,
+     10
+    ],
+    "Tirs cadrés": [
+     4,
+     3
+    ],
+    "Duels gagnés": [
+     50,
+     49
+    ]
+   },
    "starters": {
     "home": [
      "Ludovic Ajorque",
      "Mama Balde",
-     "Joseph Nonge",
+     "Kamory Doumbia",
      "Giovani Versini",
      "Hugo Magnetti",
      "Joris Chotard",
      "Bradley Locko",
      "Gautier Lloris",
      "Lucas Tousart",
-     "Luck Zogbé",
+     "Kenny Lala",
      "Egil Selvik"
     ],
     "away": [
@@ -10702,8 +10741,8 @@
      "Igor Paixao",
      "Himad Abdelli",
      "Amine Harit",
-     "Tochukwu Nnadi",
      "Pierre-Emile Højbjerg",
+     "Tochukwu Nnadi",
      "Emerson",
      "Nayef Aguerd",
      "Conrad Egan Riley",
@@ -14044,7 +14083,7 @@
   ]
  },
  "backfilled": true,
- "fetchedAt": "2027-01-02T13:46+00:00",
+ "fetchedAt": "2027-01-02T18:54+00:00",
  "schedule": {
   "AJ Auxerre": [
    {
